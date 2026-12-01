@@ -157,8 +157,8 @@
     },
     {
       "path": "assets/rf-sources.js",
-      "bytes": 21999,
-      "sha256": "7a98e375d0e34d4ad98d7b89effaddc35a371aefdee25dcd57a384c08c27b536"
+      "bytes": 22044,
+      "sha256": "2243bfd587936fbc9423b3cbaa8c1497dacd6d8cf6d5b1212df7431be1f39c93"
     },
     {
       "path": "catalog/book-experience-crosswalk.json",
@@ -332,8 +332,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 11247,
-      "sha256": "87effc4a44f959eba74e4f47d9757a561137a61619d478efd0c7e2180f5ba4a7"
+      "bytes": 11268,
+      "sha256": "acc732dc3f6ab0fff954ca9c386b6615ab632779c05b88a9e97fab41975dd0ed"
     },
     {
       "path": "originals/books/2026-11-13/C04_Correspondencia_320_v01.json",
@@ -432,8 +432,8 @@
     },
     {
       "path": "process/tests/2026-12-01_research-notes-separation.md",
-      "bytes": 1437,
-      "sha256": "6d31071d775f24996a699cb9e52863ba7197160aee2935a8ee21ea65f3b6192d"
+      "bytes": 1962,
+      "sha256": "d828cc4e183a2f9b1f3ced56d05e8e1a972b657d800c04940274d9026eb7cb7c"
     },
     {
       "path": "process/tests/2026-12-01_rf-source-explorer.md",

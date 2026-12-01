@@ -1,5 +1,5 @@
 'use strict';
-import {RECORD_TYPES, recordType, isResearch, partitionRecords, linkedRecords} from './catalog-model.mjs';
+import {RECORD_TYPES, recordType, isResearch, partitionRecords, linkedRecords} from './catalog-model.mjs?v=notes-v05-20261201';
 /* Rarity Funnel · Sources viewer. Reads the archived JSON directly; no second catalog.
    Internal project documentation (citations marked internal, Drive/Docs links, row IDs, check lists) is never shown. */
 (() => {
@@ -158,7 +158,7 @@ function detail(){const [type,...rest]=state.record.split(':'),id=rest.join(':')
  const d=$('#detail');if(!d.open)d.showModal();d.scrollTop=0;try{$('#d-close').focus({focusVisible:false});}catch{$('#d-close').focus();}}
 function closeDetail(){if($('#detail').open)$('#detail').close();state.record='';writeRoute();if(lastFocus?.isConnected)lastFocus.focus();}
 /* load */
-async function get(p){const r=await fetch(p,{cache:'no-cache'});if(!r.ok)throw new Error(p+' '+r.status);return r.json();}
+async function get(p){const r=await fetch(p+'?v=notes-v05-20261201',{cache:'no-cache'});if(!r.ok)throw new Error(p+' '+r.status);return r.json();}
 async function load(){try{
  const paths=['catalog/source-cards.json','catalog/references.json','catalog/glossary.json',...Array.from({length:12},(_,i)=>'doors/albaview/sections/'+String(i+1).padStart(2,'0')+'/sources.json')];
  const [cards,refs,gl,...secs]=await Promise.all(paths.map(get));
