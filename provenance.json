@@ -167,8 +167,8 @@
     },
     {
       "path": "catalog/coverage.json",
-      "bytes": 5732,
-      "sha256": "0eaee8f8a500bae0a4f1c39db78739f8402ce07ba0b96126bdb69c2fa98927fd"
+      "bytes": 5806,
+      "sha256": "7ed5cbaa7bf0a44b101d5290a962f1a4f979b58f13679ea4e98168e94fb22f44"
     },
     {
       "path": "catalog/glossary.json",
@@ -482,8 +482,8 @@
     },
     {
       "path": "process/tests/2026-12-01_rf-type-and-palette.md",
-      "bytes": 1285,
-      "sha256": "e575d5c9300dda418fb44c053af3bc3bbed26c6db314d0bfab9eb2fee4f10794"
+      "bytes": 2003,
+      "sha256": "e8f5be0bbad13e69e82cb332a052263fd590f23f4d503d37786e3a5755294f5d"
     }
   ],
   "viewer": {
@@ -493,7 +493,7 @@
     "scope": "RF_PALETTE_AND_TYPOGRAPHIC_ROLE_CORRECTION",
     "entrypoint": "index.html",
     "hosting": "GitHub Pages; main; /(root)",
-    "deployment_status": "LOCAL_VALIDATION_PASSED_PRODUCTION_PENDING",
+    "deployment_status": "LIVE_VERIFIED",
     "source_data": "existing canonical JSON; no second catalog",
     "canonical_source_data_changed": false,
     "original_source_wording": "unchanged",
@@ -508,7 +508,11 @@
     "glossary_terms": 45,
     "prepared_by": "GitHub Source Guardian",
     "font_deployment_status": "GAP_LICENSED_WOFF2_DELIVERY_ON_AUTHORISED_DOMAIN",
-    "font_files_in_public_repository": false
+    "font_files_in_public_repository": false,
+    "tested_commit": "d8541ee37c9480de9739ceaa6dd1c10fce6b6274",
+    "deployment_run_id": 46767371857,
+    "verified_on": "2026-12-01",
+    "browser_validation_status": "PASS_WITH_EXPLICIT_FONT_DELIVERY_GAP"
   },
   "public_reference_additions": [
     {

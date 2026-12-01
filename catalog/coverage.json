@@ -48,7 +48,7 @@
   "viewer_refresh": {
     "date": "2026-12-01",
     "scope": "RF_PALETTE_AND_TYPOGRAPHIC_ROLE_CORRECTION",
-    "status": "LOCAL_VALIDATION_PASSED_PRODUCTION_PENDING",
+    "status": "LIVE_VERIFIED",
     "source_baseline_commit": "0af618149c1725b72f8584cfe529521b8fd3a842",
     "canonical_source_data_changed": false,
     "research_cards": 76,
@@ -57,7 +57,9 @@
     "glossary_terms": 45,
     "entrypoint": "index.html",
     "validation_record": "process/tests/2026-12-01_rf-type-and-palette.md",
-    "font_deployment_status": "GAP_LICENSED_WOFF2_DELIVERY_ON_AUTHORISED_DOMAIN"
+    "font_deployment_status": "GAP_LICENSED_WOFF2_DELIVERY_ON_AUTHORISED_DOMAIN",
+    "tested_commit": "d8541ee37c9480de9739ceaa6dd1c10fce6b6274",
+    "deployment_run_id": 46767371857
   },
   "experience_build": "ei-github-sync-02",
   "viewer_refresh_history": [
