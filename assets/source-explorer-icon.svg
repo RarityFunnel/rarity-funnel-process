@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="TIL Source Explorer">
-  <rect width="128" height="128" rx="24" fill="#10161d"/>
-  <g fill="none" stroke-width="6" stroke-linejoin="miter">
-    <path d="M24 88 64 108 104 88 64 68Z" stroke="#f3f7fa"/>
-    <path d="M24 64 64 84 104 64 64 44Z" stroke="#75d9ed"/>
-    <path d="M24 40 64 60 104 40 64 20Z" stroke="#f3f7fa"/>
-    <path d="M64 12V116" stroke="#f3f7fa"/>
-  </g>
-</svg>

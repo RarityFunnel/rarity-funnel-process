@@ -1,14 +1,14 @@
-# RF · Source Explorer
+# Rarity Funnel · Sources
 
-**Public viewer refreshed · 1 December 2026.** An English reading interface for the existing public Rarity Funnel archive, with dark panels, a distinct icon, searchable source cards, journey-section filters and direct links to external references. This refresh changes presentation; it does not add a new source corpus or certify the archived claims.
+The sources behind [Rarity Funnel](https://rarityfunnel.com), an immersive dimension of The Invisible Line: source cards, references and their limits, by door and journey section.
 
-**[Open the public source viewer](https://rarityfunnel.github.io/rarity-funnel-process/).** The URL is the existing public entry point. The refreshed viewer was retrieved publicly and checked in a browser on 1 December 2026. No sign-in is required.
+**[Open the sources viewer](https://rarityfunnel.github.io/rarity-funnel-process/)** · English interface · dark background with a light option · no sign-in.
 
-The published selection contains **87 source cards and 147 reference records**, with twelve AlbaView sections. These are different counting units, not 147 independently reconciled publications. The other three doors do not yet have a source corpus in this archive. Original source wording remains identifiable in its original language; English interface labels are not a claim that every archived source has been translated.
+Today the archive covers AlbaView, the first door: 88 source cards and their references across twelve journey sections, plus a glossary. LineageMoment, PresentFront and Sanity Portrait are in preparation. Card texts and citations keep their original language (Spanish). Full texts of the cited works are not copied here.
 
-The viewer reads the canonical archived JSON directly. Internal project links are not offered as public source links, and no document permissions are changed. There is no separate manually maintained viewer catalog and no automatic synchronization with source owners.
+The viewer reads the archived JSON directly. Internal project documentation is not shown in the viewer.
 
-[Refresh implementation record](process/implementation/2026-12-01_rf-source-explorer.md) · [Validation record and pending checks](process/tests/2026-12-01_rf-source-explorer.md) · [Coverage](catalog/coverage.json).
+Viewer change records: [2026-12-01 public cleanup](process/implementation/2026-12-01_viewer-public-cleanup.md) · [2026-12-01 Source Explorer](process/implementation/2026-12-01_rf-source-explorer.md).
 
 ---
 

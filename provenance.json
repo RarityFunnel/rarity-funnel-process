@@ -82,8 +82,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5810,
-      "sha256": "485363bda7b8d667180968c4cba7cc81d916d430ba6ebfe2b1b3a9f02860cc46"
+      "bytes": 5268,
+      "sha256": "d92940a278d45b0db6f13da21614b0ab75e3f017f1e462cf735c088398dfe618"
     },
     {
       "path": "assets/archive.css",
@@ -94,21 +94,6 @@
       "path": "assets/archive.js",
       "bytes": 20306,
       "sha256": "cc99432733521a0c25c326ed306d45c8064424c28fa39ad2417f6c668533237e"
-    },
-    {
-      "path": "assets/source-explorer-icon.svg",
-      "bytes": 488,
-      "sha256": "a4c82c236cec1dfeb89c3732874efc09db81383946ed544ddbd76bda641c2671"
-    },
-    {
-      "path": "assets/source-explorer.css",
-      "bytes": 23262,
-      "sha256": "cc7a6e3927e6c8d7863737e300c6e006d36a109f4ee949ef69a5efdd39e20952"
-    },
-    {
-      "path": "assets/source-explorer.js",
-      "bytes": 20900,
-      "sha256": "059b8afced5215201de86ece82a0a992752386d86d79e7000e510caad7cc46c1"
     },
     {
       "path": "catalog/book-experience-crosswalk.json",
@@ -277,8 +262,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 14429,
-      "sha256": "9e72dad7b6e7c96a56357dcd20aac7d9620d09cf8baa124a17cd270482e06c21"
+      "bytes": 11208,
+      "sha256": "11d6f13aed97e3ae27b0416b2de49ee6448db077efe7cda1c7181dc15447f0a7"
     },
     {
       "path": "originals/books/2026-11-13/C04_Correspondencia_320_v01.json",
@@ -374,41 +359,87 @@
       "path": "originals/experience/ei-github-sync-02/albaview-sources.public-extract.json",
       "bytes": 258471,
       "sha256": "cea369922fe8cb2938e11e57fef9d1a704d2f085f28fd41ecf42047e3df11437"
+    },
+    {
+      "path": "assets/rf-sources.css",
+      "bytes": 10016,
+      "sha256": "24f2ccac39a31346ce29f890b652f38a73e244b24d2d56a381cbcca39d3e9c37"
+    },
+    {
+      "path": "assets/rf-sources.js",
+      "bytes": 16578,
+      "sha256": "916a0155c5a3669aa5f970e952bf8e42a41ee90263567b0021ff378128d319fa"
+    },
+    {
+      "path": "assets/icon/favicon.svg",
+      "bytes": 2126,
+      "sha256": "4f7adb11fdd55cb5afeced53bbc3765babf478237e5f8f6d7b164be9199be3bf"
+    },
+    {
+      "path": "assets/icon/rf-icono-16.png",
+      "bytes": 134,
+      "sha256": "099991b574cb908256d0e8dbf410abab6edd04046d8cda5f8ad33d384d5664a4"
+    },
+    {
+      "path": "assets/icon/rf-icono-32.png",
+      "bytes": 171,
+      "sha256": "ab084a7c4b6f9b0ccd7bd49080bd265941acb66e7949d5b8ab48ff76f481ae0a"
+    },
+    {
+      "path": "assets/icon/rf-icono-192.png",
+      "bytes": 1705,
+      "sha256": "79e2816d667a4af41a0134a248ea39dbf53f16e44c5c331483a821a605ad67a0"
+    },
+    {
+      "path": "assets/icon/rf-icono-512.png",
+      "bytes": 6578,
+      "sha256": "41b92bf7796aea02cfd15492e2eabd3aea7b304c1de7bae6a7a75fb0afdcfdf7"
+    },
+    {
+      "path": "assets/icon/rf-icono-apple-180.png",
+      "bytes": 1606,
+      "sha256": "abe9cba67fc8414dbbe8a192e00b19d04ef7fd468f92139dab58606c4628a360"
+    },
+    {
+      "path": "process/implementation/2026-12-01_viewer-public-cleanup.md",
+      "bytes": 3511,
+      "sha256": "edc31bed8385fdea90e2cb7e783a78f6185bc0edcf5b41f6adac798acc74dba9"
+    },
+    {
+      "path": "process/tests/2026-12-01_viewer-public-cleanup.md",
+      "bytes": 786,
+      "sha256": "f808b8148682449e1dd651ab4eb266a2416f6469fbd70eb92d096cd648541880"
     }
   ],
   "viewer": {
-    "name": "RF Source Explorer",
-    "version": "v02",
+    "name": "Rarity Funnel · Sources",
+    "version": "v03",
     "updated_on": "2026-12-01",
     "scope": "USER_INTERFACE_ONLY",
     "entrypoint": "index.html",
     "hosting": "GitHub Pages; main; /(root)",
-    "deployment_status": "LIVE_VERIFIED",
+    "deployment_status": "PROPOSED_IN_PULL_REQUEST_NOT_DEPLOYED",
     "source_data": "existing canonical archived JSON; no duplicated catalog",
-    "source_baseline_commit": "034a33b58e664c6a77ab230f584cbca6bc54bb7f",
-    "source_dataset_date": "2026-11-14",
     "canonical_source_data_changed": false,
-    "unassigned_source_cards": 4,
-    "public_url": "https://rarityfunnel.github.io/rarity-funnel-process/",
     "interface_language": "en",
     "original_source_wording": "preserved in its source language",
-    "browser_validation": "process/tests/2026-12-01_rf-source-explorer.md",
-    "browser_validation_status": "DESKTOP_PASS_MOBILE_NOT_TESTED",
-    "implementation_record": "process/implementation/2026-12-01_rf-source-explorer.md",
+    "themes": [
+      "dark (default)",
+      "light (paper white)"
+    ],
+    "icon": "official Rarity Funnel symbol from the web assets/icono (approved 2026-11-26)",
+    "internal_project_documentation_shown": false,
+    "requested_by": "David, 2026-12-01 14:28 (Panamá)",
+    "prepared_by": "Claude lane «analista, revisión, análisis, fuentes»",
+    "implementation_record": "process/implementation/2026-12-01_viewer-public-cleanup.md",
+    "browser_validation": "process/tests/2026-12-01_viewer-public-cleanup.md",
     "implementation_paths": [
       "index.html",
-      "assets/source-explorer.css",
-      "assets/source-explorer.js",
-      "assets/source-explorer-icon.svg"
+      "assets/rf-sources.css",
+      "assets/rf-sources.js",
+      "assets/icon/"
     ],
-    "ui_validation_date": "2026-12-01",
-    "tested_commit": "c435dd7f15d716fc7ed616593f5494460ec097a3",
-    "deployment_run_id": 46724907926,
-    "deployment_run_url": "https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/46724907926",
-    "verified_on": "2026-12-01",
-    "public_http_status": 200,
-    "public_html_sha256": "9e72dad7b6e7c96a56357dcd20aac7d9620d09cf8baa124a17cd270482e06c21",
-    "archive_validator": "PASS_58_FILE_HASHES"
+    "base_commit": "bd2629e903bfb45bd0eca44a68b2a07b435787d5"
   },
   "public_reference_additions": [
     {
@@ -439,6 +470,40 @@
       "deployment_run_id": 43622679561,
       "deployment_run_url": "https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/43622679561",
       "browser_validation": "process/tests/2026-11-14_archive-viewer.md"
+    },
+    {
+      "name": "RF Source Explorer",
+      "version": "v02",
+      "updated_on": "2026-12-01",
+      "scope": "USER_INTERFACE_ONLY",
+      "entrypoint": "index.html",
+      "hosting": "GitHub Pages; main; /(root)",
+      "deployment_status": "LIVE_VERIFIED",
+      "source_data": "existing canonical archived JSON; no duplicated catalog",
+      "source_baseline_commit": "034a33b58e664c6a77ab230f584cbca6bc54bb7f",
+      "source_dataset_date": "2026-11-14",
+      "canonical_source_data_changed": false,
+      "unassigned_source_cards": 4,
+      "public_url": "https://rarityfunnel.github.io/rarity-funnel-process/",
+      "interface_language": "en",
+      "original_source_wording": "preserved in its source language",
+      "browser_validation": "process/tests/2026-12-01_rf-source-explorer.md",
+      "browser_validation_status": "DESKTOP_PASS_MOBILE_NOT_TESTED",
+      "implementation_record": "process/implementation/2026-12-01_rf-source-explorer.md",
+      "implementation_paths": [
+        "index.html",
+        "assets/source-explorer.css",
+        "assets/source-explorer.js",
+        "assets/source-explorer-icon.svg"
+      ],
+      "ui_validation_date": "2026-12-01",
+      "tested_commit": "c435dd7f15d716fc7ed616593f5494460ec097a3",
+      "deployment_run_id": 46724907926,
+      "deployment_run_url": "https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/46724907926",
+      "verified_on": "2026-12-01",
+      "public_http_status": 200,
+      "public_html_sha256": "9e72dad7b6e7c96a56357dcd20aac7d9620d09cf8baa124a17cd270482e06c21",
+      "archive_validator": "PASS_58_FILE_HASHES"
     }
   ]
 }

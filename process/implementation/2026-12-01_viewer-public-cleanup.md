@@ -1,0 +1,56 @@
+# Sources viewer · public cleanup · 1 December 2026
+
+Requested by David on 1 December 2026, 14:28 (Panamá):
+
+- review the viewer in detail;
+- remove what is private or irrelevant for the public;
+- put the correct icon.
+
+David's earlier decisions (30 November and 1 December) also apply:
+
+- everything inside the viewer is in English;
+- the viewer has its own design, with tabs and a dark background;
+- the background can be switched between black and white.
+
+Prepared by the Claude lane «analista, revisión, análisis, fuentes». Proposed as a pull request. The change is not live until it is merged into `main` and Pages redeploys.
+
+## What changed
+
+- **Icon.** The official Rarity Funnel symbol replaces the invented «Source Explorer» icon. It comes from the web's `assets/icono/` (approved by David on 26 November 2026):
+  - favicon SVG that follows light and dark mode;
+  - PNG files at 16, 32, 180, 192 and 512 px.
+  The symbol appears small, apart from the name, following the brand rule.
+- **Name.** «Rarity Funnel / Sources». The footer reads «An immersive dimension of The Invisible Line». The invented line «A hidden dimension…» is removed.
+- **Theme.** Dark by default, with a «Light / Dark» button. Light uses a paper white, as approved for the web's reading pages. The choice is remembered in the browser.
+- **Palette.** Black and white, like the web. The light-yellow marks show certainty: full = we know, half = we infer, empty = we don't know. The cyan and blue accents are removed.
+- **Removed from the public interface:**
+  - the commit hash in the header;
+  - the «Verification & provenance» tab;
+  - links to internal catalogs, the book–experience crosswalk and the source-check apparatus;
+  - internal row IDs and card slugs;
+  - the «Internal project citation» labels: project documentation is now not shown at all;
+  - QA wording.
+  Old deep links (`tab=verification`, `tab=crosswalk`…) open the Sources tab.
+- **Added:**
+  - a filter by certainty class (`card.clase`, from the ei-github-sync-02 data);
+  - the Glossary tab (`catalog/glossary.json`);
+  - a plain Updates log.
+- **Counts.** References count only records with at least one public citation: 128 of the 147 records. The other 19 are internal project documentation.
+
+## Not changed
+
+- No source data or originals were touched (`catalog/`, `doors/`, `originals/`, `provenance.json`).
+- Pages settings and the repository name are unchanged.
+
+## Open, outside the viewer (data owners)
+
+1. Some public citation texts carry internal editorial notes. Examples:
+   - «regla dura del proyecto…»;
+   - «no afirmar intención de burla»;
+   - «Nota editorial del método: una consulta automática…».
+   The experience sync should publish them without those notes.
+2. The public JSON still contains internal Drive and Sheets links and IDs. The files themselves are private, owner only. It also contains the book source-check lists («Verificaciones … vía Undermind · veredicto»). Should they stay public? That is a publication-scope decision for David.
+3. Card texts are not yet in English. The pattern `claim_en`… is pending, per the decision of 30 November.
+4. Repository rename to `rarity-funnel-sources`: still pending.
+5. The web's «Fuentes y método» says 152 references, while this archive has 147 records, 128 of them public. The counts need to be reconciled.
+6. The English interface labels go to the Dramaturgo, for example «We know / We infer / We don't know» and «How to read».
