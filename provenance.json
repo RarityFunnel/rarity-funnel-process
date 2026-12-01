@@ -152,8 +152,8 @@
     },
     {
       "path": "catalog/coverage.json",
-      "bytes": 2886,
-      "sha256": "7c3c1c5924030c954a6bbe8bb27a86819ebc603bb671488df02c5edc56ef696d"
+      "bytes": 3021,
+      "sha256": "10560379d8d99efbb969f6f3c8a5ce2c74f200ed8a1eed6daf1c8ea64bf9d239"
     },
     {
       "path": "catalog/glossary.json",
@@ -407,8 +407,8 @@
     },
     {
       "path": "process/tests/2026-12-01_classes-glossary-privacy.md",
-      "bytes": 1906,
-      "sha256": "d1b98189c89a7f153e57ba0c34c0b638dc3bc6321565cab2790eae9c27c5860f"
+      "bytes": 3364,
+      "sha256": "dc671902cd72a8a1ea8fe869a57df7ede1547c94a07ae4fc75875cf52307d7ca"
     },
     {
       "path": "process/tests/2026-12-01_rf-source-explorer.md",
@@ -443,7 +443,7 @@
     "scope": "USER_INTERFACE_AND_AUTHORIZED_HISTORICAL_EXTRACTION",
     "entrypoint": "index.html",
     "hosting": "GitHub Pages; main; /(root)",
-    "deployment_status": "PREPARED_PENDING_DEPLOYMENT_AND_LIVE_READBACK",
+    "deployment_status": "LIVE_VERIFIED",
     "source_data": "existing canonical archived JSON; no duplicated catalog",
     "canonical_source_data_changed": false,
     "interface_language": "English navigation; author-specified Spanish class labels and glossary",
@@ -464,7 +464,12 @@
       "assets/icon/"
     ],
     "base_commit": "8b39f051f182e4f66a84a9755630732a86b0d2f7",
-    "browser_validation_status": "LOCAL_DESKTOP_AND_390x844_RESPONSIVE_VIEWPORT_PASS_PHYSICAL_PHONE_NOT_TESTED"
+    "browser_validation_status": "DESKTOP_AND_LIVE_390x844_RESPONSIVE_VIEWPORT_PASS_PHYSICAL_PHONE_NOT_TESTED",
+    "tested_commit": "0b6a1347c393f072325eacd44ff7efc0c40c4dc1",
+    "deployment_run_id": 46732315472,
+    "deployment_run_url": "https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/46732315472",
+    "verified_on": "2026-12-01",
+    "public_readback": "Five served files returned HTTP 200 and matched the tested commit; production browser and responsive iframe checked."
   },
   "public_reference_additions": [
     {

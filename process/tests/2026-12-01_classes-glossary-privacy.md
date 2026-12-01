@@ -19,3 +19,11 @@ Local Chromium checks passed: all 88 cards rendered through Show more; class fil
 ## Scope limits
 
 The phone check uses a responsive iframe viewport in Chromium, not a physical phone or Safari. Twelve cards remain without a class in the authoritative JSON. The entire historical Git repository is not purged or reclassified.
+
+## AFTER production verification
+
+Implementation commit: `0b6a1347c393f072325eacd44ff7efc0c40c4dc1`. GitHub Pages run [46732315472](https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/46732315472) completed successfully. Nine changed files were retrieved individually by immutable commit and matched exactly. A fresh download of all 72 committed files passed both validators (71 manifest hashes). Sixteen canonical catalog/section files matched the baseline byte for byte.
+
+Public HTTP readback returned 200 and matched the committed bytes for index.html, both viewer assets, the glossary and the historical extract. Production browser checks found 88 cards, UEC with the exact Inferimos explanation, and 45 glossary terms. The live public page was also tested inside a 390 × 844 CSS-pixel iframe: no horizontal document overflow; UEC search, class filter, detail dialog and glossary worked. This does not attest physical-phone, touch or Safari compatibility.
+
+Production screenshots were preserved with the Guardian AFTER delivery: desktop 1223 × 936; mobile glossary and mobile UEC detail each 390 × 844. Their SHA-256 hashes are respectively `b357dccb732056b89b2d6d335a74e1247df4bd2828164fabe7f62f665e706a5e`, `8397bf4fb8093a8ca3550fc629b37ecbc750c7d017055720c231e4912213b1b9`, and `40384d426db346c80a0cec037d8b8cc7702dce52f1e72302d45c7a62b023d98f`. This readback addendum changes only records, not the tested interface or source data.

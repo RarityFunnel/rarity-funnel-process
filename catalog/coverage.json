@@ -38,8 +38,8 @@
   "viewer_refresh": {
     "date": "2026-12-01",
     "scope": "VIEWER_CLASSES_GLOSSARY_AND_HISTORICAL_PRIVACY_EXTRACTION",
-    "status": "PREPARED_PENDING_LIVE_VERIFICATION",
-    "source_baseline_commit": "8e504923946c6950f35742f65e9a4ad98b3a0154",
+    "status": "LIVE_VERIFIED_RESPONSIVE_VIEWPORT_TESTED_PHYSICAL_PHONE_NOT_TESTED",
+    "source_baseline_commit": "8b39f051f182e4f66a84a9755630732a86b0d2f7",
     "canonical_source_data_changed": false,
     "source_cards": 88,
     "public_reference_records": 128,
@@ -47,7 +47,9 @@
     "glossary_terms": 45,
     "source_cards_without_class": 12,
     "entrypoint": "index.html",
-    "validation_record": "process/tests/2026-12-01_classes-glossary-privacy.md"
+    "validation_record": "process/tests/2026-12-01_classes-glossary-privacy.md",
+    "tested_commit": "0b6a1347c393f072325eacd44ff7efc0c40c4dc1",
+    "deployment_run_id": 46732315472
   },
   "experience_build": "ei-github-sync-02",
   "viewer_refresh_history": [
