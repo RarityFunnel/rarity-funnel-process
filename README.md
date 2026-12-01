@@ -10,7 +10,7 @@ The viewer reads the archived JSON directly. Internal project documentation is n
 
 Counts refer to different units: a research card can cite several works and the same work can support multiple cards or notes. The 128 reference records are not a verified count of unique publications.
 
-Viewer change records: [2026-12-01 neutral palette and reading hierarchy](process/changes/2026-12-01_viewer-neutral-hierarchy.md) · [2026-12-01 research/notes separation](process/changes/2026-12-01_research-notes-separation.md) · [2026-12-01 public cleanup](process/implementation/2026-12-01_viewer-public-cleanup.md) · [2026-12-01 Source Explorer](process/implementation/2026-12-01_rf-source-explorer.md).
+Viewer change records: [2026-12-01 RF palette and typography correction](process/implementation/2026-12-01_rf-type-and-palette.md) · [2026-12-01 neutral palette and reading hierarchy](process/changes/2026-12-01_viewer-neutral-hierarchy.md) · [2026-12-01 research/notes separation](process/changes/2026-12-01_research-notes-separation.md) · [2026-12-01 public cleanup](process/implementation/2026-12-01_viewer-public-cleanup.md) · [2026-12-01 Source Explorer](process/implementation/2026-12-01_rf-source-explorer.md).
 
 ---
 

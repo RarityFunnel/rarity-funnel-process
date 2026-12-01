@@ -47,20 +47,17 @@
   "reference_scope_note": "143 original card-reference records and four external editorial-research references. Since 2026-12-01 the 88 source cards are synced from the AlbaView experience (85 changed, 1 new: uec); see process/changes/2026-12-01_albaview-sources_ei-github-sync-02.md.",
   "viewer_refresh": {
     "date": "2026-12-01",
-    "scope": "EXISTING_VIEWER_VISUAL_REFINEMENT",
-    "status": "LIVE_VERIFIED",
-    "source_baseline_commit": "bce156ac378446512d09c14ac5e120a910c56986",
+    "scope": "RF_PALETTE_AND_TYPOGRAPHIC_ROLE_CORRECTION",
+    "status": "LOCAL_VALIDATION_PASSED_PRODUCTION_PENDING",
+    "source_baseline_commit": "0af618149c1725b72f8584cfe529521b8fd3a842",
     "canonical_source_data_changed": false,
     "research_cards": 76,
     "notes": 12,
     "public_reference_records": 128,
     "glossary_terms": 45,
     "entrypoint": "index.html",
-    "validation_record": "process/tests/2026-12-01_viewer-neutral-hierarchy.md",
-    "tested_commit": "53f6df79d35d24c0b3f191386c3a9f4d615cc87a",
-    "deployment_run_id": 46764609209,
-    "verified_on": "2026-12-01",
-    "browser_validation_status": "DESKTOP_AND_LIVE_390x844_RESPONSIVE_VIEWPORT_PASS_PHYSICAL_PHONE_NOT_TESTED"
+    "validation_record": "process/tests/2026-12-01_rf-type-and-palette.md",
+    "font_deployment_status": "GAP_LICENSED_WOFF2_DELIVERY_ON_AUTHORISED_DOMAIN"
   },
   "experience_build": "ei-github-sync-02",
   "viewer_refresh_history": [
@@ -112,6 +109,23 @@
       "validation_record": "process/tests/2026-12-01_research-notes-separation.md",
       "tested_commit": "6ebe5d3a3e523d47666dd3ed5f7dad7371d7e20f",
       "deployment_run_id": 46746105603,
+      "verified_on": "2026-12-01",
+      "browser_validation_status": "DESKTOP_AND_LIVE_390x844_RESPONSIVE_VIEWPORT_PASS_PHYSICAL_PHONE_NOT_TESTED"
+    },
+    {
+      "date": "2026-12-01",
+      "scope": "EXISTING_VIEWER_VISUAL_REFINEMENT",
+      "status": "LIVE_VERIFIED",
+      "source_baseline_commit": "bce156ac378446512d09c14ac5e120a910c56986",
+      "canonical_source_data_changed": false,
+      "research_cards": 76,
+      "notes": 12,
+      "public_reference_records": 128,
+      "glossary_terms": 45,
+      "entrypoint": "index.html",
+      "validation_record": "process/tests/2026-12-01_viewer-neutral-hierarchy.md",
+      "tested_commit": "53f6df79d35d24c0b3f191386c3a9f4d615cc87a",
+      "deployment_run_id": 46764609209,
       "verified_on": "2026-12-01",
       "browser_validation_status": "DESKTOP_AND_LIVE_390x844_RESPONSIVE_VIEWPORT_PASS_PHYSICAL_PHONE_NOT_TESTED"
     }
