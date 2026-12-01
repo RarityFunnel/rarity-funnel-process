@@ -137,8 +137,8 @@
     },
     {
       "path": "assets/rf-sources.css",
-      "bytes": 11510,
-      "sha256": "815b3c7dd7f7e89811bae3460a0201ea1a0fc8438753648fdf0207cba289144d"
+      "bytes": 11531,
+      "sha256": "5549a4253e17d4b45a19363c6877f6d9dc43815e5359ab47e5a2327c0140d27f"
     },
     {
       "path": "assets/rf-sources.js",
@@ -392,8 +392,8 @@
     },
     {
       "path": "process/implementation/2026-12-01_viewer-public-cleanup.md",
-      "bytes": 6164,
-      "sha256": "194ac95465afeb3919d651d368682b0ea3704c071585a91c6f46dac80d440cb7"
+      "bytes": 6727,
+      "sha256": "5ed8de4782179d8848a9427ece807a4ca938c77b8b00dafd5607b9860855fbb0"
     },
     {
       "path": "process/proposals/README.md",

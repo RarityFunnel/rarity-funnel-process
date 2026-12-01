@@ -92,3 +92,14 @@ Requested by David (verbatim): «recuerda que Rarity Panel es negro. Tiene toque
   - dates in Updates.
 - **Light theme:** the deeper purple #5b4fb3, following the approved rule for accents on paper white.
 - **Unchanged:** yellow stays for certainty only, and highlights stay white.
+
+## Addendum · subtler purple · 1 December 2026, 15:04
+
+Requested by David (verbatim): «No, no me gustó cómo pusiste el morado. Tiene que ser muy sutil donde lo pongas, como pusiste un poco el amarillo.»
+
+The light purple now appears in only three places, all thin:
+- a 1.5 px line under the active tab;
+- a 2 px bar beside the selected door or section;
+- the underline of links.
+
+Labels, numbers, reference counts and dates are back to grey. Selected fills are neutral. The near-black purple stays only as the faint glow behind the page and in the panels.
