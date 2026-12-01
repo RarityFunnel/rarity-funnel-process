@@ -63,3 +63,15 @@ Requested by David (verbatim): «Aquí sería interesante poner arriba cuántas 
 - The filter buttons also show their counts.
 - Every figure follows the selected section.
 - Everything is computed from `card.clase` in the archived JSON. Nothing is typed by hand.
+
+## Addendum · app icon · 1 December 2026, 14:52
+
+Requested by David (verbatim): «el logotipo de Rarity Funnel tiene que ir en el formato de icono que ya estaba hecho. Búscalo.»
+
+- The header now uses the approved app icon v20 «Núcleo», decided by David on 27 November, 10:21 («20 refinada»; record `1jcdGJ-JsWUVfcTJZw4I1bFn5LoJkPakl`).
+  - Dark theme: oscura a sangre 192 (Drive `11DTpLjOQ5PYBuHH4-lu2NfXN6FwgziXc`).
+  - Light theme: clara a sangre 192 (Drive `1tVdQjjKsarD1rFmhb8x45BPRsl_D45qp`).
+  - Rounded corners are applied in CSS, because the bleed files carry no mask.
+- Apple touch icon: oscura a sangre 180 (Drive `1bTwVRssBgeNqCmi-dGF9xGVKLajDtkEZ`).
+- Favicon: 32 and 64 px rounded PNGs scaled from oscura a sangre 512 (Drive `1KZhdmOhZqVjIAdlMHlZ5WAOEsv_Zwzws`).
+- The bare-symbol files from the earlier commit are removed.

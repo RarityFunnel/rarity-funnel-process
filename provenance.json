@@ -262,8 +262,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 11304,
-      "sha256": "b23a40add26230fc08c18b1665047c3c03eaa692bb3561c992b56736f7bb182d"
+      "bytes": 9413,
+      "sha256": "5170a94dff79ca5e0702170c4a7be6e6b0f27a68e02a420bf1b0714a07c4fd44"
     },
     {
       "path": "originals/books/2026-11-13/C04_Correspondencia_320_v01.json",
@@ -362,8 +362,8 @@
     },
     {
       "path": "assets/rf-sources.css",
-      "bytes": 10780,
-      "sha256": "bc3e14f6f51454ac430887b9540bae71916a141a168301bba2abf70582624a36"
+      "bytes": 10906,
+      "sha256": "6ca8669d81cf9b14bba506a4bbbca32d7fc23b07676c272ed08ac78eb2359127"
     },
     {
       "path": "assets/rf-sources.js",
@@ -371,44 +371,44 @@
       "sha256": "4b32341d0badb34c308f0c7aa24df80d10fbb748f3f73c9d237419c60f5e5a26"
     },
     {
-      "path": "assets/icon/favicon.svg",
-      "bytes": 2126,
-      "sha256": "4f7adb11fdd55cb5afeced53bbc3765babf478237e5f8f6d7b164be9199be3bf"
-    },
-    {
-      "path": "assets/icon/rf-icono-16.png",
-      "bytes": 134,
-      "sha256": "099991b574cb908256d0e8dbf410abab6edd04046d8cda5f8ad33d384d5664a4"
-    },
-    {
-      "path": "assets/icon/rf-icono-32.png",
-      "bytes": 171,
-      "sha256": "ab084a7c4b6f9b0ccd7bd49080bd265941acb66e7949d5b8ab48ff76f481ae0a"
-    },
-    {
-      "path": "assets/icon/rf-icono-192.png",
-      "bytes": 1705,
-      "sha256": "79e2816d667a4af41a0134a248ea39dbf53f16e44c5c331483a821a605ad67a0"
-    },
-    {
-      "path": "assets/icon/rf-icono-512.png",
-      "bytes": 6578,
-      "sha256": "41b92bf7796aea02cfd15492e2eabd3aea7b304c1de7bae6a7a75fb0afdcfdf7"
-    },
-    {
-      "path": "assets/icon/rf-icono-apple-180.png",
-      "bytes": 1606,
-      "sha256": "abe9cba67fc8414dbbe8a192e00b19d04ef7fd468f92139dab58606c4628a360"
-    },
-    {
       "path": "process/implementation/2026-12-01_viewer-public-cleanup.md",
-      "bytes": 4447,
-      "sha256": "88490b42926bf7c7177627226f04d4286e79d7495bd3208012427cfcefe997b4"
+      "bytes": 5295,
+      "sha256": "05c1470940d5e4c863dc8ed6857f27d5e2a021c682db291519ffdfb018b0b7ca"
     },
     {
       "path": "process/tests/2026-12-01_viewer-public-cleanup.md",
       "bytes": 786,
       "sha256": "f808b8148682449e1dd651ab4eb266a2416f6469fbd70eb92d096cd648541880"
+    },
+    {
+      "path": "assets/icon/rf-app-icon-dark-180.png",
+      "bytes": 10428,
+      "sha256": "e1301159c8f67b8d2fdad09da2e2573c3889dfff8b2bf67030bc27f32d4803af"
+    },
+    {
+      "path": "assets/icon/rf-app-icon-dark-192.png",
+      "bytes": 11299,
+      "sha256": "1a8b6596113d84f9ddfe014a1dfbde3ffd91ae4cabad72e119fa61874b0c9431"
+    },
+    {
+      "path": "assets/icon/rf-app-icon-dark-32-rounded.png",
+      "bytes": 1617,
+      "sha256": "f90f10eb971034bb58f1c5b8e772bd5190366049351c0162f6bbda0854ebf235"
+    },
+    {
+      "path": "assets/icon/rf-app-icon-dark-512.png",
+      "bytes": 43426,
+      "sha256": "0c145916905bce357e103843edbea02def372e0358e566b2c8dff14551ea0bd4"
+    },
+    {
+      "path": "assets/icon/rf-app-icon-dark-64-rounded.png",
+      "bytes": 3765,
+      "sha256": "4019b5fbf7703198f6331a3529996f0806fab36e0d1b7ada087907053385894d"
+    },
+    {
+      "path": "assets/icon/rf-app-icon-light-192.png",
+      "bytes": 4417,
+      "sha256": "385b39ec4cb73700e42bc415ebd830f4a83efe133c435398afdea4ca658f23a2"
     }
   ],
   "viewer": {
@@ -427,7 +427,7 @@
       "dark (default)",
       "light (paper white)"
     ],
-    "icon": "official Rarity Funnel symbol from the web assets/icono (approved 2026-11-26)",
+    "icon": "app icon v20 «Núcleo» (David, 2026-11-27 10:21; record 1jcdGJ-JsWUVfcTJZw4I1bFn5LoJkPakl): dark/light a sangre, rounded in CSS",
     "internal_project_documentation_shown": false,
     "requested_by": "David, 2026-12-01 14:28 (Panamá)",
     "prepared_by": "Claude lane «analista, revisión, análisis, fuentes»",
