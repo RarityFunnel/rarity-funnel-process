@@ -9,17 +9,18 @@
     "AV-F23": {
       "title": "Calcular un futuro no es observarlo",
       "kind": "Ficha de AlbaView",
+      "clase": "inferimos",
       "claim": "El pasado del recorrido se reconstruye con luz, ondas gravitacionales, rocas, experimentos y modelos. El futuro se calcula prolongando leyes y condiciones, o ensayando cómo cambiaría la historia bajo supuestos diferentes. Las observaciones actuales pueden limitar esos supuestos; no muestran el desenlace futuro.",
       "aporta": "El mapa de referencia prolonga una expansión compatible con energía oscura constante. A medida que disminuye la formación estelar, las estrellas existentes agotan su combustible. Algunas dejan enanas blancas, que se enfrían; otras producen remanentes más compactos. Los tiempos dependen de la masa y del proceso. No hay un interruptor que apague todas las estrellas a la vez.\n\nLas eras de Adams y Laughlin ordenan procesos por potencias de diez. Su rama más remota incorpora hipótesis adicionales, como la desintegración del protón y la evaporación de agujeros negros. Si cambia uno de esos supuestos, cambia el mapa. La era oscura no es una nada absoluta: contempla materia muy dispersa y radiación, sin una fecha de apagado total.",
       "limites": "",
+      "fecha": "1997 · 2020",
+      "fig": null,
+      "sec": null,
       "paras": [
         "El pasado del recorrido se reconstruye con luz, ondas gravitacionales, rocas, experimentos y modelos. El futuro se calcula prolongando leyes y condiciones, o ensayando cómo cambiaría la historia bajo supuestos diferentes. Las observaciones actuales pueden limitar esos supuestos; no muestran el desenlace futuro.",
         "El mapa de referencia prolonga una expansión compatible con energía oscura constante. A medida que disminuye la formación estelar, las estrellas existentes agotan su combustible. Algunas dejan enanas blancas, que se enfrían; otras producen remanentes más compactos. Los tiempos dependen de la masa y del proceso. No hay un interruptor que apague todas las estrellas a la vez.",
         "Las eras de Adams y Laughlin ordenan procesos por potencias de diez. Su rama más remota incorpora hipótesis adicionales, como la desintegración del protón y la evaporación de agujeros negros. Si cambia uno de esos supuestos, cambia el mapa. La era oscura no es una nada absoluta: contempla materia muy dispersa y radiación, sin una fecha de apagado total."
       ],
-      "fecha": "1997 · 2020",
-      "fig": null,
-      "sec": null,
       "refs": [
         {
           "n": null,
@@ -60,24 +61,24 @@
           "key": "STARS",
           "year": ""
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F23"
+      ]
     },
     "AV-F25": {
       "title": "El protón y una desintegración todavía no observada",
       "kind": "Ficha de AlbaView",
+      "clase": "sabemos",
       "claim": "El protón es un objeto cuántico compuesto. Tiene tres quarks de valencia —dos de tipo up y uno down—, además de gluones y pares quark-antiquark. Dibujarlo como tres piezas ayuda a reconocer su composición, pero no representa tres bolitas que puedan salir sueltas: la interacción fuerte confina los quarks.",
-      "aporta": "Algunas teorías de gran unificación predicen procesos que transformarían un protón en otras partículas. No todas predicen los mismos canales ni los mismos tiempos. No se ha confirmado una desintegración del protón. Super-Kamiokande publicó en 2020 límites inferiores de vida media parcial de 2,4 × 10³⁴ años para p → e⁺π⁰ y 1,6 × 10³⁴ años para p → μ⁺π⁰, al 90 % de confianza.\n\nEsos límites se obtienen vigilando muchísimos protones y buscando sucesos característicos. No significan que cada protón tenga garantizado un tiempo mínimo de espera. Hyper-Kamiokande está en construcción; la planificación oficial cotejada apunta al inicio de operación en 2028, no a una observación ya realizada.\n\nSi el protón decae, la materia de muchos remanentes acabaría transformándose. Si es estable, esa parte del futuro sería distinta. La campana mantiene visible esta condición.",
+      "aporta": "Algunas teorías de gran unificación predicen procesos que transformarían un protón en otras partículas. No todas predicen los mismos canales ni los mismos tiempos. No se ha confirmado una desintegración del protón. Super-Kamiokande publicó en 2020 límites inferiores de vida media parcial de 2,4 × 10³⁴ años para p → e⁺π⁰ y 1,6 × 10³⁴ años para p → μ⁺π⁰, al 90 % de confianza.\n\nEsos límites se obtienen vigilando muchísimos protones y buscando sucesos característicos. No significan que cada protón tenga garantizado un tiempo mínimo de espera. Hyper-Kamiokande está en construcción; la planificación oficial cotejada apunta al inicio de operación en 2028, no a una observación ya realizada.\n\nSi el protón decae, la materia de muchos remanentes acabaría transformándose. Si es estable, esa parte del futuro sería distinta. La línea del tiempo mantiene visible esta condición.",
       "limites": "",
+      "fecha": "1997 · 2020",
+      "fig": null,
+      "sec": null,
       "paras": [
         "El protón es un objeto cuántico compuesto. Tiene tres quarks de valencia —dos de tipo up y uno down—, además de gluones y pares quark-antiquark. Dibujarlo como tres piezas ayuda a reconocer su composición, pero no representa tres bolitas que puedan salir sueltas: la interacción fuerte confina los quarks.",
         "Algunas teorías de gran unificación predicen procesos que transformarían un protón en otras partículas. No todas predicen los mismos canales ni los mismos tiempos. No se ha confirmado una desintegración del protón. Super-Kamiokande publicó en 2020 límites inferiores de vida media parcial de 2,4 × 10³⁴ años para p → e⁺π⁰ y 1,6 × 10³⁴ años para p → μ⁺π⁰, al 90 % de confianza.",
         "Esos límites se obtienen vigilando muchísimos protones y buscando sucesos característicos. No significan que cada protón tenga garantizado un tiempo mínimo de espera. Hyper-Kamiokande está en construcción; la planificación oficial cotejada apunta al inicio de operación en 2028, no a una observación ya realizada.",
-        "Si el protón decae, la materia de muchos remanentes acabaría transformándose. Si es estable, esa parte del futuro sería distinta. La campana mantiene visible esta condición."
+        "Si el protón decae, la materia de muchos remanentes acabaría transformándose. Si es estable, esa parte del futuro sería distinta. La línea del tiempo mantiene visible esta condición."
       ],
-      "fecha": "1997 · 2020",
-      "fig": null,
-      "sec": null,
       "refs": [
         {
           "n": null,
@@ -131,12 +132,12 @@
           "key": "Ada97",
           "year": "1997"
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F25"
+      ]
     },
     "era-agujeros": {
       "title": "La era de los agujeros negros",
       "kind": "Modelo",
+      "clase": "no-sabemos",
       "claim": "En la rama que supone decaimiento del protón y evaporación de Hawking, los agujeros negros llegan a dominar los restos astrofísicos, aproximadamente entre 10³⁸ y 10¹⁰⁰ años. También hay partículas y radiación.",
       "aporta": "En el escenario de Adams y Laughlin, los de masa estelar se evaporan antes que los más masivos. Los tiempos dependen de la masa y de los supuestos del modelo.",
       "limites": "Dominio condicionado de agujeros negros entre remanentes, con partículas/radiación también presentes; no exclusivamente agujeros negros. La era existe, tal como está dibujada, solo si la anterior terminó como supone la rama canónica. 10¹⁰⁰ es un orden de magnitud, no una pared. Ilustración 13: esquema de un agujero negro con material alrededor. La luz procede de su entorno; desde dentro del horizonte no puede escapar.",
@@ -147,7 +148,7 @@
         {
           "n": 64,
           "internal": false,
-          "text": "Adams y Laughlin, «A dying universe» (Era de Agujeros Negros, 38 < η < 100; condicional a J5, estatuto visible).",
+          "text": "Adams y Laughlin, «A dying universe» (Era de Agujeros Negros, 38 < η < 100; condicionada al decaimiento del protón).",
           "urls": [
             "https://doi.org/10.1103/RevModPhys.69.337"
           ],
@@ -165,7 +166,7 @@
         {
           "n": null,
           "internal": false,
-          "text": "John Wheeler, testimonio sobre el uso del nombre en 1967; grabado en 1996. Conservar popularizó, no prioridad absoluta.",
+          "text": "John Wheeler, testimonio sobre el uso del nombre en 1967; grabado en 1996. Popularizó el nombre; no se le atribuye la primera acuñación.",
           "urls": [
             "https://www.webofstories.com/play/john.wheeler/83"
           ],
@@ -176,18 +177,19 @@
     "AV-F26": {
       "title": "La evaporación de un agujero negro",
       "kind": "Ficha de AlbaView",
+      "clase": "no-sabemos",
       "claim": "Hawking calculó que los efectos cuánticos en un espacio-tiempo con horizonte producen radiación. Un agujero negro que pierde más energía de la que recibe reduce su masa. Es una predicción semiclasica; no se ha confirmado observacionalmente la evaporación de un agujero negro astronómico.",
       "aporta": "En el modelo ideal de un agujero negro sin giro ni carga, aislado y sin aporte de materia, la duración característica de la evaporación crece con el cubo de su masa. Duplicar la masa multiplica aproximadamente por ocho esa duración. La acreción, el entorno, el giro y las partículas que pueden emitirse modifican la evolución.\n\nLa cifra 10¹⁰⁰ años sirve en este recorrido como horizonte de un escenario de futuro remoto. No es una edad medida de los agujeros negros más grandes. Con la fórmula ideal de Schwarzschild, un agujero negro de 10¹⁰ masas solares da aproximadamente 2,1 × 10⁹⁷ años; no debe asociarse esa masa a 10¹⁰⁰ sin cambiar los supuestos.\n\nTambién se estudian análogos de laboratorio. Steinhauer observó en 2016 correlaciones de radiación análoga en un condensado de Bose–Einstein. Allí el horizonte se refiere a propagación de excitaciones en un medio: no se creó un agujero negro gravitatorio ni se observó evaporación astronómica. Esa evidencia no elimina la reserva del mapa.",
       "limites": "",
+      "fecha": "1975 · 1997 · 2016",
+      "fig": null,
+      "sec": null,
       "paras": [
         "Hawking calculó que los efectos cuánticos en un espacio-tiempo con horizonte producen radiación. Un agujero negro que pierde más energía de la que recibe reduce su masa. Es una predicción semiclasica; no se ha confirmado observacionalmente la evaporación de un agujero negro astronómico.",
         "En el modelo ideal de un agujero negro sin giro ni carga, aislado y sin aporte de materia, la duración característica de la evaporación crece con el cubo de su masa. Duplicar la masa multiplica aproximadamente por ocho esa duración. La acreción, el entorno, el giro y las partículas que pueden emitirse modifican la evolución.",
         "La cifra 10¹⁰⁰ años sirve en este recorrido como horizonte de un escenario de futuro remoto. No es una edad medida de los agujeros negros más grandes. Con la fórmula ideal de Schwarzschild, un agujero negro de 10¹⁰ masas solares da aproximadamente 2,1 × 10⁹⁷ años; no debe asociarse esa masa a 10¹⁰⁰ sin cambiar los supuestos.",
         "También se estudian análogos de laboratorio. Steinhauer observó en 2016 correlaciones de radiación análoga en un condensado de Bose–Einstein. Allí el horizonte se refiere a propagación de excitaciones en un medio: no se creó un agujero negro gravitatorio ni se observó evaporación astronómica. Esa evidencia no elimina la reserva del mapa."
       ],
-      "fecha": "1975 · 1997 · 2016",
-      "fig": null,
-      "sec": null,
       "refs": [
         {
           "n": null,
@@ -228,15 +230,15 @@
           "key": "ANALOGO16",
           "year": "2016"
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F26"
+      ]
     },
     "hawking": {
       "title": "La evaporación de Hawking",
       "kind": "Modelo",
+      "clase": "no-sabemos",
       "claim": "Los agujeros negros se evaporarían lentísimamente; nunca se ha observado en uno real.",
       "aporta": "Stephen Hawking derivó en 1974 que un agujero negro emite radiación térmica al aplicar teoría cuántica de campos a su horizonte.",
-      "limites": "Es una predicción teórica, nunca observada en agujeros negros astrofísicos. Las edades por masa siguen en revisión en el expediente.",
+      "limites": "Es una predicción teórica, nunca observada en agujeros negros astrofísicos.",
       "fecha": "Hawking, 1974",
       "fig": null,
       "sec": "III.8",
@@ -249,19 +251,13 @@
             "https://doi.org/10.1038/248030a0"
           ],
           "type": "fuente académica o institucional"
-        },
-        {
-          "n": 68,
-          "internal": true,
-          "text": "Documentación del proyecto · Nota editorial. Actualización N02 (15-oct-2026): el texto histórico conserva η ≈ 65 mientras su referencia adicional da ~6×10⁶⁷ años para masa solar aislada; se requiere reconciliar masa, fórmula y normalización antes de llevar una cifra precisa a pantalla. No se ha certificado la equivalencia de esos valores. La evaporación de Hawking astrofísica se trata como predicción teórica.",
-          "urls": [],
-          "type": "documentación autoral/editorial"
         }
       ]
     },
     "masa-cubo": {
       "title": "El doble de masa, ocho veces más tiempo",
       "kind": "Modelo",
+      "clase": "inferimos",
       "claim": "En el modelo idealizado, la duración de la evaporación crece con el cubo de la masa.",
       "aporta": "Duración ∝ M³: con el doble de masa, 2 × 2 × 2 = 8 veces más tiempo.",
       "limites": "Supone un agujero negro aislado, sin carga ni rotación. La materia y la radiación del entorno pueden retrasar la pérdida neta de masa.",
@@ -292,12 +288,14 @@
     "gw150914": {
       "title": "GW150914 · señal y traducción a sonido",
       "kind": "Detección; sonificación identificada por estado",
+      "clase": "sabemos",
       "claim": "LIGO detectó directamente GW150914 el 14-sep-2015, una señal de fusión de dos agujeros negros.",
-      "aporta": "El archivo incluido es GW150914_H1_shifted.wav: datos del detector Hanford, blanqueados y filtrados en banda, con frecuencia elevada 400 Hz para facilitar la escucha. No es una plantilla teórica ni el registro instrumental sin procesar. El tañido artístico posterior es otro sonido y debe identificarse por separado.",
-      "limites": "La onda gravitacional no era sonido acústico en el vacío. Identificar si se reproduce este archivo, una recreación o ningún audio; cargar el archivo no demuestra que se haya oído. No usar distancia de luminosidad dividida por c como tiempo de viaje.",
+      "aporta": "El archivo incluido es GW150914_H1_shifted.wav: datos del detector Hanford, blanqueados y filtrados en banda, con frecuencia elevada 400 Hz para facilitar la escucha. No es una plantilla teórica ni el registro instrumental sin procesar. La deformación máxima fue de 1,0 × 10⁻²¹: en brazos de 4 kilómetros, unos 4 × 10⁻¹⁸ metros, alrededor de una milésima del tamaño de un protón (unos 10⁻¹⁵ metros).",
+      "limites": "La onda gravitacional no era sonido acústico en el vacío. La fuente sitúa la fusión a z ≈ 0,09 (+0,03/−0,04): con el modelo de referencia, entre unos 700 y 1.600 millones de años de viaje, y unos 1.200 millones con el valor central.",
       "fecha": "Artículo 2016; archivo y licencia cotejados 23-oct-2026",
       "fig": null,
       "sec": "III.8",
+      "audio_credit": "Datos de LIGO, distribuidos por GWOSC, servicio de las colaboraciones LIGO, Virgo y KAGRA. Audio H1 procesado por GWOSC, con desplazamiento de frecuencia +400 Hz. CC BY 4.0. Reproducción de AlbaView con ajuste de ganancia y compresión dinámica; tañido artístico separado. Su uso no implica respaldo de las colaboraciones.",
       "refs": [
         {
           "n": 70,
@@ -339,23 +337,23 @@
             "https://creativecommons.org/licenses/by/4.0/"
           ]
         }
-      ],
-      "audio_credit": "Datos de LIGO, distribuidos por GWOSC, servicio de las colaboraciones LIGO, Virgo y KAGRA. Audio H1 procesado por GWOSC, con desplazamiento de frecuencia +400 Hz. CC BY 4.0. Reproducción de AlbaView con ajuste de ganancia y compresión dinámica; tañido artístico separado. Su uso no implica respaldo de las colaboraciones."
+      ]
     },
     "AV-F27": {
       "title": "GW150914: de la señal al sonido",
       "kind": "Ficha de AlbaView",
+      "clase": "sabemos",
       "claim": "LIGO utiliza interferómetros láser con brazos de cuatro kilómetros para medir variaciones extremadamente pequeñas de sus longitudes relativas. El 14 de septiembre de 2015 detectó GW150914, una señal compatible con la fusión de dos agujeros negros. El resultado se publicó en 2016. El Nobel de Física de 2017 reconoció a Rainer Weiss, Barry Barish y Kip Thorne por sus contribuciones al detector y a la observación de ondas gravitacionales.",
-      "aporta": "Las masas y la distancia se infieren comparando la forma y amplitud de la señal con modelos relativistas, con incertidumbres. La publicación original estimó una distancia de luminosidad de 410 Mpc, con un intervalo amplio. Traducirla a tiempo de viaje requiere cosmología; «hace más de mil millones de años» es un redondeo divulgativo admisible, no la división exacta de esa distancia por la velocidad de la luz.\n\nLas ondas gravitacionales no son sonido que haya atravesado el vacío. Podemos convertir el registro en audio. Parte del chirp original ya está en frecuencias audibles; GWOSC ofrece además una versión desplazada 400 Hz para facilitar la escucha. Debe identificarse si lo que suena es ese registro procesado, una recreación o ninguna pista. La lectura del kit sin audio confirma la existencia de estados separados, pero no autentica el archivo sonoro de una integración posterior.",
+      "aporta": "Las masas y la distancia se infieren comparando la forma y amplitud de la señal con modelos relativistas, con incertidumbres. La publicación original estimó una distancia de luminosidad de 410 Mpc, con un intervalo amplio. Traducirla a tiempo de viaje requiere cosmología; «hace más de mil millones de años» es un redondeo divulgativo admisible, no la división exacta de esa distancia por la velocidad de la luz.\n\nLas ondas gravitacionales no son sonido que haya atravesado el vacío. Podemos convertir el registro en audio. Parte del chirp original ya está en frecuencias audibles; GWOSC ofrece además una versión desplazada 400 Hz para facilitar la escucha. En AlbaView suena esa versión desplazada: datos reales del detector, no una recreación.",
       "limites": "",
-      "paras": [
-        "LIGO utiliza interferómetros láser con brazos de cuatro kilómetros para medir variaciones extremadamente pequeñas de sus longitudes relativas. El 14 de septiembre de 2015 detectó GW150914, una señal compatible con la fusión de dos agujeros negros. El resultado se publicó en 2016. El Nobel de Física de 2017 reconoció a Rainer Weiss, Barry Barish y Kip Thorne por sus contribuciones al detector y a la observación de ondas gravitacionales.",
-        "Las masas y la distancia se infieren comparando la forma y amplitud de la señal con modelos relativistas, con incertidumbres. La publicación original estimó una distancia de luminosidad de 410 Mpc, con un intervalo amplio. Traducirla a tiempo de viaje requiere cosmología; «hace más de mil millones de años» es un redondeo divulgativo admisible, no la división exacta de esa distancia por la velocidad de la luz.",
-        "Las ondas gravitacionales no son sonido que haya atravesado el vacío. Podemos convertir el registro en audio. Parte del chirp original ya está en frecuencias audibles; GWOSC ofrece además una versión desplazada 400 Hz para facilitar la escucha. Debe identificarse si lo que suena es ese registro procesado, una recreación o ninguna pista. La lectura del kit sin audio confirma la existencia de estados separados, pero no autentica el archivo sonoro de una integración posterior."
-      ],
       "fecha": "2016 · 2017",
       "fig": null,
       "sec": null,
+      "paras": [
+        "LIGO utiliza interferómetros láser con brazos de cuatro kilómetros para medir variaciones extremadamente pequeñas de sus longitudes relativas. El 14 de septiembre de 2015 detectó GW150914, una señal compatible con la fusión de dos agujeros negros. El resultado se publicó en 2016. El Nobel de Física de 2017 reconoció a Rainer Weiss, Barry Barish y Kip Thorne por sus contribuciones al detector y a la observación de ondas gravitacionales.",
+        "Las masas y la distancia se infieren comparando la forma y amplitud de la señal con modelos relativistas, con incertidumbres. La publicación original estimó una distancia de luminosidad de 410 Mpc, con un intervalo amplio. Traducirla a tiempo de viaje requiere cosmología; «hace más de mil millones de años» es un redondeo divulgativo admisible, no la división exacta de esa distancia por la velocidad de la luz.",
+        "Las ondas gravitacionales no son sonido que haya atravesado el vacío. Podemos convertir el registro en audio. Parte del chirp original ya está en frecuencias audibles; GWOSC ofrece además una versión desplazada 400 Hz para facilitar la escucha. En AlbaView suena esa versión desplazada: datos reales del detector, no una recreación."
+      ],
       "refs": [
         {
           "n": null,
@@ -395,22 +393,8 @@
           "lim": "Historia del reconocimiento; cifras detalladas de la señal se toman del artículo GW150914.",
           "key": "NOBEL17",
           "year": "2017"
-        },
-        {
-          "n": null,
-          "internal": true,
-          "text": "Claude, RF_r15_WORKING_v03: Kit Revision Interfaz",
-          "urls": [
-            "https://drive.google.com/file/d/1rqJQ__gSPR7iEOmPMYqjXa2yPyL5RRJ0/view"
-          ],
-          "type": "fuente académica o institucional",
-          "loc": "RF_r15/albaview.html: LOG_MAX, xLog, radiusFrac, rTicks, gwState y GWOSC",
-          "lim": "Antecedente03-nov, anterior a tabla04-nov; no prueba visual ni funcional de una futura integración.",
-          "key": "KIT",
-          "year": ""
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F27"
+      ]
     }
   },
   "book_source_apparatus": [

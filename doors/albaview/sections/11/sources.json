@@ -9,17 +9,18 @@
     "AV-F23": {
       "title": "Calcular un futuro no es observarlo",
       "kind": "Ficha de AlbaView",
+      "clase": "inferimos",
       "claim": "El pasado del recorrido se reconstruye con luz, ondas gravitacionales, rocas, experimentos y modelos. El futuro se calcula prolongando leyes y condiciones, o ensayando cómo cambiaría la historia bajo supuestos diferentes. Las observaciones actuales pueden limitar esos supuestos; no muestran el desenlace futuro.",
       "aporta": "El mapa de referencia prolonga una expansión compatible con energía oscura constante. A medida que disminuye la formación estelar, las estrellas existentes agotan su combustible. Algunas dejan enanas blancas, que se enfrían; otras producen remanentes más compactos. Los tiempos dependen de la masa y del proceso. No hay un interruptor que apague todas las estrellas a la vez.\n\nLas eras de Adams y Laughlin ordenan procesos por potencias de diez. Su rama más remota incorpora hipótesis adicionales, como la desintegración del protón y la evaporación de agujeros negros. Si cambia uno de esos supuestos, cambia el mapa. La era oscura no es una nada absoluta: contempla materia muy dispersa y radiación, sin una fecha de apagado total.",
       "limites": "",
+      "fecha": "1997 · 2020",
+      "fig": null,
+      "sec": null,
       "paras": [
         "El pasado del recorrido se reconstruye con luz, ondas gravitacionales, rocas, experimentos y modelos. El futuro se calcula prolongando leyes y condiciones, o ensayando cómo cambiaría la historia bajo supuestos diferentes. Las observaciones actuales pueden limitar esos supuestos; no muestran el desenlace futuro.",
         "El mapa de referencia prolonga una expansión compatible con energía oscura constante. A medida que disminuye la formación estelar, las estrellas existentes agotan su combustible. Algunas dejan enanas blancas, que se enfrían; otras producen remanentes más compactos. Los tiempos dependen de la masa y del proceso. No hay un interruptor que apague todas las estrellas a la vez.",
         "Las eras de Adams y Laughlin ordenan procesos por potencias de diez. Su rama más remota incorpora hipótesis adicionales, como la desintegración del protón y la evaporación de agujeros negros. Si cambia uno de esos supuestos, cambia el mapa. La era oscura no es una nada absoluta: contempla materia muy dispersa y radiación, sin una fecha de apagado total."
       ],
-      "fecha": "1997 · 2020",
-      "fig": null,
-      "sec": null,
       "refs": [
         {
           "n": null,
@@ -60,24 +61,24 @@
           "key": "STARS",
           "year": ""
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F23"
+      ]
     },
     "AV-F28": {
       "title": "Tres futuros y sus condiciones",
       "kind": "Ficha de AlbaView",
+      "clase": "no-sabemos",
       "claim": "La Gran Congelación es el escenario de referencia al prolongar ΛCDM con una constante cosmológica positiva. La expansión continúa, la formación de estrellas disminuye y los procesos se vuelven cada vez más dispersos. No tiene una fecha de apagado total. Las etapas más remotas añaden supuestos sobre protones y agujeros negros.",
       "aporta": "El Gran Desgarramiento —también llamado Big Rip— aparece en algunos modelos de energía oscura con una dinámica particular. En el ejemplo clásico de Caldwell y colaboradores, una ecuación de estado w < −1 mantenida lleva a una expansión que termina destruyendo estructuras ligadas. No toda energía oscura variable produce ese final, y una preferencia estadística por dinámica no lo confirma.\n\nLa Gran Implosión requiere que la expansión pueda detenerse y convertirse en contracción. Reducir una energía oscura que sigue siendo positiva no basta por sí solo. Existen modelos con una evolución del campo y su potencial que permiten el cambio de signo o de régimen necesario. Andrei, Ijjas y Steinhardt mostraron en 2022 un ejemplo con transición a contracción muy próxima en términos cosmológicos; era una posibilidad compatible con los datos examinados entonces, no una predicción confirmada ni un ajuste revalidado aquí con todos los datos de 2026.\n\nNo hay un calendario universal que obligue a todos estos modelos a comenzar sus cambios después de la muerte del Sol. Tampoco hay probabilidades establecidas para repartir entre tres dibujos. Las observaciones actuales limitan modelos y condiciones; el desenlace sigue abierto.",
       "limites": "",
+      "fecha": "1997 · 2003 · 2020 · 2022 · 2025",
+      "fig": null,
+      "sec": null,
       "paras": [
         "La Gran Congelación es el escenario de referencia al prolongar ΛCDM con una constante cosmológica positiva. La expansión continúa, la formación de estrellas disminuye y los procesos se vuelven cada vez más dispersos. No tiene una fecha de apagado total. Las etapas más remotas añaden supuestos sobre protones y agujeros negros.",
         "El Gran Desgarramiento —también llamado Big Rip— aparece en algunos modelos de energía oscura con una dinámica particular. En el ejemplo clásico de Caldwell y colaboradores, una ecuación de estado w < −1 mantenida lleva a una expansión que termina destruyendo estructuras ligadas. No toda energía oscura variable produce ese final, y una preferencia estadística por dinámica no lo confirma.",
         "La Gran Implosión requiere que la expansión pueda detenerse y convertirse en contracción. Reducir una energía oscura que sigue siendo positiva no basta por sí solo. Existen modelos con una evolución del campo y su potencial que permiten el cambio de signo o de régimen necesario. Andrei, Ijjas y Steinhardt mostraron en 2022 un ejemplo con transición a contracción muy próxima en términos cosmológicos; era una posibilidad compatible con los datos examinados entonces, no una predicción confirmada ni un ajuste revalidado aquí con todos los datos de 2026.",
         "No hay un calendario universal que obligue a todos estos modelos a comenzar sus cambios después de la muerte del Sol. Tampoco hay probabilidades establecidas para repartir entre tres dibujos. Las observaciones actuales limitan modelos y condiciones; el desenlace sigue abierto."
       ],
-      "fecha": "1997 · 2003 · 2020 · 2022 · 2025",
-      "fig": null,
-      "sec": null,
       "refs": [
         {
           "n": null,
@@ -144,12 +145,12 @@
           "key": "Kar25d",
           "year": "2025"
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F28"
+      ]
     },
     "era-oscura": {
       "title": "Después de 10¹⁰⁰ años",
       "kind": "Modelo",
+      "clase": "no-sabemos",
       "claim": "En este escenario condicionado, situamos más allá de unos 10¹⁰⁰ años el comienzo de la era oscura; no el final del tiempo.",
       "aporta": "La clasificación de eras deja η > 100 abierto. Pueden quedar partículas y radiación aunque hayan desaparecido las grandes fuentes luminosas.",
       "limites": "Etapa condicionada del recorrido; no supone la desaparición de todos los fotones ni el final del tiempo. Es el comienzo de una era en un escenario condicionado, no una frontera universal ni una fecha final.",
@@ -160,7 +161,7 @@
         {
           "n": 72,
           "internal": false,
-          "text": "Adams y Laughlin, «A dying universe» (Era Oscura, η > 100, abierta por arriba; tabla E4 del sello S-η).",
+          "text": "Adams y Laughlin, «A dying universe» (Era Oscura, η > 100, abierta por arriba).",
           "urls": [
             "https://doi.org/10.1103/RevModPhys.69.337"
           ],
@@ -169,23 +170,20 @@
         {
           "n": 15,
           "internal": false,
-          "text": "Adams y Laughlin, «A dying universe» (calificación 3 del sello S-η del proyecto: 10¹⁰⁰ años como comienzo de la Era Oscura, no frontera universal).",
+          "text": "Adams y Laughlin, «A dying universe» (10¹⁰⁰ años como comienzo de la Era Oscura, no frontera universal).",
           "urls": [
             "https://doi.org/10.1103/RevModPhys.69.337"
           ],
           "type": "fuente académica o institucional"
         }
-      ],
-      "_before_r15v03": {
-        "limites": "Etapa condicionada del mapa; no desaparición de todos los fotones ni final del tiempo. Es el comienzo de una era en un escenario condicionado, no una frontera universal ni una fecha final."
-      }
+      ]
     },
     "dato-desconocido": {
       "title": "Dato Desconocido",
       "kind": "Texto de autor",
       "claim": "Dato Desconocido nombra, en la propuesta del autor, interrogantes en los extremos de este recorrido: el origen absoluto no tiene una reconstrucción comprobada y el futuro se explora con modelos.",
       "aporta": "El nombre es de David Martán. Su alcance operativo sigue siendo una formulación candidata: una plantilla editorial no constituye una medición ni certifica una frontera física.",
-      "limites": "No afirma que nada haya dejado huellas ni que toda observación futura sea imposible. No demuestra un comienzo o final del mundo. Conservar C-4/WNE/B3 y sus resoluciones vigentes, sin adjudicar aquí un cierre nuevo.",
+      "limites": "No afirma que nada haya dejado huellas ni que toda observación futura sea imposible. No demuestra un comienzo o final del mundo.",
       "fecha": "Asiento del autor, 17-ago-2026",
       "fig": null,
       "sec": "III.10.2",
@@ -202,6 +200,7 @@
     "w-clasificacion": {
       "title": "Lo que decide los finales",
       "kind": "Modelo",
+      "clase": "inferimos",
       "claim": "El futuro lejano depende de cómo se comporte la energía oscura.",
       "aporta": "Se resume en el parámetro w, la razón entre su presión y su densidad: w = −1 es una constante cosmológica; w < −1, el régimen «fantasma»; un w que cambia deja el destino abierto.",
       "limites": "La clasificación ordena escenarios posibles; no dice cuál se cumplirá.",
@@ -223,6 +222,7 @@
     "gran-congelacion": {
       "title": "Gran Congelación (Big Freeze)",
       "kind": "Modelo",
+      "clase": "inferimos",
       "claim": "Si la energía oscura se comporta como una constante cosmológica positiva y se prolongan los demás supuestos, la expansión acelerada continúa: es el escenario de Gran Congelación.",
       "aporta": "Las fuentes estelares se agotan y se reducen las diferencias que permiten obtener trabajo. La composición remanente depende de la evolución de la materia y de los agujeros negros en la rama elegida.",
       "limites": "Escenario al prolongar el modelo de referencia con constante cosmológica positiva; no consenso cuantificado ni certeza sobre el destino. Es un futuro de referencia condicionado, no un destino observado ni una probabilidad de consenso. No fija una fecha de apagado total. La ausencia de un oyente es una imagen autoral, no un resultado físico demostrado. Ilustración 17: el negro cierra la representación: no significa que hayan desaparecido todas las partículas y la radiación. Los segundos de esta animación no corresponden a una duración cosmológica.",
@@ -270,6 +270,7 @@
     "w-medida": {
       "title": "La medida actual de w",
       "kind": "Medición",
+      "clase": "sabemos",
       "claim": "Las medidas son compatibles con una energía oscura constante.",
       "aporta": "Planck con supernovas y BAO, suponiendo w constante, da w = −1,028 ± 0,031: compatible con −1.",
       "limites": "Compatible hoy no garantiza el mismo comportamiento para siempre. Ilustración 16: a gran escala, las distancias entre regiones no ligadas aumentan con la expansión. La energía oscura es el nombre del componente que, en el modelo, explica su aceleración; su naturaleza sigue abierta. La retícula se estira y sus referencias se separan; no hay un centro privilegiado.",
@@ -280,7 +281,7 @@
         {
           "n": 76,
           "internal": false,
-          "text": "Planck 2018 VI, §7.4, ecuación 50 (cotejo primario del expediente): en la extensión wCDM con w constante y w_a = 0, TT,TE,EE+lowE+lensing+SNe+BAO da w = −1,028 ± 0,031; compatible con w = −1, que ΛCDM fija.",
+          "text": "Planck 2018 VI, §7.4, ecuación 50: en la extensión wCDM con w constante y w_a = 0, TT,TE,EE+lowE+lensing+SNe+BAO da w = −1,028 ± 0,031; compatible con w = −1, que ΛCDM fija.",
           "urls": [
             "https://doi.org/10.1051/0004-6361/201833910"
           ],
@@ -300,9 +301,10 @@
     "big-rip": {
       "title": "Gran Desgarramiento (Big Rip)",
       "kind": "Escenario condicional",
+      "clase": "no-sabemos",
       "claim": "Si la energía oscura entrara en un régimen fantasma persistente, la expansión separaría galaxias, estrellas y átomos en un tiempo finito.",
       "aporta": "La fórmula de Caldwell, Kamionkowski y Weinberg calcula el tiempo restante para cada w constante menor que −1: por ejemplo, unos 23.400 millones de años si w fuera −1,5.",
-      "limites": "Es un cálculo condicional, no un pronóstico. Las mediciones son compatibles con w = −1. La tabla omite a propósito valores indistinguibles de la medición.",
+      "limites": "Es un cálculo condicional, no un pronóstico. Las mediciones son compatibles con w = −1.",
       "fecha": "Caldwell, Kamionkowski y Weinberg, 2003",
       "fig": "w",
       "sec": "III.10.4 · LE2",
@@ -310,7 +312,7 @@
         {
           "n": 137,
           "internal": false,
-          "text": "Caldwell, Kamionkowski y Weinberg, «Phantom energy» (fórmula y ejemplo histórico). Nota editorial del método: una consulta automática devolvió un homónimo de 2019 sin DOI para el título; fue descartado y la fila carga sobre el artículo real de 2003.",
+          "text": "Caldwell, Kamionkowski y Weinberg, «Phantom energy» (fórmula y ejemplo histórico).",
           "urls": [
             "https://doi.org/10.1103/PhysRevLett.91.071301"
           ],
@@ -340,9 +342,10 @@
     "big-crunch": {
       "title": "Gran Implosión (Big Crunch)",
       "kind": "Pregunta abierta",
+      "clase": "no-sabemos",
       "claim": "Con los datos actuales no hay una trayectoria de recolapso respaldada; por eso se dibuja punteada.",
       "aporta": "Un recolapso exigiría geometría cerrada, una constante cosmológica negativa o una energía oscura que cambie de signo. La curvatura medida es compatible con un universo plano (Ω_k = 0,0007 ± 0,0019).",
-      "limites": "Ausencia marcada, no escenario refutado: un colapso por dinámica de campos sigue siendo lógicamente posible y el pasado no determina por completo el futuro. Decisión del autor: el nodo se conserva sin trayectoria; en la experiencia se dibuja con línea punteada.",
+      "limites": "Ausencia marcada, no escenario refutado: un colapso por dinámica de campos sigue siendo lógicamente posible y el pasado no determina por completo el futuro.",
       "fecha": "Planck, 2018 · Kallosh y Linde, 2003",
       "fig": null,
       "sec": "III.10.4 · LE3",
@@ -378,6 +381,7 @@
     "desi": {
       "title": "Una señal que se mueve",
       "kind": "Investigación en curso",
+      "clase": "no-sabemos",
       "claim": "Algunos análisis sugieren que la energía oscura podría cambiar con el tiempo; un análisis de julio de 2026 acercó el valor central a la constante.",
       "aporta": "DESI DR2 (bosque Lyman-α, full-shape): preferencia de 2,7σ combinando con el fondo de microondas y 3,2σ al añadir supernovas DES con calibración Dovekie. Antes, con BAO, era 3,1σ y hasta 4,2σ según el catálogo de supernovas.",
       "limites": "Es un preprint, sin revisión por pares. Los resultados comparten datos y no se promedian. El ajuste describe el rango observado: extrapolarlo al futuro remoto o a la fórmula del Gran Desgarramiento no es legítimo. Ilustración 18: esquema de la incertidumbre · no muestra mediciones en directo.",
@@ -388,7 +392,7 @@
         {
           "n": 143,
           "internal": false,
-          "text": "DESI Collaboration (A. G. Adame et al.), «DESI DR2 Results IV: Alcock-Paczyński Measurements from the Lyman Alpha Forest and Cosmological Constraints», preprint, 29-jul-2026, https://arxiv.org/abs/2607.27410; revisión v3 del 4-ago-2026: https://arxiv.org/pdf/2607.27410v3 — tabla IV y §VI D: 2,7σ (DESI+CMB) y 3,2σ (DESI+CMB+DES-Dovekie); la conclusión imprime 3,1σ; la discrepancia interna se conserva. Sin publicación revisada por pares al corte del expediente (15-oct-2026); el documento no certifica una búsqueda…",
+          "text": "DESI Collaboration (A. G. Adame et al.), «DESI DR2 Results IV: Alcock-Paczyński Measurements from the Lyman Alpha Forest and Cosmological Constraints», preprint, 29-jul-2026, https://arxiv.org/abs/2607.27410; revisión v3 del 4-ago-2026: https://arxiv.org/pdf/2607.27410v3 — tabla IV y §VI D: 2,7σ (DESI+CMB) y 3,2σ (DESI+CMB+DES-Dovekie); la conclusión imprime 3,1σ; la discrepancia interna se conserva. Sin publicación revisada por pares al 15-oct-2026.",
           "urls": [
             "https://arxiv.org/abs/2607.27410",
             "https://arxiv.org/pdf/2607.27410v3"
@@ -408,7 +412,7 @@
         {
           "n": 147,
           "internal": false,
-          "text": "Alcance declarado del ajuste w₀–w_a: Abdul-Karim et al., «DESI DR2 results. II». Límites de extrapolación: Artyom V. Astashenok et al., «Scalar dark energy models mimicking ΛCDM with arbitrary future evolution», Physics Letters B (2012): 145–153, https://doi.org/10.1016/j.physletb.2012.06.017; Frampton y Takahashi, «The fate of dark energy». Decisión del autor sobre w = −0,948: no se imprime — la fuente consta, desde v02, en la bibliografía citada de este manuscrito (DES Collaboration, Physical Review D , 2025,…",
+          "text": "Alcance declarado del ajuste w₀–w_a: Abdul-Karim et al., «DESI DR2 results. II». Límites de extrapolación: Artyom V. Astashenok et al., «Scalar dark energy models mimicking ΛCDM with arbitrary future evolution», Physics Letters B (2012): 145–153, https://doi.org/10.1016/j.physletb.2012.06.017; Frampton y Takahashi, «The fate of dark energy».",
           "urls": [
             "https://doi.org/10.1016/j.physletb.2012.06.017",
             "https://doi.org/10.1103/z2q4-qcdq"
@@ -420,20 +424,21 @@
     "AV-F29": {
       "title": "Qué dice DESI y qué no dice",
       "kind": "Ficha de AlbaView",
+      "clase": "no-sabemos",
       "claim": "DESI construye un mapa tridimensional con posiciones y corrimientos al rojo de millones de objetos. Su distribución conserva una escala característica originada en ondas del plasma temprano: las oscilaciones acústicas bariónicas, o BAO. No son anillos visibles alrededor de cada galaxia. Son una señal estadística que permite comparar distancias y expansión entre épocas.",
-      "aporta": "Los resultados DR2 publicados en 2025 muestran preferencias por una energía oscura dinámica cuando se combinan con otros datos y se ajustan determinados modelos. La combinación BAO y fondo de microondas da una significancia de alrededor de 3,1σ; al añadir distintos conjuntos de supernovas, los valores son aproximadamente 2,8σ, 3,8σ o 4,2σ. Esas cifras pertenecen a combinaciones concretas, no a pruebas independientes que puedan sumarse.\n\nEl primer conjunto, DR1 de 2024, ya apuntaba a esta posibilidad, con cifras distintas: alrededor de 2,6σ para BAO y fondo de microondas, y 2,5σ, 3,5σ o 3,9σ al sumar los tres conjuntos de supernovas. No se intercambian los números de una edición con los de otra.\n\nLa lectura divulgativa de una energía oscura que podría estar debilitándose en épocas recientes es admisible como indicio dentro de esos ajustes. No demuestra una causa física ni permite extrapolar la parametrización sin límite hacia el futuro.\n\nLa ampliación de fuentes incluye los resultados Lyman-alpha anunciados en julio de 2026, cuya nueva medida queda más cerca del modelo de constante cosmológica. El expediente conserva una diferencia histórica de 3,2σ en una tabla y 3,1σ en la conclusión de una versión del análisis: no se funden ni se presentan como dos detecciones. Esta ficha no necesita llevar esa disputa de versión a la voz; mantiene el resultado general como no concluyente. Un rótulo «2024–2025» debe leerse como corte histórico, no como inventario completo del estado de 2026.\n\nDESI restringe cómo calculamos el futuro. No asigna una probabilidad a Gran Congelación, Gran Desgarramiento y Gran Implosión como tres opciones cerradas.",
+      "aporta": "Los resultados DR2 publicados en 2025 muestran preferencias por una energía oscura dinámica cuando se combinan con otros datos y se ajustan determinados modelos. La combinación BAO y fondo de microondas da una significancia de alrededor de 3,1σ; al añadir distintos conjuntos de supernovas, los valores son aproximadamente 2,8σ, 3,8σ o 4,2σ. Esas cifras pertenecen a combinaciones concretas, no a pruebas independientes que puedan sumarse.\n\nEl primer conjunto, DR1 de 2024, ya apuntaba a esta posibilidad, con cifras distintas: alrededor de 2,6σ para BAO y fondo de microondas, y 2,5σ, 3,5σ o 3,9σ al sumar los tres conjuntos de supernovas. No se intercambian los números de una edición con los de otra.\n\nLa lectura divulgativa de una energía oscura que podría estar debilitándose en épocas recientes es admisible como indicio dentro de esos ajustes. No demuestra una causa física ni permite extrapolar la parametrización sin límite hacia el futuro.\n\nLa ampliación de fuentes incluye los resultados Lyman-alpha anunciados en julio de 2026, cuya nueva medida queda más cerca del modelo de constante cosmológica. \n\nDESI restringe cómo calculamos el futuro. No asigna una probabilidad a Gran Congelación, Gran Desgarramiento y Gran Implosión como tres opciones cerradas.",
       "limites": "",
+      "fecha": "2024 · 2025 · 2026",
+      "fig": null,
+      "sec": null,
       "paras": [
         "DESI construye un mapa tridimensional con posiciones y corrimientos al rojo de millones de objetos. Su distribución conserva una escala característica originada en ondas del plasma temprano: las oscilaciones acústicas bariónicas, o BAO. No son anillos visibles alrededor de cada galaxia. Son una señal estadística que permite comparar distancias y expansión entre épocas.",
         "Los resultados DR2 publicados en 2025 muestran preferencias por una energía oscura dinámica cuando se combinan con otros datos y se ajustan determinados modelos. La combinación BAO y fondo de microondas da una significancia de alrededor de 3,1σ; al añadir distintos conjuntos de supernovas, los valores son aproximadamente 2,8σ, 3,8σ o 4,2σ. Esas cifras pertenecen a combinaciones concretas, no a pruebas independientes que puedan sumarse.",
         "El primer conjunto, DR1 de 2024, ya apuntaba a esta posibilidad, con cifras distintas: alrededor de 2,6σ para BAO y fondo de microondas, y 2,5σ, 3,5σ o 3,9σ al sumar los tres conjuntos de supernovas. No se intercambian los números de una edición con los de otra.",
         "La lectura divulgativa de una energía oscura que podría estar debilitándose en épocas recientes es admisible como indicio dentro de esos ajustes. No demuestra una causa física ni permite extrapolar la parametrización sin límite hacia el futuro.",
-        "La ampliación de fuentes incluye los resultados Lyman-alpha anunciados en julio de 2026, cuya nueva medida queda más cerca del modelo de constante cosmológica. El expediente conserva una diferencia histórica de 3,2σ en una tabla y 3,1σ en la conclusión de una versión del análisis: no se funden ni se presentan como dos detecciones. Esta ficha no necesita llevar esa disputa de versión a la voz; mantiene el resultado general como no concluyente. Un rótulo «2024–2025» debe leerse como corte histórico, no como inventario completo del estado de 2026.",
+        "La ampliación de fuentes incluye los resultados Lyman-alpha anunciados en julio de 2026, cuya nueva medida queda más cerca del modelo de constante cosmológica. ",
         "DESI restringe cómo calculamos el futuro. No asigna una probabilidad a Gran Congelación, Gran Desgarramiento y Gran Implosión como tres opciones cerradas."
       ],
-      "fecha": "2024 · 2025 · 2026",
-      "fig": null,
-      "sec": null,
       "refs": [
         {
           "n": null,
@@ -487,14 +492,14 @@
           "key": "DESI26-NEWS",
           "year": "2026"
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F29"
+      ]
     },
     "alternativos": {
       "title": "Otros finales imaginables",
       "kind": "Pregunta abierta",
+      "clase": "no-sabemos",
       "claim": "Rebote, ciclos, cambio del vacío y eones conformes: posibles, no probables.",
-      "aporta": "Rebote: en ciertas teorías de gravedad cuántica una contracción da paso a otra expansión. Ciclos: la secuencia se repite. Vacío: el estado de reposo podría ser metaestable. Eones (Penrose): el final helado de uno sería el comienzo del siguiente.",
+      "aporta": "Rebote: en ciertas teorías de gravedad cuántica una contracción da paso a otra expansión. Ciclos: la secuencia se repite. Vacío: el estado de reposo podría ser metaestable. Eones (Penrose): si las partículas con masa llegaran a desaparecer, el futuro remoto de uno podría enlazarse con el comienzo del siguiente.",
       "limites": "Física no comprobada. «Metaestable» no significa «decaerá»; no se afirma que el universo decaiga tras 10¹⁰⁰ años; el vacío de Higgs no es la energía oscura. Ninguna cifra viaja sin su modelo.",
       "fecha": "Bojowald, 2001 · Steinhardt y Turok, 2002 · Coleman, 1977 · Penrose, 2014 y otros",
       "fig": null,
@@ -588,17 +593,18 @@
     "AV-F14": {
       "title": "Un rebote y otras preguntas sobre el comienzo",
       "kind": "Ficha de AlbaView",
+      "clase": "no-sabemos",
       "claim": "Preguntar por un «antes» presupone que el tiempo puede prolongarse a través del límite que estamos examinando. Algunas propuestas lo permiten; otras cambian el sentido de esa pregunta. Las tres escenas de AlbaView presentan familias de hipótesis, no tres acontecimientos conocidos anteriores a la inflación.",
       "aporta": "En ciertos modelos de cosmología cuántica de lazos, estudiados por Ashtekar, Pawlowski y Singh, una fase de contracción da paso a una fase de expansión mediante un rebote. El cálculo se realiza en modelos cosmológicos con supuestos y simetrías concretos. No demuestra que nuestro universo haya rebotado ni exige imaginar otro universo separado contra el que habría chocado.\n\nLa inflación eterna, revisada por Alan Guth, propone que la expansión inflacionaria puede continuar en unas regiones mientras termina en otras. «Eterna» en ese contexto no prueba que haya durado siempre hacia el pasado. Su inclusión aquí amplía las fuentes; no añade una cuarta escena ni establece un origen confirmado.",
       "limites": "",
+      "fecha": "1983 · 2006 · 2007",
+      "fig": null,
+      "sec": null,
       "paras": [
         "Preguntar por un «antes» presupone que el tiempo puede prolongarse a través del límite que estamos examinando. Algunas propuestas lo permiten; otras cambian el sentido de esa pregunta. Las tres escenas de AlbaView presentan familias de hipótesis, no tres acontecimientos conocidos anteriores a la inflación.",
         "En ciertos modelos de cosmología cuántica de lazos, estudiados por Ashtekar, Pawlowski y Singh, una fase de contracción da paso a una fase de expansión mediante un rebote. El cálculo se realiza en modelos cosmológicos con supuestos y simetrías concretos. No demuestra que nuestro universo haya rebotado ni exige imaginar otro universo separado contra el que habría chocado.",
         "La inflación eterna, revisada por Alan Guth, propone que la expansión inflacionaria puede continuar en unas regiones mientras termina en otras. «Eterna» en ese contexto no prueba que haya durado siempre hacia el pasado. Su inclusión aquí amplía las fuentes; no añade una cuarta escena ni establece un origen confirmado."
       ],
-      "fecha": "1983 · 2006 · 2007",
-      "fig": null,
-      "sec": null,
       "refs": [
         {
           "n": null,
@@ -639,23 +645,23 @@
           "key": "Har83",
           "year": "1983"
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F14"
+      ]
     },
     "AV-F15": {
       "title": "Universos cíclicos",
       "kind": "Ficha de AlbaView",
+      "clase": "no-sabemos",
       "claim": "Los modelos cíclicos estudian historias cosmológicas con fases repetidas. Steinhardt y Turok desarrollaron una propuesta en la que expansión, evolución lenta y contracción se conectan a través de transiciones que requieren física adicional. Repetición no significa que cada ciclo reproduzca exactamente las mismas galaxias ni que el tamaño global deba volver siempre al mismo valor.",
       "aporta": "Estas propuestas intentan explicar propiedades del universo temprano mediante mecanismos diferentes de los modelos inflacionarios más simples. Sus condiciones de transición, estabilidad y predicciones dependen del modelo concreto. No hay una observación que confirme una cadena de ciclos anteriores.\n\nUn universo que se contrae no rebota automáticamente. Tampoco hay que confundir esta familia con la cosmología cíclica conforme de Penrose: esa propuesta relaciona un futuro muy diluido con un nuevo comienzo mediante una construcción diferente.",
       "limites": "",
+      "fecha": "2002",
+      "fig": null,
+      "sec": null,
       "paras": [
         "Los modelos cíclicos estudian historias cosmológicas con fases repetidas. Steinhardt y Turok desarrollaron una propuesta en la que expansión, evolución lenta y contracción se conectan a través de transiciones que requieren física adicional. Repetición no significa que cada ciclo reproduzca exactamente las mismas galaxias ni que el tamaño global deba volver siempre al mismo valor.",
         "Estas propuestas intentan explicar propiedades del universo temprano mediante mecanismos diferentes de los modelos inflacionarios más simples. Sus condiciones de transición, estabilidad y predicciones dependen del modelo concreto. No hay una observación que confirme una cadena de ciclos anteriores.",
         "Un universo que se contrae no rebota automáticamente. Tampoco hay que confundir esta familia con la cosmología cíclica conforme de Penrose: esa propuesta relaciona un futuro muy diluido con un nuevo comienzo mediante una construcción diferente."
       ],
-      "fecha": "2002",
-      "fig": null,
-      "sec": null,
       "refs": [
         {
           "n": null,
@@ -670,23 +676,23 @@
           "key": "Ste01",
           "year": "2002"
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F15"
+      ]
     },
     "AV-F30": {
       "title": "Un vacío que podría ser metaestable",
       "kind": "Ficha de AlbaView",
+      "clase": "no-sabemos",
       "claim": "En física, el vacío contiene campos y tiene una energía asociada. Un estado puede parecer estable frente a pequeñas perturbaciones sin ser el mínimo absoluto: se llama falso vacío o estado metaestable. La pelota en un escalón es una analogía de esa diferencia, no una representación literal del campo de Higgs.",
       "aporta": "Al extrapolar el Modelo Estándar con las masas y acoplamientos medidos, ciertos cálculos sitúan el vacío electrodébil en una región metaestable. El resultado es muy sensible a parámetros como la masa del quark top y a la posible física que no está incluida en la extrapolación.\n\nLas estimaciones centrales publicadas dan vidas medias inmensamente superiores a la edad del universo. Una vida media describe una probabilidad bajo supuestos; no es una fecha programada ni garantiza que un suceso individual solo pueda ocurrir después de ese tiempo. Este escenario sigue siendo una posibilidad teórica, no una alarma observacional ni un destino establecido.",
       "limites": "",
+      "fecha": "2012 · 2018",
+      "fig": null,
+      "sec": null,
       "paras": [
         "En física, el vacío contiene campos y tiene una energía asociada. Un estado puede parecer estable frente a pequeñas perturbaciones sin ser el mínimo absoluto: se llama falso vacío o estado metaestable. La pelota en un escalón es una analogía de esa diferencia, no una representación literal del campo de Higgs.",
         "Al extrapolar el Modelo Estándar con las masas y acoplamientos medidos, ciertos cálculos sitúan el vacío electrodébil en una región metaestable. El resultado es muy sensible a parámetros como la masa del quark top y a la posible física que no está incluida en la extrapolación.",
         "Las estimaciones centrales publicadas dan vidas medias inmensamente superiores a la edad del universo. Una vida media describe una probabilidad bajo supuestos; no es una fecha programada ni garantiza que un suceso individual solo pueda ocurrir después de ese tiempo. Este escenario sigue siendo una posibilidad teórica, no una alarma observacional ni un destino establecido."
       ],
-      "fecha": "2012 · 2018",
-      "fig": null,
-      "sec": null,
       "refs": [
         {
           "n": null,
@@ -714,23 +720,23 @@
           "key": "And17",
           "year": "2018"
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F30"
+      ]
     },
     "AV-F31": {
       "title": "La propuesta de Penrose",
       "kind": "Ficha de AlbaView",
+      "clase": "no-sabemos",
       "claim": "La cosmología cíclica conforme de Roger Penrose propone relacionar el futuro remoto de una etapa cósmica con el comienzo de otra mediante una transformación conforme. Esa transformación conserva relaciones angulares y causales mientras cambia la escala con la que se comparan distancias.",
-      "aporta": "La propuesta requiere supuestos físicos adicionales: en particular, que dejen de existir las escalas de masa que permitirían distinguir físicamente un universo muy grande de uno muy pequeño. Que no haya observadores o relojes disponibles no basta para producir ese resultado. El enfriamiento por sí solo tampoco demuestra una continuación hacia un nuevo comienzo.\n\nLa imagen de dos campanas que se conectan ayuda a representar la hipótesis. No muestra un proceso observado ni convierte la Gran Congelación en un rebote confirmado. Es una posibilidad discutida, diferente de los modelos de contracción y rebote presentados antes.",
+      "aporta": "La propuesta requiere supuestos físicos adicionales: en particular, que dejen de existir las escalas de masa que permitirían distinguir físicamente un universo muy grande de uno muy pequeño. Que no haya observadores o relojes disponibles no basta para producir ese resultado. El enfriamiento por sí solo tampoco demuestra una continuación hacia un nuevo comienzo.\n\nLa imagen de dos líneas del tiempo que se conectan ayuda a representar la hipótesis. No muestra un proceso observado ni convierte la Gran Congelación en un rebote confirmado. Es una posibilidad discutida, diferente de los modelos de contracción y rebote presentados antes.",
       "limites": "",
-      "paras": [
-        "La cosmología cíclica conforme de Roger Penrose propone relacionar el futuro remoto de una etapa cósmica con el comienzo de otra mediante una transformación conforme. Esa transformación conserva relaciones angulares y causales mientras cambia la escala con la que se comparan distancias.",
-        "La propuesta requiere supuestos físicos adicionales: en particular, que dejen de existir las escalas de masa que permitirían distinguir físicamente un universo muy grande de uno muy pequeño. Que no haya observadores o relojes disponibles no basta para producir ese resultado. El enfriamiento por sí solo tampoco demuestra una continuación hacia un nuevo comienzo.",
-        "La imagen de dos campanas que se conectan ayuda a representar la hipótesis. No muestra un proceso observado ni convierte la Gran Congelación en un rebote confirmado. Es una posibilidad discutida, diferente de los modelos de contracción y rebote presentados antes."
-      ],
       "fecha": "",
       "fig": null,
       "sec": null,
+      "paras": [
+        "La cosmología cíclica conforme de Roger Penrose propone relacionar el futuro remoto de una etapa cósmica con el comienzo de otra mediante una transformación conforme. Esa transformación conserva relaciones angulares y causales mientras cambia la escala con la que se comparan distancias.",
+        "La propuesta requiere supuestos físicos adicionales: en particular, que dejen de existir las escalas de masa que permitirían distinguir físicamente un universo muy grande de uno muy pequeño. Que no haya observadores o relojes disponibles no basta para producir ese resultado. El enfriamiento por sí solo tampoco demuestra una continuación hacia un nuevo comienzo.",
+        "La imagen de dos líneas del tiempo que se conectan ayuda a representar la hipótesis. No muestra un proceso observado ni convierte la Gran Congelación en un rebote confirmado. Es una posibilidad discutida, diferente de los modelos de contracción y rebote presentados antes."
+      ],
       "refs": [
         {
           "n": null,
@@ -745,8 +751,7 @@
           "key": "Pen06",
           "year": ""
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F31"
+      ]
     }
   },
   "book_source_apparatus": [

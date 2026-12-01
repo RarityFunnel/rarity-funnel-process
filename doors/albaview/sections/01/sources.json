@@ -9,17 +9,18 @@
     "AV-F01": {
       "title": "Qué explica el Big Bang",
       "kind": "Ficha de AlbaView",
+      "clase": "inferimos",
       "claim": "El modelo del Big Bang caliente describe cómo evoluciona un universo que se expande desde una etapa muy caliente y densa. Relaciona tres conjuntos de pruebas: la expansión cósmica, el fondo de microondas y las abundancias de elementos ligeros. Estas observaciones se apoyan entre sí; no son una fotografía del comienzo absoluto.",
-      "aporta": "La expansión no se representa como una bomba que estalla en un punto dentro de un espacio vacío. A gran escala, cambian las distancias entre regiones del propio universo. El modelo no necesita un centro de explosión ni describe un espacio exterior al que saldría la materia. Tampoco demuestra, por sí solo, que el tiempo empezara en un instante singular.\n\nFred Hoyle empleó «Big Bang» en una emisión de la BBC del 28 de marzo de 1949. El archivo de Hoyle permite documentar esa referencia histórica. En este cotejo no se ha autenticado una grabación original del programa: el enlace disponible conduce al archivo documental, no a un audio verificado. No atribuimos al término una intención burlona como hecho demostrado.",
+      "aporta": "La expansión no se representa como una bomba que estalla en un punto dentro de un espacio vacío. A gran escala, cambian las distancias entre regiones del propio universo. El modelo no necesita un centro de explosión ni describe un espacio exterior al que saldría la materia. Tampoco demuestra, por sí solo, que el tiempo empezara en un instante singular.\n\nFred Hoyle empleó «Big Bang» en una emisión de la BBC del 28 de marzo de 1949. El archivo de Hoyle permite documentar esa referencia histórica. No se ha localizado una grabación original verificada del programa: el enlace lleva al archivo documental. No atribuimos al término una intención burlona como hecho demostrado.",
       "limites": "",
-      "paras": [
-        "El modelo del Big Bang caliente describe cómo evoluciona un universo que se expande desde una etapa muy caliente y densa. Relaciona tres conjuntos de pruebas: la expansión cósmica, el fondo de microondas y las abundancias de elementos ligeros. Estas observaciones se apoyan entre sí; no son una fotografía del comienzo absoluto.",
-        "La expansión no se representa como una bomba que estalla en un punto dentro de un espacio vacío. A gran escala, cambian las distancias entre regiones del propio universo. El modelo no necesita un centro de explosión ni describe un espacio exterior al que saldría la materia. Tampoco demuestra, por sí solo, que el tiempo empezara en un instante singular.",
-        "Fred Hoyle empleó «Big Bang» en una emisión de la BBC del 28 de marzo de 1949. El archivo de Hoyle permite documentar esa referencia histórica. En este cotejo no se ha autenticado una grabación original del programa: el enlace disponible conduce al archivo documental, no a un audio verificado. No atribuimos al término una intención burlona como hecho demostrado."
-      ],
       "fecha": "2020 · 2025",
       "fig": null,
       "sec": null,
+      "paras": [
+        "El modelo del Big Bang caliente describe cómo evoluciona un universo que se expande desde una etapa muy caliente y densa. Relaciona tres conjuntos de pruebas: la expansión cósmica, el fondo de microondas y las abundancias de elementos ligeros. Estas observaciones se apoyan entre sí; no son una fotografía del comienzo absoluto.",
+        "La expansión no se representa como una bomba que estalla en un punto dentro de un espacio vacío. A gran escala, cambian las distancias entre regiones del propio universo. El modelo no necesita un centro de explosión ni describe un espacio exterior al que saldría la materia. Tampoco demuestra, por sí solo, que el tiempo empezara en un instante singular.",
+        "Fred Hoyle empleó «Big Bang» en una emisión de la BBC del 28 de marzo de 1949. El archivo de Hoyle permite documentar esa referencia histórica. No se ha localizado una grabación original verificada del programa: el enlace lleva al archivo documental. No atribuimos al término una intención burlona como hecho demostrado."
+      ],
       "refs": [
         {
           "n": null,
@@ -60,24 +61,24 @@
           "key": "HOYLE",
           "year": ""
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F01"
+      ]
     },
     "AV-F04": {
       "title": "Lo que sabemos del origen de la vida",
       "kind": "Ficha de AlbaView",
+      "clase": "sabemos",
       "claim": "Hay evidencias ampliamente utilizadas de vida de hace aproximadamente 3.500 millones de años. Entre ellas se encuentran depósitos de fuentes termales de unos 3.480 millones de años y estructuras de estromatolitos de unos 3.430 millones, en Australia. Existen indicios propuestos más antiguos, pero su interpretación biológica es discutida. Estas fechas no determinan cuándo apareció la primera vida.",
       "aporta": "El experimento de Miller de 1953 produjo aminoácidos a partir de una mezcla sencilla sometida a descargas eléctricas. No creó vida ni demostró que aquella mezcla reprodujera toda la atmósfera terrestre primitiva. Desde entonces se han reproducido muchos pasos: síntesis de componentes, formación de compartimentos y reacciones de copia de ARN.\n\nEn 2009, Lincoln y Joyce mostraron un sistema de enzimas de ARN que se replican mutuamente con materiales preparados. En 2026, Gianni y colaboradores describieron una pequeña ribozima capaz de sintetizar su propia secuencia y la complementaria en condiciones experimentales controladas. Su rendimiento, fidelidad y condiciones no equivalen a un ciclo autónomo de vida surgido de química sencilla.\n\nLo que sigue abierto es el recorrido completo: cómo se conectaron esos procesos en un sistema capaz de mantenerse, reproducirse y evolucionar. «No hemos reconstruido el recorrido completo» expresa el límite sin borrar los pasos que sí se han conseguido.",
       "limites": "",
+      "fecha": "1953 · 2006 · 2009 · 2015 · 2017 · 2026",
+      "fig": null,
+      "sec": null,
       "paras": [
         "Hay evidencias ampliamente utilizadas de vida de hace aproximadamente 3.500 millones de años. Entre ellas se encuentran depósitos de fuentes termales de unos 3.480 millones de años y estructuras de estromatolitos de unos 3.430 millones, en Australia. Existen indicios propuestos más antiguos, pero su interpretación biológica es discutida. Estas fechas no determinan cuándo apareció la primera vida.",
         "El experimento de Miller de 1953 produjo aminoácidos a partir de una mezcla sencilla sometida a descargas eléctricas. No creó vida ni demostró que aquella mezcla reprodujera toda la atmósfera terrestre primitiva. Desde entonces se han reproducido muchos pasos: síntesis de componentes, formación de compartimentos y reacciones de copia de ARN.",
         "En 2009, Lincoln y Joyce mostraron un sistema de enzimas de ARN que se replican mutuamente con materiales preparados. En 2026, Gianni y colaboradores describieron una pequeña ribozima capaz de sintetizar su propia secuencia y la complementaria en condiciones experimentales controladas. Su rendimiento, fidelidad y condiciones no equivalen a un ciclo autónomo de vida surgido de química sencilla.",
         "Lo que sigue abierto es el recorrido completo: cómo se conectaron esos procesos en un sistema capaz de mantenerse, reproducirse y evolucionar. «No hemos reconstruido el recorrido completo» expresa el límite sin borrar los pasos que sí se han conseguido."
       ],
-      "fecha": "1953 · 2006 · 2009 · 2015 · 2017 · 2026",
-      "fig": null,
-      "sec": null,
       "refs": [
         {
           "n": null,
@@ -183,23 +184,23 @@
           "key": "LIFE26",
           "year": "2026"
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F04"
+      ]
     },
     "AV-F12": {
       "title": "Una continuidad de vida",
       "kind": "Ficha de AlbaView",
+      "clase": "inferimos",
       "claim": "Las semejanzas fundamentales entre los sistemas vivos terrestres apoyan una ascendencia común de la vida conocida. LUCA nombra al último ancestro común universal de los linajes actuales; no a la primera forma de vida ni necesariamente a un individuo aislado.",
       "aporta": "Moody y colaboradores estimaron una antigüedad de alrededor de 4.200 millones de años para LUCA mediante un modelo evolutivo y calibraciones. Es una inferencia cuyo resultado depende del método y los supuestos. No es un fósil datado de esa edad ni cierra la discusión sobre cuándo apareció la vida.\n\nLas evidencias geológicas de unos 3.500 millones de años y los indicios propuestos más antiguos tienen estatutos distintos. Por eso la voz habla aquí de miles de millones de años de continuidad: cada linaje que llega hasta el presente procede de organismos anteriores, aunque cambien sus formas. La exploración de esa historia biológica continúa en LineageMoment.",
       "limites": "",
+      "fecha": "2006 · 2015 · 2017 · 2024",
+      "fig": null,
+      "sec": null,
       "paras": [
         "Las semejanzas fundamentales entre los sistemas vivos terrestres apoyan una ascendencia común de la vida conocida. LUCA nombra al último ancestro común universal de los linajes actuales; no a la primera forma de vida ni necesariamente a un individuo aislado.",
         "Moody y colaboradores estimaron una antigüedad de alrededor de 4.200 millones de años para LUCA mediante un modelo evolutivo y calibraciones. Es una inferencia cuyo resultado depende del método y los supuestos. No es un fósil datado de esa edad ni cierra la discusión sobre cuándo apareció la vida.",
         "Las evidencias geológicas de unos 3.500 millones de años y los indicios propuestos más antiguos tienen estatutos distintos. Por eso la voz habla aquí de miles de millones de años de continuidad: cada linaje que llega hasta el presente procede de organismos anteriores, aunque cambien sus formas. La exploración de esa historia biológica continúa en LineageMoment."
       ],
-      "fecha": "2006 · 2015 · 2017 · 2024",
-      "fig": null,
-      "sec": null,
       "refs": [
         {
           "n": null,
@@ -253,8 +254,7 @@
           "key": "Bel15",
           "year": "2015"
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F12"
+      ]
     },
     "lugar": {
       "title": "Tu lugar y tu hora",
@@ -270,9 +270,9 @@
     "autor-frases": {
       "title": "Nota de autor · The Invisible Line",
       "kind": "Nota de autor",
-      "claim": "Frases autorales que enmarcan la experiencia de mirar el presente desde otras escalas: «El presente parece enorme porque lo habitas desde dentro», «Visto desde dentro, ese punto parece todo lo que existe». La frase del píxel («Tu vida entera ocupa menos de un píxel de la historia del universo») se conserva aquí como texto de autor.",
-      "aporta": "Se conserva el texto histórico en sus referencias. La voz revisada (r12) adapta la comparación del píxel para no convertir una metáfora en una medida universal.",
-      "limites": "Las afirmaciones cuantitativas dentro de una frase autoral también necesitan escala y condiciones. Su autoría no las exime de cotejo.",
+      "claim": "Frases autorales que enmarcan la experiencia de mirar el presente desde otras escalas: «El presente parece enorme porque lo habitas desde dentro», «Visto desde dentro, este momento parece ocuparlo todo». La frase del píxel («Tu vida entera ocupa menos de un píxel de la historia del universo») se conserva aquí como texto de autor.",
+      "aporta": "",
+      "limites": "Las afirmaciones cuantitativas dentro de una frase autoral también necesitan escala y condiciones.",
       "fecha": "Corpus autoral; cotejo 22-oct-2026",
       "fig": null,
       "sec": "III.1",

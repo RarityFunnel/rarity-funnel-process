@@ -1,0 +1,375 @@
+[
+  {
+    "term_id": "big-bang",
+    "term": "Big Bang",
+    "definition": "El nombre de la etapa temprana caliente, densa y en expansión del universo. No fue una explosión desde un centro hacia un espacio vacío y por sí solo no demuestra un comienzo absoluto. Fred Hoyle usó el nombre en una emisión de la BBC en 1949.",
+    "source_card_ids": [
+      "bigbang"
+    ]
+  },
+  {
+    "term_id": "planck",
+    "term": "tiempo de Planck",
+    "definition": "Un intervalo que se calcula con tres constantes de la naturaleza (la de Planck, la de la gravedad y la velocidad de la luz): unos 5,39 × 10⁻⁴⁴ segundos. No demuestra que exista un intervalo mínimo ni que el tiempo empiece ahí. A esa escala esperamos que importe la gravedad cuántica, cuya descripción aún no está confirmada. El nombre recuerda a Max Planck y su propuesta de unidades naturales de 1899.",
+    "source_card_ids": [
+      "planck-t",
+      "planck-limite"
+    ]
+  },
+  {
+    "term_id": "horno",
+    "term": "horno primordial",
+    "definition": "Una imagen para los primeros minutos del universo, cuando las reacciones nucleares fabricaron los núcleos más ligeros: sobre todo helio, algo de deuterio, un poco de litio. Los átomos completos, con sus electrones, llegarían mucho después.",
+    "source_card_ids": [
+      "bbn"
+    ]
+  },
+  {
+    "term_id": "deuterio",
+    "term": "deuterio",
+    "definition": "Un hidrógeno «pesado»: su núcleo tiene un protón y un neutrón. Casi todo el que existe viene de los primeros minutos; por eso su cantidad sirve para poner a prueba el cálculo del horno.",
+    "source_card_ids": [
+      "deuterio",
+      "bbn-densidad"
+    ]
+  },
+  {
+    "term_id": "litio",
+    "term": "litio",
+    "definition": "El tercer elemento más ligero. El cálculo del horno da unas tres veces más del que se deduce mirando ciertas estrellas muy antiguas. Hay explicaciones propuestas; ninguna ha cerrado la pregunta.",
+    "source_card_ids": [
+      "litio"
+    ]
+  },
+  {
+    "term_id": "hidrotermales",
+    "term": "fuentes hidrotermales",
+    "definition": "Chimeneas en el fondo del mar por donde sale agua caliente cargada de minerales. Una familia de hipótesis sitúa ahí los primeros pasos hacia la vida, aprovechando esos minerales y las diferencias químicas entre el agua de dentro y la de fuera. Es una propuesta, no un origen demostrado.",
+    "source_card_ids": [
+      "vida-hipotesis"
+    ]
+  },
+  {
+    "term_id": "charcos",
+    "term": "charcos que se secan y se llenan",
+    "definition": "Charcos en tierra firme que se secan y se vuelven a llenar una y otra vez. La hipótesis: cada ciclo concentra las moléculas y ayuda a que se unan en cadenas largas y a que se formen burbujas. Que funcione depende de las condiciones.",
+    "source_card_ids": [
+      "vida-hipotesis"
+    ]
+  },
+  {
+    "term_id": "arn",
+    "term": "mundo de ARN",
+    "definition": "La idea de que una sola molécula, el ARN, hizo al principio las dos tareas de la vida: guardar información y acelerar reacciones. Hoy esas tareas se reparten entre el ADN y las proteínas. En el laboratorio se han reproducido pasos sueltos, no toda la historia.",
+    "source_card_ids": [
+      "vida-hipotesis"
+    ]
+  },
+  {
+    "term_id": "metabolismo",
+    "term": "metabolismo primero",
+    "definition": "La idea de que antes que la información aparecieron redes de reacciones químicas que se mantenían solas, alimentadas por la energía del entorno. No es una secuencia confirmada: es una familia de propuestas.",
+    "source_card_ids": [
+      "vida-hipotesis"
+    ]
+  },
+  {
+    "term_id": "protocelulas",
+    "term": "protocélulas",
+    "definition": "Burbujas sencillas, por ejemplo de grasa, que separan un adentro de un afuera. Sirven para estudiar cómo juntar reacciones en un mismo sitio. No son seres vivos ni demuestran cuál fue el primer paso.",
+    "source_card_ids": [
+      "vida-hipotesis"
+    ]
+  },
+  {
+    "term_id": "sistemas",
+    "term": "química de sistemas",
+    "definition": "La idea de estudiar las piezas juntas: reacciones, información y burbujas que se ayudan entre sí en un mismo entorno. No exige que todo apareciera a la vez.",
+    "source_card_ids": [
+      "vida-hipotesis"
+    ]
+  },
+  {
+    "term_id": "inflacion",
+    "term": "inflación",
+    "definition": "Una familia de modelos en que el espacio se estiró de golpe en la primera fracción de segundo. Explica bien varias cosas que medimos. No sabemos cuál sería su mecanismo, y su huella en forma de ondas gravitacionales primordiales no se ha encontrado con certeza.",
+    "source_card_ids": [
+      "inflacion",
+      "ondas-primordiales"
+    ]
+  },
+  {
+    "term_id": "rebote",
+    "term": "rebote",
+    "definition": "Propuestas en que una contracción da paso a una expansión: nuestro Big Bang sería ese rebote. Cómo ocurriría depende del modelo; no hace falta llegar a un punto. No está confirmado como historia de nuestro universo.",
+    "source_card_ids": [
+      "antes-inflacion",
+      "alternativos"
+    ]
+  },
+  {
+    "term_id": "ciclos",
+    "term": "ciclos",
+    "definition": "Modelos en que el universo pasa por etapas sucesivas, una tras otra. Cada modelo tiene sus supuestos. No se ha observado ningún ciclo anterior.",
+    "source_card_ids": [
+      "antes-inflacion",
+      "alternativos"
+    ]
+  },
+  {
+    "term_id": "sin-borde",
+    "term": "sin borde",
+    "definition": "Propuesta de Hartle y Hawking: cerca del principio, el tiempo se comportaría como el espacio y no habría un «primer instante», igual que la Tierra no tiene un borde en el polo. La comparación es una analogía, no algo observado.",
+    "source_card_ids": [
+      "antes-inflacion"
+    ]
+  },
+  {
+    "term_id": "campana",
+    "term": "la línea del tiempo",
+    "definition": "La forma que AlbaView da a la historia del universo: el tiempo baja desde el principio, arriba, en pasos que multiplican por diez; la anchura recuerda la expansión. Es un dibujo para orientarnos: no es el contorno real del universo ni mide su tamaño. Viene del esquema «Timeline of the Universe» de NASA/WMAP, girado para que el principio quede arriba.",
+    "source_card_ids": [
+      "campana",
+      "forma-origen"
+    ]
+  },
+  {
+    "term_id": "anos-luz",
+    "term": "año luz",
+    "definition": "La distancia que la luz recorre en un año: unos nueve billones y medio de kilómetros. Mirar algo a mil años luz es verlo como era hace mil años. A distancias cosmológicas, la expansión complica esa cuenta.",
+    "source_card_ids": [
+      "observable",
+      "m31"
+    ]
+  },
+  {
+    "term_id": "microondas",
+    "term": "microondas",
+    "definition": "Luz de onda larga, la misma que usa un horno de cocina. La luz antigua del fondo cósmico se ha estirado tanto con la expansión que hoy nos llega como microondas. No fue la primera luz que existió, ni la de las primeras estrellas.",
+    "source_card_ids": [
+      "cmb"
+    ]
+  },
+  {
+    "term_id": "era-estelar",
+    "term": "era de las estrellas",
+    "definition": "El tramo de la historia del universo en que brillan estrellas sin parar. Es el nuestro. En la línea del tiempo se toma como horizonte unos cien billones de años; es una convención dentro del escenario de referencia, no el final del universo. Antes y después también hay radiación.",
+    "source_card_ids": [
+      "era-estelar"
+    ]
+  },
+  {
+    "term_id": "dentro-estrellas",
+    "term": "hecho dentro de estrellas",
+    "definition": "Muchos elementos se fabrican dentro de las estrellas y en sus explosiones, y pasan a las generaciones siguientes de materia. De ahí vienen el hierro de tu sangre y el calcio de tus huesos. No todos los átomos siguen el mismo camino.",
+    "source_card_ids": [
+      "era-estelar"
+    ]
+  },
+  {
+    "term_id": "energia-oscura",
+    "term": "energía oscura",
+    "definition": "El nombre que damos a lo que acelera la expansión del universo. Su efecto se mide con precisión; qué es, no se sabe. El nombre: lo propuso el cosmólogo Michael Turner en 1998, cuando se descubrió la aceleración.",
+    "source_card_ids": [
+      "inventario",
+      "w-clasificacion"
+    ]
+  },
+  {
+    "term_id": "materia-oscura",
+    "term": "materia oscura",
+    "definition": "Materia cuya presencia inferimos por sus efectos gravitatorios y otras observaciones cosmológicas. No la identificamos por emitir luz como una estrella y su naturaleza microscópica sigue abierta. Es distinta de la energía oscura. El porcentaje mostrado depende del modelo cosmológico y del conjunto de datos.",
+    "source_card_ids": [
+      "inventario"
+    ]
+  },
+  {
+    "term_id": "ritmo-expansion",
+    "term": "ritmo de expansión",
+    "definition": "La constante de Hubble: a qué velocidad se separan las galaxias por cada unidad de distancia. Dos vías muy precisas, Planck y SH0ES, dan valores que no coinciden; a eso se le llama «tensión de Hubble». Hay más métodos, y la pregunta sigue abierta.",
+    "source_card_ids": [
+      "h0-planck",
+      "h0-shoes",
+      "h0-tension"
+    ]
+  },
+  {
+    "term_id": "enana-blanca",
+    "term": "enana blanca",
+    "definition": "El núcleo que queda cuando una estrella como el Sol agota su combustible: del tamaño de la Tierra. Ya sin fusión en el centro, se va enfriando durante billones de años.",
+    "source_card_ids": [
+      "crepusculo"
+    ]
+  },
+  {
+    "term_id": "neutrones",
+    "term": "estrella de neutrones",
+    "definition": "Restos de algunas estrellas masivas: una masa comparable o mayor que la del Sol concentrada en una esfera de pocas decenas de kilómetros de diámetro. Los valores concretos dependen del objeto y del modelo de inferencia.",
+    "source_card_ids": [
+      "crepusculo"
+    ]
+  },
+  {
+    "term_id": "agujero-negro",
+    "term": "agujero negro",
+    "definition": "Una región de la que ni la luz puede escapar una vez cruzado su horizonte. Los hay de masa estelar y también supermasivos, presentes en centros de galaxias. John Wheeler popularizó el nombre en 1967.",
+    "source_card_ids": [
+      "era-agujeros"
+    ]
+  },
+  {
+    "term_id": "proton",
+    "term": "protón",
+    "definition": "La pieza con carga positiva del núcleo de cada átomo. Nadie ha visto que se desintegre; los experimentos ponen límites a lo lento que tendría que hacerlo, para ciertas vías. No es una fecha de caducidad.",
+    "source_card_ids": [
+      "proton-supuesto",
+      "proton-cota"
+    ]
+  },
+  {
+    "term_id": "evaporacion",
+    "term": "evaporación de Hawking",
+    "definition": "La predicción de Stephen Hawking de que un agujero negro emite radiación y pierde masa muy despacio. Nunca se ha observado en un agujero negro real, y su etapa final es la más incierta.",
+    "source_card_ids": [
+      "hawking"
+    ]
+  },
+  {
+    "term_id": "tane",
+    "term": "tañer",
+    "definition": "Tañer es hacer sonar una campana. «Ringdown» nombra las vibraciones que se van apagando en el agujero negro que queda tras una fusión. La comparación no convierte la onda en sonido: en el vacío no hay sonido.",
+    "source_card_ids": [
+      "gw150914"
+    ]
+  },
+  {
+    "term_id": "ondas-grav",
+    "term": "onda gravitacional",
+    "definition": "Vibraciones del propio espacio-tiempo, producidas por masas enormes que se aceleran. LIGO las detectó por primera vez en 2015. Se pueden traducir a sonido para oírlas, pero no viajan como sonido.",
+    "source_card_ids": [
+      "gw150914"
+    ]
+  },
+  {
+    "term_id": "era-oscura",
+    "term": "era oscura",
+    "definition": "En la línea del tiempo, la era situada más allá de unos 10¹⁰⁰ años, cuando han quedado atrás las grandes fuentes luminosas. Depende de los supuestos de las eras anteriores; pueden quedar partículas y radiación. No es el final del tiempo.",
+    "source_card_ids": [
+      "era-oscura"
+    ]
+  },
+  {
+    "term_id": "congelacion",
+    "term": "Gran Congelación",
+    "definition": "Big Freeze o Gran Congelación: un escenario de expansión acelerada continuada, agotamiento de fuentes estelares y energía cada vez menos aprovechable. Prolonga el modelo con una constante cosmológica positiva; no fija una fecha ni demuestra un destino. La idea de muerte térmica tiene antecedentes en la termodinámica del siglo XIX.",
+    "source_card_ids": [
+      "gran-congelacion"
+    ]
+  },
+  {
+    "term_id": "desgarramiento",
+    "term": "Gran Desgarramiento",
+    "definition": "Big Rip o Gran Desgarramiento: el final de ciertos modelos de energía fantasma, en que la expansión acaba deshaciendo estructuras ligadas. Requiere condiciones concretas, no cualquier cambio de la energía oscura. El nombre aparece en el trabajo de Caldwell, Kamionkowski y Weinberg de 2003.",
+    "source_card_ids": [
+      "big-rip"
+    ]
+  },
+  {
+    "term_id": "implosion",
+    "term": "Gran Implosión",
+    "definition": "Big Crunch o Gran Implosión: un escenario en que la expansión se detiene y da paso a una contracción. Requiere una evolución distinta de la prolongación del modelo de referencia. El contraste verbal con Big Bang ayuda a recordarlo; aquí no se atribuye un autor ni una fecha de acuñación.",
+    "source_card_ids": [
+      "big-crunch"
+    ]
+  },
+  {
+    "term_id": "vacio",
+    "term": "vacío que cambia",
+    "definition": "La idea de que el vacío del universo no está en su estado más bajo posible y podría «caer» a otro, cambiando las leyes de la física a su paso. La teoría describe cómo sería; no demuestra que vaya a pasar.",
+    "source_card_ids": [
+      "alternativos"
+    ]
+  },
+  {
+    "term_id": "eones",
+    "term": "eones",
+    "definition": "Propuesta de Roger Penrose: si las partículas con masa llegaran a desaparecer, el futuro remoto de un universo, enorme y vacío, podría enlazarse con el comienzo de otro. Cada etapa se llama eón. Es una propuesta, no una historia confirmada.",
+    "source_card_ids": [
+      "alternativos"
+    ]
+  },
+  {
+    "term_id": "cmb",
+    "term": "fondo de microondas",
+    "definition": "Radiación muy antigua que observamos como fondo cósmico de microondas. Cuando el universo se volvió mucho más transparente, unos 380.000 años después del Big Bang, pudo recorrer grandes distancias con poca dispersión. La luz ya existía; no nació entonces. No es una pared ni el borde del universo.",
+    "source_card_ids": [
+      "cmb",
+      "cmb-temperatura"
+    ]
+  },
+  {
+    "term_id": "modelo-ref",
+    "term": "modelo de referencia",
+    "definition": "ΛCDM es el modelo cosmológico de referencia del recorrido. Combina una historia temprana caliente y densa, materia ordinaria, materia oscura fría (CDM) y una constante cosmológica (Λ). Ajusta numerosas observaciones, pero conserva tensiones y no demuestra por sí solo el origen absoluto ni el destino final.",
+    "source_card_ids": [
+      "inventario",
+      "gran-congelacion"
+    ]
+  },
+  {
+    "term_id": "momz14",
+    "term": "MoM-z14",
+    "definition": "Una galaxia cuya luz observó el telescopio James Webb. Esa luz salió cuando el universo tenía unos 280 millones de años, según la cosmología de la fuente. «MoM» son las iniciales, en inglés, del programa que la encontró: «Mirage or Miracle», ¿espejismo o milagro?, por lo sorprendente que era hallar galaxias tan tempranas. El 14 es su corrimiento al rojo: cuánto se ha estirado su luz en el camino, una manera de medir lo lejos que está. Es una observación muy temprana, no una fecha de la primera estrella ni la edad de la propia galaxia.",
+    "source_card_ids": [
+      "momz14"
+    ]
+  },
+  {
+    "term_id": "sgrb2",
+    "term": "Sagitario B2",
+    "definition": "Una nube enorme de gas y polvo donde nacen estrellas, cerca del centro de la Vía Láctea. En ella se han identificado numerosas moléculas, entre ellas moléculas orgánicas complejas, por sus líneas de emisión de radio.",
+    "source_card_ids": [
+      "kit-cosmico"
+    ]
+  },
+  {
+    "term_id": "formiato",
+    "term": "formiato de etilo",
+    "definition": "Éster de fórmula HCOOCH₂CH₃, identificado por sus líneas espectrales en Sagitario B2(N). Su presencia demuestra que puede formarse química orgánica compleja en el medio interestelar; no demuestra vida ni que la nube tenga un olor perceptible.",
+    "source_card_ids": [
+      "kit-cosmico"
+    ]
+  },
+  {
+    "term_id": "gw150914",
+    "term": "GW150914",
+    "definition": "GW150914 es el nombre de la primera señal de ondas gravitacionales detectada directamente. GW abrevia «gravitational wave». Los seis dígitos indican la fecha de llegada: 14 de septiembre de 2015, en formato año, mes y día. La señal procedía de la fusión de dos agujeros negros y fue observada por los detectores de LIGO en Hanford y Livingston.",
+    "source_card_ids": [
+      "gw150914"
+    ]
+  },
+  {
+    "term_id": "ligo",
+    "term": "LIGO",
+    "definition": "Observatorio de ondas gravitacionales por interferometría láser, en Estados Unidos: dos detectores, en Hanford y en Livingston, con brazos de cuatro kilómetros que notan cambios de longitud mucho más pequeños que un protón. El 14 de septiembre de 2015, ambos detectores observaron GW150914, la primera detección directa de ondas gravitacionales.",
+    "source_card_ids": [
+      "gw150914"
+    ]
+  },
+  {
+    "term_id": "moleculas-organicas",
+    "term": "Moléculas orgánicas",
+    "definition": "Compuestos basados en carbono, habitualmente con enlaces carbono–hidrógeno. En astronomía, encontrar moléculas orgánicas indica química del carbono; por sí solo no demuestra vida ni un origen biológico.",
+    "source_card_ids": [
+      "kit-cosmico"
+    ]
+  },
+  {
+    "term_id": "reloj-expansion",
+    "term": "reloj de la expansión",
+    "definition": "Un reloj que no cuenta horas, sino cuánto se ha estirado el universo desde que la luz quedó libre, hace unos 13.800 millones de años. Avanza al ritmo de la expansión actual: en un segundo, cambia en el decimal dieciocho. Es una propuesta reciente, el Universal Expansion Clock (M. Misic, 2026), no un estándar. Su valor exacto depende del modelo del universo que se use; lo que tiene sentido físico es cuánto cambia.",
+    "source_card_ids": [
+      "uec"
+    ]
+  }
+]

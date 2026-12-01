@@ -9,17 +9,18 @@
     "AV-F21": {
       "title": "El amanecer cósmico y sus candidatos",
       "kind": "Ficha de AlbaView",
+      "clase": "inferimos",
       "claim": "Tras la formación de átomos neutros aún no existían estrellas, aunque la radiación primordial seguía presente. La gravedad fue concentrando gas hasta que aparecieron las primeras fuentes estelares. El intervalo en que comenzaron a iluminar y transformar su entorno se llama amanecer cósmico. Su cronología temprana se reconstruye mediante modelos y observaciones, no mediante la identificación de una primera estrella individual.",
-      "aporta": "MoM-z14 es una galaxia con corrimiento al rojo z = 14,44 ± 0,02. La luz que observamos corresponde a unos 280 millones de años después del Big Bang en la cosmología empleada: aproximadamente el 2 % de la edad actual. Sus líneas espectrales indican enriquecimiento en nitrógeno. Ese elemento requiere procesamiento estelar anterior; no procede en cantidad apreciable del horno primordial. El programa «Mirage or Miracle» estudia galaxias cuya luminosidad y abundancia tempranas resultaron sorprendentes. El nombre no debe presentarse como prueba de un engaño óptico concreto.\n\nHay candidatos a poblaciones estelares extremadamente primitivas. En 2026, los trabajos sobre la región Hebe próxima a GN-z11 identificaron emisión de helio y gas muy pobre en metales, compatibles con contribuciones de estrellas de población III, posiblemente mezcladas con población II. Maiolino y colaboradores proponen esa interpretación; el trabajo complementario de Übler y colaboradores fue aceptado en Astronomy & Astrophysics en julio de 2026. No equivalen a identificar de manera inequívoca una de las primeras estrellas individuales. La frase pública y la ficha conservan esa distinción.",
+      "aporta": "MoM-z14 es una galaxia con corrimiento al rojo z = 14,44 ± 0,02. La luz que observamos corresponde a unos 280 millones de años después del Big Bang en la cosmología empleada: aproximadamente el 2 % de la edad actual. Sus líneas espectrales indican enriquecimiento en nitrógeno. Ese elemento requiere procesamiento estelar anterior; no procede en cantidad apreciable del horno primordial. El programa «Mirage or Miracle» estudia galaxias cuya luminosidad y abundancia tempranas resultaron sorprendentes. El nombre no debe presentarse como prueba de un engaño óptico concreto.\n\nHay candidatos a poblaciones estelares extremadamente primitivas. En 2026, los trabajos sobre la región Hebe próxima a GN-z11 identificaron emisión de helio y gas muy pobre en metales, compatibles con contribuciones de estrellas de población III, posiblemente mezcladas con población II. Maiolino y colaboradores proponen esa interpretación; el trabajo complementario de Übler y colaboradores fue aceptado en Astronomy & Astrophysics en julio de 2026. No equivalen a identificar de manera inequívoca una de las primeras estrellas individuales.",
       "limites": "",
-      "paras": [
-        "Tras la formación de átomos neutros aún no existían estrellas, aunque la radiación primordial seguía presente. La gravedad fue concentrando gas hasta que aparecieron las primeras fuentes estelares. El intervalo en que comenzaron a iluminar y transformar su entorno se llama amanecer cósmico. Su cronología temprana se reconstruye mediante modelos y observaciones, no mediante la identificación de una primera estrella individual.",
-        "MoM-z14 es una galaxia con corrimiento al rojo z = 14,44 ± 0,02. La luz que observamos corresponde a unos 280 millones de años después del Big Bang en la cosmología empleada: aproximadamente el 2 % de la edad actual. Sus líneas espectrales indican enriquecimiento en nitrógeno. Ese elemento requiere procesamiento estelar anterior; no procede en cantidad apreciable del horno primordial. El programa «Mirage or Miracle» estudia galaxias cuya luminosidad y abundancia tempranas resultaron sorprendentes. El nombre no debe presentarse como prueba de un engaño óptico concreto.",
-        "Hay candidatos a poblaciones estelares extremadamente primitivas. En 2026, los trabajos sobre la región Hebe próxima a GN-z11 identificaron emisión de helio y gas muy pobre en metales, compatibles con contribuciones de estrellas de población III, posiblemente mezcladas con población II. Maiolino y colaboradores proponen esa interpretación; el trabajo complementario de Übler y colaboradores fue aceptado en Astronomy & Astrophysics en julio de 2026. No equivalen a identificar de manera inequívoca una de las primeras estrellas individuales. La frase pública y la ficha conservan esa distinción."
-      ],
       "fecha": "2019 · 2026",
       "fig": null,
       "sec": null,
+      "paras": [
+        "Tras la formación de átomos neutros aún no existían estrellas, aunque la radiación primordial seguía presente. La gravedad fue concentrando gas hasta que aparecieron las primeras fuentes estelares. El intervalo en que comenzaron a iluminar y transformar su entorno se llama amanecer cósmico. Su cronología temprana se reconstruye mediante modelos y observaciones, no mediante la identificación de una primera estrella individual.",
+        "MoM-z14 es una galaxia con corrimiento al rojo z = 14,44 ± 0,02. La luz que observamos corresponde a unos 280 millones de años después del Big Bang en la cosmología empleada: aproximadamente el 2 % de la edad actual. Sus líneas espectrales indican enriquecimiento en nitrógeno. Ese elemento requiere procesamiento estelar anterior; no procede en cantidad apreciable del horno primordial. El programa «Mirage or Miracle» estudia galaxias cuya luminosidad y abundancia tempranas resultaron sorprendentes. El nombre no debe presentarse como prueba de un engaño óptico concreto.",
+        "Hay candidatos a poblaciones estelares extremadamente primitivas. En 2026, los trabajos sobre la región Hebe próxima a GN-z11 identificaron emisión de helio y gas muy pobre en metales, compatibles con contribuciones de estrellas de población III, posiblemente mezcladas con población II. Maiolino y colaboradores proponen esa interpretación; el trabajo complementario de Übler y colaboradores fue aceptado en Astronomy & Astrophysics en julio de 2026. No equivalen a identificar de manera inequívoca una de las primeras estrellas individuales."
+      ],
       "refs": [
         {
           "n": null,
@@ -99,14 +100,14 @@
           "key": "Joh19b",
           "year": "2019"
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F21"
+      ]
     },
     "edad-oscura": {
       "title": "La larga oscuridad",
       "kind": "Modelo",
+      "clase": "inferimos",
       "claim": "Después de que el universo se volvió transparente a la radiación del fondo cósmico, transcurrió una larga etapa sin estrellas, mientras la gravedad agrupaba el gas. La luz ya existía.",
-      "aporta": "Los grumos que ya insinuaba el fondo de microondas crecieron por gravedad hasta formar los primeros halos.",
+      "aporta": "Los grumos que ya insinuaba el fondo de microondas crecieron por gravedad hasta formar los primeros halos. Esa etapa duró unos cien millones de años: las primeras estrellas se esperan hacia los 100–180 millones de años (ficha «Las primeras estrellas»).",
       "limites": "Es reconstrucción con modelos; ese tramo casi no deja luz que observar directamente.",
       "fecha": "Bromm, 2013",
       "fig": null,
@@ -123,14 +124,12 @@
           ],
           "type": "fuente académica o institucional"
         }
-      ],
-      "_before_r15v03": {
-        "claim": "Tras la primera luz hubo decenas de millones de años sin estrellas, mientras la gravedad agrupaba el gas."
-      }
+      ]
     },
     "pop3": {
       "title": "Las primeras estrellas",
       "kind": "Modelo",
+      "clase": "inferimos",
       "claim": "Los modelos esperan las primeras estrellas en los primeros 100 a 180 millones de años; aún no hay una detección inequívoca.",
       "aporta": "La llamada Población III, sin elementos pesados, se formaría en pequeños halos de gas enfriados por hidrógeno molecular, hacia z ≈ 20–30.",
       "limites": "Es una predicción de modelo, no un intervalo observado: el marco admite formación rara más temprana y continuación más tardía según el entorno.",
@@ -152,7 +151,7 @@
         {
           "n": 93,
           "internal": false,
-          "text": "Véanse las fuentes de la parada 05 (Bromm 2013; Yoshida et al. 2003; Hegde y Furlanetto 2023; Greif et al. 2011; Kulkarni et al. 2021).",
+          "text": "Más fuentes sobre las primeras estrellas (Bromm 2013; Yoshida et al. 2003; Hegde y Furlanetto 2023; Greif et al. 2011; Kulkarni et al. 2021).",
           "urls": [
             "https://doi.org/10.1088/0034-4885/76/11/112901",
             "https://doi.org/10.1086/375810",
@@ -165,8 +164,9 @@
     "momz14": {
       "title": "MoM-z14 · una galaxia observada muy temprano",
       "kind": "Espectroscopía y edad cosmológica derivada",
+      "clase": "sabemos",
       "claim": "MoM-z14 tiene z = 14,44 ± 0,02; la fuente la sitúa cuando el universo tenía unos 280 millones de años.",
-      "aporta": "La espectroscopía NIRSpec de JWST permite determinar el corrimiento al rojo. La edad de unos 280 millones de años es la edad del universo derivada en la cosmología empleada por la fuente.",
+      "aporta": "La espectroscopía NIRSpec de JWST permite determinar el corrimiento al rojo. La edad de unos 280 millones de años es la edad del universo derivada en la cosmología empleada por la fuente. Su espectro muestra líneas intensas de nitrógeno: un elemento que fabrican las estrellas, lo que indica que ya había habido generaciones estelares anteriores.",
       "limites": "No es la edad de la galaxia ni la fecha de la primera estrella. Esta ficha documenta la observación citada; no certifica un récord vigente mediante una búsqueda exhaustiva a octubre de 2026.",
       "fecha": "Artículo publicado: 30-ene-2026, The Open Journal of Astrophysics, vol. 9. Preprint asociado: arXiv:2505.11263. Fecha editorial cotejada: 24-oct-2026, Panamá.",
       "fig": "pop3",
@@ -175,34 +175,30 @@
         {
           "n": 43,
           "internal": false,
-          "text": "Rohan P. Naidu et al., «A Cosmic Miracle: A Remarkably Luminous Galaxy at z_spec = 14.44 Confirmed with JWST», The Open Journal of Astrophysics (30-ene-2026), https://doi.org/10.33232/001c.156033 — publicado; primicia reclamada por la fuente. Preprint previo: https://arxiv.org/abs/2505.11263. Nota editorial: una versión anterior del expediente lo rotuló preprint estando publicado; errata declarada y corregida a la vista.",
+          "text": "Rohan P. Naidu et al., «A Cosmic Miracle: A Remarkably Luminous Galaxy at z_spec = 14.44 Confirmed with JWST», The Open Journal of Astrophysics (30-ene-2026), https://doi.org/10.33232/001c.156033 — publicado; primicia reclamada por la fuente. Preprint previo: https://arxiv.org/abs/2505.11263.",
           "urls": [
             "https://doi.org/10.33232/001c.156033",
             "https://arxiv.org/abs/2505.11263"
           ],
           "type": "artículo publicado con preprint asociado"
         }
-      ],
-      "_before_r15v03": {
-        "fecha": "Versión cotejada: arXiv v2, 28-ene-2026; consulta 22-oct-2026",
-        "aporta": "Naidu et al. confirma el corrimiento al rojo con espectroscopía de JWST. Se conserva la nota 43 y su DOI; se corrige la clasificación a artículo publicado con preprint asociado, sin renumerar notas del libro.",
-        "limites": "No es la edad de la galaxia, la primera estrella ni una certificación del récord vigente a octubre de 2026. La fecha editorial exacta del DOI debe conciliarse con el registro del editor; se declara aquí la fecha comprobada de arXiv v2, sin sustituirla por la fecha de publicación del artículo."
-      }
+      ]
     },
     "AV-F22": {
       "title": "La materia de nuestro cuerpo",
       "kind": "Ficha de AlbaView",
+      "clase": "inferimos",
       "claim": "El hidrógeno de nuestra agua es mayoritariamente primordial. El oxígeno, el carbono y muchos otros elementos proceden de procesos en estrellas y de sus finales. Distintos elementos tienen historias distintas: intervienen fusión, vientos, explosiones y, para ciertos núcleos pesados, fusiones de remanentes compactos. No todo se fabrica en el interior tranquilo de una estrella.",
       "aporta": "En una composición corporal de referencia, el hidrógeno representa alrededor del 10 % de la masa. De ahí procede la aproximación de que cerca del 90 % de nuestra masa tiene una historia de procesamiento estelar. Es una estimación de masa, no una medida individual ni un porcentaje de átomos. El contenido de agua también varía con edad y composición corporal; en adultos suele rondar el 55–60 %.\n\nLa materia del Sistema Solar heredó núcleos de generaciones anteriores. La continuidad no exige que cada átomo neutro haya permanecido intacto: puede perder o ganar electrones, y algunas transformaciones nucleares continúan después de la formación terrestre. La imagen de los átomos que ahora se miran en una pantalla es una reflexión autoral apoyada en esa herencia material, no una atribución de conciencia a átomos aislados.",
       "limites": "",
+      "fecha": "2003 · 2012 · 2019 · 2025",
+      "fig": null,
+      "sec": null,
       "paras": [
         "El hidrógeno de nuestra agua es mayoritariamente primordial. El oxígeno, el carbono y muchos otros elementos proceden de procesos en estrellas y de sus finales. Distintos elementos tienen historias distintas: intervienen fusión, vientos, explosiones y, para ciertos núcleos pesados, fusiones de remanentes compactos. No todo se fabrica en el interior tranquilo de una estrella.",
         "En una composición corporal de referencia, el hidrógeno representa alrededor del 10 % de la masa. De ahí procede la aproximación de que cerca del 90 % de nuestra masa tiene una historia de procesamiento estelar. Es una estimación de masa, no una medida individual ni un porcentaje de átomos. El contenido de agua también varía con edad y composición corporal; en adultos suele rondar el 55–60 %.",
         "La materia del Sistema Solar heredó núcleos de generaciones anteriores. La continuidad no exige que cada átomo neutro haya permanecido intacto: puede perder o ganar electrones, y algunas transformaciones nucleares continúan después de la formación terrestre. La imagen de los átomos que ahora se miran en una pantalla es una reflexión autoral apoyada en esa herencia material, no una atribución de conciencia a átomos aislados."
       ],
-      "fecha": "2003 · 2012 · 2019 · 2025",
-      "fig": null,
-      "sec": null,
       "refs": [
         {
           "n": null,
@@ -282,15 +278,15 @@
           "key": "LOD03",
           "year": "2003"
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F22"
+      ]
     },
     "era-estelar": {
       "title": "La era de las estrellas",
       "kind": "Modelo",
+      "clase": "inferimos",
       "claim": "La era estelar es la etapa de brillo estelar sostenido que habitamos. Antes y después también existe radiación. Muchos elementos de nuestro cuerpo se formaron en estrellas y sus explosiones.",
       "aporta": "Adams y Laughlin usan para la era estelar el intervalo convencional η ≈ 6…14. Hoy, η₀ ≈ 10,14. El extremo inferior de esa clasificación no fecha una primera estrella observada.",
-      "limites": "Era de brillo estelar sostenido, no único tramo con radiación. Su comienzo convencional no fecha la primera estrella observada. Las posiciones de los hitos del recorrido son posiciones declaradas del artefacto, sin sello propio. El primer encendido no se afirma como observado. El hierro se forma sobre todo en supernovas; la frase resume la nucleosíntesis estelar, no la historia de cada átomo.",
+      "limites": "Era de brillo estelar sostenido, no único tramo con radiación. Su comienzo convencional no fecha la primera estrella observada. El primer encendido no se afirma como observado. El hierro se forma sobre todo en supernovas; la frase resume la nucleosíntesis estelar, no la historia de cada átomo.",
       "fecha": "Adams y Laughlin, 1997 · Planck, 2018 · Burbidge et al., 1957",
       "fig": null,
       "sec": "III.5",

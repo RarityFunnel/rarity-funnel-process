@@ -8,7 +8,8 @@
   "experience_cards": {
     "edad": {
       "title": "13.800 millones de años",
-      "kind": "Medición",
+      "kind": "Modelo",
+      "clase": "inferimos",
       "claim": "Desde el comienzo hasta hoy han pasado unos 13.800 millones de años.",
       "aporta": "Planck da 13,797 ± 0,023 miles de millones de años con sus datos, o 13,787 ± 0,020 añadiendo otras observaciones (BAO). Los relojes estelares de los cúmulos globulares concuerdan.",
       "limites": "Es una edad calculada con un modelo (ΛCDM), no leída en un reloj. En pantalla va solo el redondeo.",
@@ -19,7 +20,7 @@
         {
           "n": 54,
           "internal": false,
-          "text": "Planck 2018 VI, tabla 2, p. 16 (cotejo primario del expediente): 13,797 ± 0,023 Gyr (TT,TE,EE+lowE+lensing) y 13,787 ± 0,020 Gyr (añadiendo BAO). Nota editorial. La diferencia corresponde a conjuntos de datos distintos de la misma fuente; no son estimaciones intercambiables ni una errata. En pantalla va solo el redondeo canónico; otras combinaciones del expediente, no impresas: ACT DR6 + WMAP 13,788 ± 0,019; ACT + Planck + DESI DR2 13,767 ± 0,014 (Louis et al. 2025).",
+          "text": "Planck 2018 VI, tabla 2, p. 16: 13,797 ± 0,023 Gyr (TT,TE,EE+lowE+lensing) y 13,787 ± 0,020 Gyr (añadiendo BAO). La diferencia corresponde a conjuntos de datos distintos de la misma fuente; no son estimaciones intercambiables ni una errata. Otras combinaciones de datos dan valores muy cercanos: ACT DR6 + WMAP 13,788 ± 0,019; ACT + Planck + DESI DR2 13,767 ± 0,014 (Louis et al. 2025).",
           "urls": [
             "https://doi.org/10.1051/0004-6361/201833910"
           ],
@@ -30,17 +31,18 @@
     "AV-F01": {
       "title": "Qué explica el Big Bang",
       "kind": "Ficha de AlbaView",
+      "clase": "inferimos",
       "claim": "El modelo del Big Bang caliente describe cómo evoluciona un universo que se expande desde una etapa muy caliente y densa. Relaciona tres conjuntos de pruebas: la expansión cósmica, el fondo de microondas y las abundancias de elementos ligeros. Estas observaciones se apoyan entre sí; no son una fotografía del comienzo absoluto.",
-      "aporta": "La expansión no se representa como una bomba que estalla en un punto dentro de un espacio vacío. A gran escala, cambian las distancias entre regiones del propio universo. El modelo no necesita un centro de explosión ni describe un espacio exterior al que saldría la materia. Tampoco demuestra, por sí solo, que el tiempo empezara en un instante singular.\n\nFred Hoyle empleó «Big Bang» en una emisión de la BBC del 28 de marzo de 1949. El archivo de Hoyle permite documentar esa referencia histórica. En este cotejo no se ha autenticado una grabación original del programa: el enlace disponible conduce al archivo documental, no a un audio verificado. No atribuimos al término una intención burlona como hecho demostrado.",
+      "aporta": "La expansión no se representa como una bomba que estalla en un punto dentro de un espacio vacío. A gran escala, cambian las distancias entre regiones del propio universo. El modelo no necesita un centro de explosión ni describe un espacio exterior al que saldría la materia. Tampoco demuestra, por sí solo, que el tiempo empezara en un instante singular.\n\nFred Hoyle empleó «Big Bang» en una emisión de la BBC del 28 de marzo de 1949. El archivo de Hoyle permite documentar esa referencia histórica. No se ha localizado una grabación original verificada del programa: el enlace lleva al archivo documental. No atribuimos al término una intención burlona como hecho demostrado.",
       "limites": "",
-      "paras": [
-        "El modelo del Big Bang caliente describe cómo evoluciona un universo que se expande desde una etapa muy caliente y densa. Relaciona tres conjuntos de pruebas: la expansión cósmica, el fondo de microondas y las abundancias de elementos ligeros. Estas observaciones se apoyan entre sí; no son una fotografía del comienzo absoluto.",
-        "La expansión no se representa como una bomba que estalla en un punto dentro de un espacio vacío. A gran escala, cambian las distancias entre regiones del propio universo. El modelo no necesita un centro de explosión ni describe un espacio exterior al que saldría la materia. Tampoco demuestra, por sí solo, que el tiempo empezara en un instante singular.",
-        "Fred Hoyle empleó «Big Bang» en una emisión de la BBC del 28 de marzo de 1949. El archivo de Hoyle permite documentar esa referencia histórica. En este cotejo no se ha autenticado una grabación original del programa: el enlace disponible conduce al archivo documental, no a un audio verificado. No atribuimos al término una intención burlona como hecho demostrado."
-      ],
       "fecha": "2020 · 2025",
       "fig": null,
       "sec": null,
+      "paras": [
+        "El modelo del Big Bang caliente describe cómo evoluciona un universo que se expande desde una etapa muy caliente y densa. Relaciona tres conjuntos de pruebas: la expansión cósmica, el fondo de microondas y las abundancias de elementos ligeros. Estas observaciones se apoyan entre sí; no son una fotografía del comienzo absoluto.",
+        "La expansión no se representa como una bomba que estalla en un punto dentro de un espacio vacío. A gran escala, cambian las distancias entre regiones del propio universo. El modelo no necesita un centro de explosión ni describe un espacio exterior al que saldría la materia. Tampoco demuestra, por sí solo, que el tiempo empezara en un instante singular.",
+        "Fred Hoyle empleó «Big Bang» en una emisión de la BBC del 28 de marzo de 1949. El archivo de Hoyle permite documentar esa referencia histórica. No se ha localizado una grabación original verificada del programa: el enlace lleva al archivo documental. No atribuimos al término una intención burlona como hecho demostrado."
+      ],
       "refs": [
         {
           "n": null,
@@ -81,12 +83,12 @@
           "key": "HOYLE",
           "year": ""
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F01"
+      ]
     },
     "inventario": {
       "title": "De qué está hecho el universo",
       "kind": "Parámetros inferidos en ΛCDM",
+      "clase": "inferimos",
       "claim": "En el ajuste de referencia de Planck, aproximadamente el 68,5 % de la densidad de energía actual corresponde a energía oscura, el 26,5 % a materia oscura y el 4,9 % a materia ordinaria.",
       "aporta": "Valores del análisis final de Planck (Ω_Λ = 0,6847 ± 0,0073; Ω_m = 0,3153 ± 0,0073). Una comparación independiente (ACT DR6 con DESI DR2) da 69,97 / 25,07 / 4,82 % dentro del mismo marco.",
       "limites": "Fracciones de densidad de energía actual inferidas dentro del modelo de referencia; no porcentajes de volumen. Son parámetros de un modelo (ΛCDM) ajustado a observaciones: «energía oscura» y «materia oscura» nombran lo que se mide por sus efectos, no sustancias identificadas. Ilustración 11: fracciones aproximadas de la densidad de energía actual · modelo ΛCDM, Planck 2018. Los puntos representan proporciones, no partículas contadas; la red evoca la expansión, no la forma de la energía oscura.",
@@ -135,18 +137,19 @@
     "AV-F19": {
       "title": "Qué contiene el modelo cosmológico y qué sigue abierto",
       "kind": "Ficha de AlbaView",
+      "clase": "inferimos",
       "claim": "ΛCDM combina una constante cosmológica, representada por Λ, con materia oscura fría y materia ordinaria. Es un modelo de referencia porque relaciona con pocos parámetros muchas observaciones: el fondo de microondas, la expansión y la distribución de estructuras, entre otras. Su éxito no identifica por sí mismo qué es la materia oscura ni explica físicamente el valor de Λ.",
       "aporta": "Con los resultados de Planck de 2018, las fracciones aproximadas actuales son 68,5 % de energía oscura, 26,5 % de materia oscura y 4,9 % de materia ordinaria. Son fracciones de la densidad total de energía en ese modelo, no porcentajes del número de objetos. Suman 99,9 % por redondeo. La materia oscura se infiere por efectos gravitatorios en galaxias, lentes y el fondo de microondas. La energía oscura nombra aquí el componente con que el modelo explica la aceleración, cuya causa física sigue abierta.\n\nLas observaciones de supernovas lejanas condujeron en 1998 al descubrimiento de la expansión acelerada, reconocido con el Nobel de Física de 2011 a Saul Perlmutter, Brian Schmidt y Adam Riess. Aceleración del factor de escala no significa necesariamente que la constante de Hubble esté aumentando.\n\nH₀ describe la tasa actual de expansión por distancia. Planck infiere 67,4 ± 0,5 km/s/Mpc al interpretar el universo temprano con ΛCDM. La escalera de distancias SH0ES, calibrada con cefeidas y supernovas, publicó en 2022 73,04 ± 1,04 km/s/Mpc. La discrepancia entre esos dos análisis es cercana a cinco errores combinados. Hay más métodos y no todos dan el mismo resultado. Se investigan errores sistemáticos y modificaciones del modelo, incluida energía oscura temprana; ninguna de esas posibilidades se declara aquí resuelta.",
       "limites": "",
+      "fecha": "2011 · 2020 · 2022",
+      "fig": null,
+      "sec": null,
       "paras": [
         "ΛCDM combina una constante cosmológica, representada por Λ, con materia oscura fría y materia ordinaria. Es un modelo de referencia porque relaciona con pocos parámetros muchas observaciones: el fondo de microondas, la expansión y la distribución de estructuras, entre otras. Su éxito no identifica por sí mismo qué es la materia oscura ni explica físicamente el valor de Λ.",
         "Con los resultados de Planck de 2018, las fracciones aproximadas actuales son 68,5 % de energía oscura, 26,5 % de materia oscura y 4,9 % de materia ordinaria. Son fracciones de la densidad total de energía en ese modelo, no porcentajes del número de objetos. Suman 99,9 % por redondeo. La materia oscura se infiere por efectos gravitatorios en galaxias, lentes y el fondo de microondas. La energía oscura nombra aquí el componente con que el modelo explica la aceleración, cuya causa física sigue abierta.",
         "Las observaciones de supernovas lejanas condujeron en 1998 al descubrimiento de la expansión acelerada, reconocido con el Nobel de Física de 2011 a Saul Perlmutter, Brian Schmidt y Adam Riess. Aceleración del factor de escala no significa necesariamente que la constante de Hubble esté aumentando.",
         "H₀ describe la tasa actual de expansión por distancia. Planck infiere 67,4 ± 0,5 km/s/Mpc al interpretar el universo temprano con ΛCDM. La escalera de distancias SH0ES, calibrada con cefeidas y supernovas, publicó en 2022 73,04 ± 1,04 km/s/Mpc. La discrepancia entre esos dos análisis es cercana a cinco errores combinados. Hay más métodos y no todos dan el mismo resultado. Se investigan errores sistemáticos y modificaciones del modelo, incluida energía oscura temprana; ninguna de esas posibilidades se declara aquí resuelta."
       ],
-      "fecha": "2011 · 2020 · 2022",
-      "fig": null,
-      "sec": null,
       "refs": [
         {
           "n": null,
@@ -187,12 +190,12 @@
           "key": "NOBEL11",
           "year": "2011"
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F19"
+      ]
     },
     "h0-planck": {
       "title": "Ritmo de expansión · universo temprano",
       "kind": "Modelo",
+      "clase": "inferimos",
       "claim": "La luz más antigua, con un modelo, da H₀ = 67,4 ± 0,5 km/s/Mpc.",
       "aporta": "Planck infiere el ritmo de expansión actual a partir del fondo de microondas, suponiendo el modelo ΛCDM.",
       "limites": "Es una inferencia dentro de un modelo, no una medida directa de galaxias cercanas.",
@@ -214,6 +217,7 @@
     "h0-shoes": {
       "title": "Ritmo de expansión · universo cercano",
       "kind": "Medición",
+      "clase": "sabemos",
       "claim": "La escalera de distancias da H₀ = 73,04 ± 1,04 km/s/Mpc.",
       "aporta": "El equipo SH0ES encadena distancias: paralajes, cefeidas y supernovas, con el telescopio Hubble.",
       "limites": "Otras medidas tardías independientes apuntan en la misma dirección (lentes gravitacionales: 73,3; megamáseres: 73,9 ± 3,0).",
@@ -245,6 +249,7 @@
     "h0-tension": {
       "title": "Dos medidas que no se promedian",
       "kind": "Pregunta abierta",
+      "clase": "no-sabemos",
       "claim": "Las dos medidas del ritmo de expansión no coinciden, y AlbaView no las promedia.",
       "aporta": "La diferencia entre Planck y SH0ES es del orden de 5σ. Mostrarlas separadas, con su método y su margen, deja ver la pregunta.",
       "limites": "La separación no identifica por sí sola su causa: puede venir de los métodos o de física nueva. Promediarlas fingiría un acuerdo que no existe. Ilustración 12: esquema de la incertidumbre · no muestra mediciones en directo. Comparación esquemática; los valores y sus incertidumbres están en esta ficha.",

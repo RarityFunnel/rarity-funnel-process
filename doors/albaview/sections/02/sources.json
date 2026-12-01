@@ -9,18 +9,19 @@
     "AV-F18": {
       "title": "Cuando la luz pudo viajar lejos",
       "kind": "Ficha de AlbaView",
+      "clase": "inferimos",
       "claim": "En el universo temprano, los fotones encontraban electrones libres con mucha frecuencia. La radiación se dispersaba y no podía recorrer grandes distancias sin interactuar. La expansión enfrió el plasma y, hacia los 380.000 años en el modelo cosmológico de referencia, se formó la mayor parte del hidrógeno neutro. No ocurrió en un instante exacto ni eliminó todos los electrones libres.",
-      "aporta": "La luz de aquella etapa sigue llegando. La expansión ha alargado sus ondas hasta el intervalo de las microondas. Es el fondo cósmico de microondas: una radiación de unos 2,7 kelvin, con pequeñas variaciones. Nos permite estudiar la época en que el universo se volvió transparente; no muestra un borde espacial ni establece el límite de toda investigación sobre épocas anteriores.\n\nUna estrella ofrece una analogía limitada del transporte en materia opaca: la energía de su interior interactúa muchas veces antes de salir. El vídeo «Video showing the interior of the Sun», de ESO/M. Kornmesser, es una animación explicativa de 15 segundos, no una filmación del interior solar. La ficha oficial está enlazada; su selección audiovisual final requiere revisar el propio clip.\n\nUna vez fuera de la superficie del Sol, la luz tarda aproximadamente ocho minutos y veinte segundos en recorrer una unidad astronómica. Ese viaje no debe confundirse con el transporte de energía dentro de la estrella.",
+      "aporta": "La luz de aquella etapa sigue llegando. La expansión ha alargado sus ondas hasta el intervalo de las microondas. Es el fondo cósmico de microondas: una radiación de unos 2,7 kelvin, con pequeñas variaciones. Nos permite estudiar la época en que el universo se volvió transparente; no muestra un borde espacial ni establece el límite de toda investigación sobre épocas anteriores.\n\nUna estrella ofrece una analogía limitada del transporte en materia opaca: la energía de su interior interactúa muchas veces antes de salir. El vídeo «Video showing the interior of the Sun», de ESO/M. Kornmesser, es una animación explicativa de 15 segundos, no una filmación del interior solar. La ficha oficial está enlazada.\n\nUna vez fuera de la superficie del Sol, la luz tarda aproximadamente ocho minutos y veinte segundos en recorrer una unidad astronómica. Ese viaje no debe confundirse con el transporte de energía dentro de la estrella.",
       "limites": "",
-      "paras": [
-        "En el universo temprano, los fotones encontraban electrones libres con mucha frecuencia. La radiación se dispersaba y no podía recorrer grandes distancias sin interactuar. La expansión enfrió el plasma y, hacia los 380.000 años en el modelo cosmológico de referencia, se formó la mayor parte del hidrógeno neutro. No ocurrió en un instante exacto ni eliminó todos los electrones libres.",
-        "La luz de aquella etapa sigue llegando. La expansión ha alargado sus ondas hasta el intervalo de las microondas. Es el fondo cósmico de microondas: una radiación de unos 2,7 kelvin, con pequeñas variaciones. Nos permite estudiar la época en que el universo se volvió transparente; no muestra un borde espacial ni establece el límite de toda investigación sobre épocas anteriores.",
-        "Una estrella ofrece una analogía limitada del transporte en materia opaca: la energía de su interior interactúa muchas veces antes de salir. El vídeo «Video showing the interior of the Sun», de ESO/M. Kornmesser, es una animación explicativa de 15 segundos, no una filmación del interior solar. La ficha oficial está enlazada; su selección audiovisual final requiere revisar el propio clip.",
-        "Una vez fuera de la superficie del Sol, la luz tarda aproximadamente ocho minutos y veinte segundos en recorrer una unidad astronómica. Ese viaje no debe confundirse con el transporte de energía dentro de la estrella."
-      ],
       "fecha": "1999 · 2018 · 2020 · 2025",
       "fig": null,
       "sec": null,
+      "paras": [
+        "En el universo temprano, los fotones encontraban electrones libres con mucha frecuencia. La radiación se dispersaba y no podía recorrer grandes distancias sin interactuar. La expansión enfrió el plasma y, hacia los 380.000 años en el modelo cosmológico de referencia, se formó la mayor parte del hidrógeno neutro. No ocurrió en un instante exacto ni eliminó todos los electrones libres.",
+        "La luz de aquella etapa sigue llegando. La expansión ha alargado sus ondas hasta el intervalo de las microondas. Es el fondo cósmico de microondas: una radiación de unos 2,7 kelvin, con pequeñas variaciones. Nos permite estudiar la época en que el universo se volvió transparente; no muestra un borde espacial ni establece el límite de toda investigación sobre épocas anteriores.",
+        "Una estrella ofrece una analogía limitada del transporte en materia opaca: la energía de su interior interactúa muchas veces antes de salir. El vídeo «Video showing the interior of the Sun», de ESO/M. Kornmesser, es una animación explicativa de 15 segundos, no una filmación del interior solar. La ficha oficial está enlazada.",
+        "Una vez fuera de la superficie del Sol, la luz tarda aproximadamente ocho minutos y veinte segundos en recorrer una unidad astronómica. Ese viaje no debe confundirse con el transporte de energía dentro de la estrella."
+      ],
       "refs": [
         {
           "n": null,
@@ -113,12 +114,12 @@
           "key": "ESA-CMB",
           "year": ""
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F18"
+      ]
     },
     "ua": {
       "title": "De la Tierra al Sol",
       "kind": "Medición",
+      "clase": "sabemos",
       "claim": "La Tierra está a unos 150 millones de kilómetros del Sol; su luz tarda unos 8 minutos en llegar.",
       "aporta": "Desde 2012 la unidad astronómica es una definición exacta: 149 597 870 700 metros. Con la velocidad de la luz, también exacta, salen unos 499 segundos: algo más de 8 minutos.",
       "limites": "Es una unidad convencional, no la distancia de cada día: la órbita de la Tierra es una elipse y la distancia real varía a lo largo del año.",
@@ -129,7 +130,7 @@
         {
           "n": 165,
           "internal": false,
-          "text": "IAU, Resolución B2 de la XXVIII Asamblea General (2012): la unidad astronómica queda redefinida como unidad convencional de longitud de valor exacto 149 597 870 700 m, con símbolo único «au», https://iauarchive.eso.org/static/resolutions/IAU2012_English.pdf (cotejo en el texto oficial, 16-oct-2026). Al ser una definición, no lleva incertidumbre. (Incorporada por búsqueda focal v03, V02-04.)",
+          "text": "IAU, Resolución B2 de la XXVIII Asamblea General (2012): la unidad astronómica queda redefinida como unidad convencional de longitud de valor exacto 149 597 870 700 m, con símbolo único «au», https://iauarchive.eso.org/static/resolutions/IAU2012_English.pdf (cotejo en el texto oficial, 16-oct-2026). Al ser una definición, no lleva incertidumbre.",
           "urls": [
             "https://iauarchive.eso.org/static/resolutions/IAU2012_English.pdf"
           ],
@@ -140,8 +141,9 @@
     "sgra": {
       "title": "Del centro de la galaxia hasta aquí",
       "kind": "Medición",
+      "clase": "sabemos",
       "claim": "La luz del centro de la Vía Láctea tarda casi 27.000 años en llegar hasta nosotros.",
-      "aporta": "La distancia al agujero negro central, Sgr A*, se midió siguiendo la órbita completa de una estrella, S2, a su alrededor: 8.178 parsecs, unos 26.700 años luz, con un margen del 0,3 %.",
+      "aporta": "La distancia al agujero negro central, Sgr A*, se midió siguiendo la órbita completa de una estrella, S2, a su alrededor: 8.178 parsecs, unos 26.700 años luz, con un margen del 0,3 %. Hace unos 27.000 años la Tierra estaba en la última glaciación: su máximo se fecha entre unos 26.500 y 19.000 años atrás.",
       "limites": "Es la distancia al centro galáctico, no el tamaño de la galaxia. El margen combina un error estadístico (13 pc) y uno sistemático (22 pc).",
       "fecha": "GRAVITY Collaboration, 2019",
       "fig": "scale",
@@ -155,14 +157,24 @@
             "https://doi.org/10.1051/0004-6361/201935656"
           ],
           "type": "fuente académica o institucional"
+        },
+        {
+          "n": null,
+          "internal": false,
+          "text": "Peter U. Clark et al., «The Last Glacial Maximum», Science 325 (2009): 710–714.",
+          "urls": [
+            "https://doi.org/10.1126/science.1172873"
+          ],
+          "type": "fuente académica o institucional"
         }
       ]
     },
     "m31": {
       "title": "Andrómeda",
       "kind": "Medición",
+      "clase": "sabemos",
       "claim": "Andrómeda está a unos 2,5 millones de años luz: la vemos como era hace 2,5 millones de años.",
-      "aporta": "Su distancia se mide con estrellas cefeidas, cuyo brillo real se conoce por su ritmo de pulsación: 761 ± 11 kiloparsecs.",
+      "aporta": "Su distancia se mide con estrellas cefeidas, cuyo brillo real se conoce por su ritmo de pulsación: 761 ± 11 kiloparsecs. Nuestra especie tiene unos 300.000 años (ficha «Una especie muy joven»): la luz de Andrómeda salió mucho antes.",
       "limites": "Depende de la calibración de las cefeidas; otras técnicas dan valores cercanos con sus propios márgenes.",
       "fecha": "Li, Riess et al., 2021",
       "fig": "scale",
@@ -183,7 +195,7 @@
       "title": "Niveles del aquí",
       "kind": "Representación de AlbaView",
       "claim": "El aquí no tiene borde propio: un planeta dentro de un sistema, un sistema dentro de una galaxia, una galaxia dentro de un grupo, y todo dentro de lo observable.",
-      "aporta": "Ordena la escala cósmica del libro como una escalera de pertenencias. Cada peldaño cambia de método: radar y definición, paralaje, órbitas, velas estándar y, al final, el modelo cosmológico.",
+      "aporta": "Ordena la escala cósmica del libro como una escalera de pertenencias. Cada peldaño cambia de método: radar y definición, paralaje, órbitas, velas estándar y, al final, el modelo cosmológico. La Tierra tiene unos 4.540 millones de años; la luz de las galaxias más lejanas que vemos salió antes, según el modelo de referencia.",
       "limites": "En la animación los tamaños entre niveles están comprimidos para que se puedan ver: las proporciones reales son mucho mayores. Las distancias rotuladas sí son las medidas.",
       "fecha": "Libro AlbaView, IV.3",
       "fig": "scale",
@@ -197,17 +209,20 @@
           "type": "documentación autoral/editorial"
         },
         {
-          "n": 164,
-          "internal": true,
-          "text": "Documentación del proyecto · Nota editorial. El expediente consolidado (Investigación Unificada v03, §4.1.2) no aporta para Cósmica y Energía tabla de hitos con fuente por cifra. Los hitos de estas dos escalas fueron incorporados en la v03 por búsqueda focal autorizada por el cotejo de AlbaView (V02-04) : cada cifra se cotejó en su fuente el 16-oct-2026 y sus entradas constan en la bibliografía citada (sección de incorporaciones v03). La selección es propuesta de este manuscrito, pendiente de ratificación editorial (registro de pendientes,…",
-          "urls": [],
-          "type": "documentación autoral/editorial"
+          "n": null,
+          "internal": false,
+          "text": "G. Brent Dalrymple, «The age of the Earth in the twentieth century: a problem (mostly) solved», Geological Society, London, Special Publications 190 (2001): 205–221.",
+          "urls": [
+            "https://doi.org/10.1144/GSL.SP.2001.190.01.14"
+          ],
+          "type": "fuente académica o institucional"
         }
       ]
     },
     "observable": {
       "title": "El borde de lo observable",
       "kind": "Modelo",
+      "clase": "inferimos",
       "claim": "Lo que podemos ver llega hasta donde la luz ha tenido tiempo de llegar: un radio de unos 46.000 millones de años luz.",
       "aporta": "Es mayor que 13.800 millones de años luz porque el espacio se ha estirado mientras la luz viajaba. Se calcula con el modelo cosmológico y los parámetros de Planck.",
       "limites": "Es el radio del universo observable hoy, no el tamaño total del universo. Depende del modelo: no es una medición directa.",
@@ -236,6 +251,7 @@
     "cmb": {
       "title": "La luz que quedó libre",
       "kind": "Observación e inferencia cosmológica",
+      "clase": "inferimos",
       "claim": "Unos 380.000 años después del Big Bang, el universo se volvió mucho más transparente. La radiación ya existente pudo recorrer grandes distancias con poca dispersión; hoy la observamos como microondas.",
       "aporta": "Al ajustar el modelo a sus observaciones, Planck infiere z* = 1089,92 ± 0,25 para la última dispersión. No es el nacimiento de la luz ni una pared física.",
       "limites": "La radiación del CMB quedó en gran medida desacoplada de la materia al volverse el universo transparente. No fue la primera luz ni una pared espacial. 380.000 años es el redondeo que usa la propia fuente; integrando el modelo sale unos 371.000, valor derivado. La transparencia no fue un instante: la superficie tiene espesor (unos 115.000 años, WMAP).",
@@ -255,7 +271,7 @@
         {
           "n": 34,
           "internal": false,
-          "text": "Planck 2018 VI (edad en z*: redondeo de la fuente ~380.000 años). Nota científica. El valor integrado ~371.000 años es derivado y declarado: Planck no publica incertidumbre separada para esa edad; la propagación, del orden de 4.000–5.000 años, es estimación.",
+          "text": "Planck 2018 VI (edad en z*: redondeo de la fuente ~380.000 años). El valor integrado ~371.000 años es derivado y declarado: Planck no publica incertidumbre separada para esa edad; la propagación, del orden de 4.000–5.000 años, es estimación.",
           "urls": [
             "https://doi.org/10.1051/0004-6361/201833910"
           ],

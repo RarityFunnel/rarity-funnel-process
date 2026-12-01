@@ -7,11 +7,11 @@
   },
   "experience_cards": {
     "campana": {
-      "title": "Qué dibuja la campana",
+      "title": "Qué dibuja la línea del tiempo",
       "kind": "Representación de AlbaView",
-      "claim": "La campana es un dibujo para orientarnos en el tiempo, no la forma real del universo.",
+      "claim": "La línea del tiempo es un dibujo para orientarnos en el tiempo, no la forma real del universo.",
       "aporta": "En esta versión web, el eje usa η = log₁₀(t/1 año), de 0 a 105; el primer año se reúne en el vértice. Su anchura evoca la expansión: el código usa una aproximación de materia y constante cosmológica para el pasado y una apertura estilizada para el futuro. No representa a escala física todo el universo temprano.",
-      "limites": "El eje temporal usa η=log₁₀(t/1 año), de 0 a 105. El primer año queda agrupado fuera del eje. La anchura no mide el tamaño físico del universo. La altura comprime tiempos por una regla logarítmica; la anchura no mide tamaño real ni entropía. El dominio de la web no es el mismo que el de la figura impresa. El horizonte futuro queda abierto.",
+      "limites": "El eje temporal usa η=log₁₀(t/1 año), de 0 a 105. El primer año queda agrupado fuera del eje. La anchura no mide el tamaño físico del universo. La altura comprime tiempos por una regla logarítmica; la anchura no mide tamaño real ni entropía. El horizonte futuro queda abierto.",
       "fecha": "AlbaView, iteración 11–18 · Libro, II.3",
       "fig": null,
       "sec": "II.3",
@@ -24,15 +24,6 @@
           "type": "documentación autoral/editorial"
         },
         {
-          "n": 22,
-          "internal": true,
-          "text": "Documentación del proyecto · Martán, AlbaView , iter18, tarjeta semilla de la parada 02, texto de autor verbatim. Nota editorial. La tarjeta dice «según WMAP»; la cronología del sistema ancla en Planck 2018. La reconciliación artefacto–canónico está registrada como pendiente; la semilla no se edita sin palabra del autor.",
-          "urls": [
-            "https://doi.org/10.1051/0004-6361/201833910"
-          ],
-          "type": "documentación autoral/editorial"
-        },
-        {
           "n": 13,
           "internal": false,
           "text": "Fred C. Adams y Gregory Laughlin, «A dying universe: the long-term fate and evolution of astrophysical objects», Reviews of Modern Physics 69 (1997): 337–372, https://doi.org/10.1103/RevModPhys.69.337. La década cosmológica η es la convención de notación de esta fuente.",
@@ -41,17 +32,14 @@
           ],
           "type": "fuente académica o institucional"
         }
-      ],
-      "_before_r15v03": {
-        "limites": "Eje temporal logarítmico η=0…105 en r11; primer año reunido fuera de escala. Anchura estilizada, no tamaño físico del universo. La altura comprime tiempos por una regla logarítmica; la anchura no mide tamaño real ni entropía. El dominio de la web no es el mismo que el de la figura impresa. El horizonte futuro queda abierto."
-      }
+      ]
     },
     "dato-desconocido": {
       "title": "Dato Desconocido",
       "kind": "Texto de autor",
       "claim": "Dato Desconocido nombra, en la propuesta del autor, interrogantes en los extremos de este recorrido: el origen absoluto no tiene una reconstrucción comprobada y el futuro se explora con modelos.",
       "aporta": "El nombre es de David Martán. Su alcance operativo sigue siendo una formulación candidata: una plantilla editorial no constituye una medición ni certifica una frontera física.",
-      "limites": "No afirma que nada haya dejado huellas ni que toda observación futura sea imposible. No demuestra un comienzo o final del mundo. Conservar C-4/WNE/B3 y sus resoluciones vigentes, sin adjudicar aquí un cierre nuevo.",
+      "limites": "No afirma que nada haya dejado huellas ni que toda observación futura sea imposible. No demuestra un comienzo o final del mundo.",
       "fecha": "Asiento del autor, 17-ago-2026",
       "fig": null,
       "sec": "III.10.2",
@@ -60,6 +48,53 @@
           "n": 81,
           "internal": true,
           "text": "Documentación del proyecto · Asiento del nombre Unknown Datum: , 17-ago-2026. Nivel A (palabra del autor): el nombre y la tesis de los dos interrogantes. Nivel C (propuesta del carril, no contradicha): plantilla y disciplina de uso.",
+          "urls": [],
+          "type": "documentación autoral/editorial"
+        }
+      ]
+    },
+    "uec": {
+      "title": "El reloj de la expansión",
+      "kind": "Propuesta reciente dentro de un modelo",
+      "clase": "inferimos",
+      "claim": "El reloj de la expansión cuenta cuánto se ha estirado el universo desde que la luz quedó libre: es el logaritmo de ese estiramiento, hoy unos 6,9948. Avanza al ritmo de la expansión actual, unos 2,18 × 10⁻¹⁸ por segundo: en un segundo cambia en el decimal dieciocho.",
+      "aporta": "Pone junto al reloj humano un reloj del universo. Con el modelo ΛCDM y los parámetros de Planck 2018, la escena calcula en qué decimal cae cada hito: la formación del Sol en el primero, una vida de 80 años en el noveno, un segundo en el dieciocho y un nanosegundo en el veintisiete. El ancla y el ritmo son los del reloj público de la propuesta.",
+      "limites": "Es la propuesta de un autor, publicada en Zenodo sin revisión por pares indicada; no es un estándar. El valor absoluto depende del modelo y del corrimiento al rojo de la luz liberada (z* = 1089,92 ± 0,25): a partir del cuarto decimal el número es una convención, y lo que tiene sentido físico es cuánto cambia. La tensión de Hubble sigue abierta: otras medidas dan una expansión cerca de un 8 % más rápida. La propuesta no trata el movimiento propio, el dipolo ni el corrimiento gravitacional. Los cuerpos, la Tierra y la galaxia no se expanden: lo que se separa es la distancia entre galaxias lejanas. Los dígitos borrosos son los que tu dispositivo no puede medir. Esta escena calcula la expansión a partir del reloj del dispositivo y de un modelo con parámetros fijados. No la observa en directo. El desenfoque señala la resolución del reloj del dispositivo; los dígitos nítidos tampoco equivalen a una medición cosmológica con esa precisión.",
+      "fecha": "Misic, 2026 · cálculo de AlbaView con Planck 2018, 27-nov-2026",
+      "fig": null,
+      "sec": null,
+      "refs": [
+        {
+          "n": null,
+          "internal": false,
+          "text": "Misic, M. (2026). A Universal Expansion Clock. White paper, Zenodo.",
+          "urls": [
+            "https://doi.org/10.5281/zenodo.18487404"
+          ],
+          "type": "propuesta (preprint)"
+        },
+        {
+          "n": null,
+          "internal": false,
+          "text": "Planck Collaboration (2020). Planck 2018 results. VI. Cosmological parameters. A&A 641, A6 (H₀ = 67,36 km/s/Mpc; z* = 1089,92).",
+          "urls": [
+            "https://doi.org/10.1051/0004-6361/201833910"
+          ],
+          "type": "fuente académica o institucional"
+        },
+        {
+          "n": null,
+          "internal": false,
+          "text": "Hergt, L. y Scott, D. (2025). Some times in standard cosmology. JCAP.",
+          "urls": [
+            "https://doi.org/10.1088/1475-7516/2025/05/092"
+          ],
+          "type": "fuente académica o institucional"
+        },
+        {
+          "n": null,
+          "internal": true,
+          "text": "Documentación del proyecto · ficha «El último dígito» v02 (carril animación números), 27-nov-2026: hitos, decimales y resolución del dispositivo.",
           "urls": [],
           "type": "documentación autoral/editorial"
         }

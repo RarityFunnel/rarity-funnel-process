@@ -9,17 +9,18 @@
     "AV-F23": {
       "title": "Calcular un futuro no es observarlo",
       "kind": "Ficha de AlbaView",
+      "clase": "inferimos",
       "claim": "El pasado del recorrido se reconstruye con luz, ondas gravitacionales, rocas, experimentos y modelos. El futuro se calcula prolongando leyes y condiciones, o ensayando cómo cambiaría la historia bajo supuestos diferentes. Las observaciones actuales pueden limitar esos supuestos; no muestran el desenlace futuro.",
       "aporta": "El mapa de referencia prolonga una expansión compatible con energía oscura constante. A medida que disminuye la formación estelar, las estrellas existentes agotan su combustible. Algunas dejan enanas blancas, que se enfrían; otras producen remanentes más compactos. Los tiempos dependen de la masa y del proceso. No hay un interruptor que apague todas las estrellas a la vez.\n\nLas eras de Adams y Laughlin ordenan procesos por potencias de diez. Su rama más remota incorpora hipótesis adicionales, como la desintegración del protón y la evaporación de agujeros negros. Si cambia uno de esos supuestos, cambia el mapa. La era oscura no es una nada absoluta: contempla materia muy dispersa y radiación, sin una fecha de apagado total.",
       "limites": "",
+      "fecha": "1997 · 2020",
+      "fig": null,
+      "sec": null,
       "paras": [
         "El pasado del recorrido se reconstruye con luz, ondas gravitacionales, rocas, experimentos y modelos. El futuro se calcula prolongando leyes y condiciones, o ensayando cómo cambiaría la historia bajo supuestos diferentes. Las observaciones actuales pueden limitar esos supuestos; no muestran el desenlace futuro.",
         "El mapa de referencia prolonga una expansión compatible con energía oscura constante. A medida que disminuye la formación estelar, las estrellas existentes agotan su combustible. Algunas dejan enanas blancas, que se enfrían; otras producen remanentes más compactos. Los tiempos dependen de la masa y del proceso. No hay un interruptor que apague todas las estrellas a la vez.",
         "Las eras de Adams y Laughlin ordenan procesos por potencias de diez. Su rama más remota incorpora hipótesis adicionales, como la desintegración del protón y la evaporación de agujeros negros. Si cambia uno de esos supuestos, cambia el mapa. La era oscura no es una nada absoluta: contempla materia muy dispersa y radiación, sin una fecha de apagado total."
       ],
-      "fecha": "1997 · 2020",
-      "fig": null,
-      "sec": null,
       "refs": [
         {
           "n": null,
@@ -60,14 +61,14 @@
           "key": "STARS",
           "year": ""
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F23"
+      ]
     },
     "crepusculo": {
       "title": "El largo crepúsculo",
       "kind": "Escenario condicionado y restos observados",
+      "clase": "inferimos",
       "claim": "En el escenario de referencia disminuye la formación estelar y predominan progresivamente los remanentes.",
-      "aporta": "Conservar la nota 57 para evolución futura. Para el tamaño de una estrella de neutrones, Dittmann et al. 2024: en PSR J0740+6620 se infiere R = 12,92 +2,09/−1,13 km (68 %). La comparación con una ciudad alude a un diámetro de pocas decenas de kilómetros.",
+      "aporta": "Para el tamaño de una estrella de neutrones, Dittmann et al. 2024: en PSR J0740+6620 se infiere R = 12,92 +2,09/−1,13 km (68 %). La comparación con una ciudad alude a un diámetro de pocas decenas de kilómetros.",
       "limites": "No son radios universales de 10–14 km ni una fecha exacta de la última estrella. Remanentes observados y evolución futura tienen estatutos diferentes.",
       "fecha": "Adams y Laughlin 1997; Dittmann v2, 30-jun-2024; cotejo 22-oct-2026",
       "fig": null,
@@ -76,7 +77,7 @@
         {
           "n": 57,
           "internal": false,
-          "text": "Adams y Laughlin, «A dying universe» (apagado gradual, franja η ≈ 12–14; calificación 1 del sello S-η, marco firme sin rótulo condicional).",
+          "text": "Adams y Laughlin, «A dying universe» (apagado gradual, franja η ≈ 12–14).",
           "urls": [
             "https://doi.org/10.1103/RevModPhys.69.337"
           ],
@@ -96,6 +97,7 @@
     "horizonte-estelar": {
       "title": "Cien billones de años",
       "kind": "Modelo",
+      "clase": "inferimos",
       "claim": "En el escenario elegido, 10¹⁴ años es un horizonte convencional para el final de la era estelar, no la fecha exacta de la última estrella.",
       "aporta": "Adams y Laughlin ordenan la evolución futura en eras. Las estrellas de menor masa pueden durar billones de años; el horizonte orienta el recorrido, no certifica un último encendido.",
       "limites": "10¹⁴ años es un horizonte convencional condicionado para la era estelar. No fecha la última estrella ni el Big Freeze. No es el Big Freeze ni el final del universo. «Cien billones» usa la escala larga: 10¹⁴. Las etapas posteriores conservan sus condiciones.",
@@ -115,7 +117,7 @@
         {
           "n": 57,
           "internal": false,
-          "text": "Adams y Laughlin, «A dying universe» (apagado gradual, franja η ≈ 12–14; calificación 1 del sello S-η, marco firme sin rótulo condicional).",
+          "text": "Adams y Laughlin, «A dying universe» (apagado gradual, franja η ≈ 12–14).",
           "urls": [
             "https://doi.org/10.1103/RevModPhys.69.337"
           ],
@@ -126,17 +128,18 @@
     "AV-F24": {
       "title": "Restos estelares y horizontes",
       "kind": "Ficha de AlbaView",
+      "clase": "sabemos",
       "claim": "El destino de una estrella depende de su masa, composición, pérdida de materia e interacciones. No existe una regla universal por la que todas las estrellas grandes produzcan una estrella de neutrones y todas las aún mayores un agujero negro. Algunas pueden perder tanta materia, o sufrir procesos tan violentos, que su resultado cambia.",
       "aporta": "Una estrella de neutrones concentra una masa comparable o superior a la del Sol en una esfera del tamaño de una ciudad. Algunos de estos objetos producen señales periódicas al girar: son los púlsares. El faro es una analogía de la dirección de la señal, no una lámpara material instalada en la superficie.\n\nUn horizonte de sucesos es una frontera causal: desde su interior no puede enviarse una señal hacia el exterior distante. No es una pared sólida. El Event Horizon Telescope publicó en 2019 la imagen de M87* y en 2022 la de Sagittarius A*. Las imágenes reconstruyen emisión de gas alrededor de una región oscura compatible con la sombra de un agujero negro. No fotografían el interior ni hacen visible el horizonte como una superficie que emite luz. Son observaciones en radio reconstruidas a partir de una red de telescopios.",
       "limites": "",
+      "fecha": "2019 · 2022",
+      "fig": null,
+      "sec": null,
       "paras": [
         "El destino de una estrella depende de su masa, composición, pérdida de materia e interacciones. No existe una regla universal por la que todas las estrellas grandes produzcan una estrella de neutrones y todas las aún mayores un agujero negro. Algunas pueden perder tanta materia, o sufrir procesos tan violentos, que su resultado cambia.",
         "Una estrella de neutrones concentra una masa comparable o superior a la del Sol en una esfera del tamaño de una ciudad. Algunos de estos objetos producen señales periódicas al girar: son los púlsares. El faro es una analogía de la dirección de la señal, no una lámpara material instalada en la superficie.",
         "Un horizonte de sucesos es una frontera causal: desde su interior no puede enviarse una señal hacia el exterior distante. No es una pared sólida. El Event Horizon Telescope publicó en 2019 la imagen de M87* y en 2022 la de Sagittarius A*. Las imágenes reconstruyen emisión de gas alrededor de una región oscura compatible con la sombra de un agujero negro. No fotografían el interior ni hacen visible el horizonte como una superficie que emite luz. Son observaciones en radio reconstruidas a partir de una red de telescopios."
       ],
-      "fecha": "2019 · 2022",
-      "fig": null,
-      "sec": null,
       "refs": [
         {
           "n": null,
@@ -177,24 +180,24 @@
           "key": "EHT22",
           "year": "2022"
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F24"
+      ]
     },
     "AV-F25": {
       "title": "El protón y una desintegración todavía no observada",
       "kind": "Ficha de AlbaView",
+      "clase": "sabemos",
       "claim": "El protón es un objeto cuántico compuesto. Tiene tres quarks de valencia —dos de tipo up y uno down—, además de gluones y pares quark-antiquark. Dibujarlo como tres piezas ayuda a reconocer su composición, pero no representa tres bolitas que puedan salir sueltas: la interacción fuerte confina los quarks.",
-      "aporta": "Algunas teorías de gran unificación predicen procesos que transformarían un protón en otras partículas. No todas predicen los mismos canales ni los mismos tiempos. No se ha confirmado una desintegración del protón. Super-Kamiokande publicó en 2020 límites inferiores de vida media parcial de 2,4 × 10³⁴ años para p → e⁺π⁰ y 1,6 × 10³⁴ años para p → μ⁺π⁰, al 90 % de confianza.\n\nEsos límites se obtienen vigilando muchísimos protones y buscando sucesos característicos. No significan que cada protón tenga garantizado un tiempo mínimo de espera. Hyper-Kamiokande está en construcción; la planificación oficial cotejada apunta al inicio de operación en 2028, no a una observación ya realizada.\n\nSi el protón decae, la materia de muchos remanentes acabaría transformándose. Si es estable, esa parte del futuro sería distinta. La campana mantiene visible esta condición.",
+      "aporta": "Algunas teorías de gran unificación predicen procesos que transformarían un protón en otras partículas. No todas predicen los mismos canales ni los mismos tiempos. No se ha confirmado una desintegración del protón. Super-Kamiokande publicó en 2020 límites inferiores de vida media parcial de 2,4 × 10³⁴ años para p → e⁺π⁰ y 1,6 × 10³⁴ años para p → μ⁺π⁰, al 90 % de confianza.\n\nEsos límites se obtienen vigilando muchísimos protones y buscando sucesos característicos. No significan que cada protón tenga garantizado un tiempo mínimo de espera. Hyper-Kamiokande está en construcción; la planificación oficial cotejada apunta al inicio de operación en 2028, no a una observación ya realizada.\n\nSi el protón decae, la materia de muchos remanentes acabaría transformándose. Si es estable, esa parte del futuro sería distinta. La línea del tiempo mantiene visible esta condición.",
       "limites": "",
+      "fecha": "1997 · 2020",
+      "fig": null,
+      "sec": null,
       "paras": [
         "El protón es un objeto cuántico compuesto. Tiene tres quarks de valencia —dos de tipo up y uno down—, además de gluones y pares quark-antiquark. Dibujarlo como tres piezas ayuda a reconocer su composición, pero no representa tres bolitas que puedan salir sueltas: la interacción fuerte confina los quarks.",
         "Algunas teorías de gran unificación predicen procesos que transformarían un protón en otras partículas. No todas predicen los mismos canales ni los mismos tiempos. No se ha confirmado una desintegración del protón. Super-Kamiokande publicó en 2020 límites inferiores de vida media parcial de 2,4 × 10³⁴ años para p → e⁺π⁰ y 1,6 × 10³⁴ años para p → μ⁺π⁰, al 90 % de confianza.",
         "Esos límites se obtienen vigilando muchísimos protones y buscando sucesos característicos. No significan que cada protón tenga garantizado un tiempo mínimo de espera. Hyper-Kamiokande está en construcción; la planificación oficial cotejada apunta al inicio de operación en 2028, no a una observación ya realizada.",
-        "Si el protón decae, la materia de muchos remanentes acabaría transformándose. Si es estable, esa parte del futuro sería distinta. La campana mantiene visible esta condición."
+        "Si el protón decae, la materia de muchos remanentes acabaría transformándose. Si es estable, esa parte del futuro sería distinta. La línea del tiempo mantiene visible esta condición."
       ],
-      "fecha": "1997 · 2020",
-      "fig": null,
-      "sec": null,
       "refs": [
         {
           "n": null,
@@ -248,12 +251,12 @@
           "key": "Ada97",
           "year": "1997"
         }
-      ],
-      "origin": "dictamen AlbaView 1oAUCFEWu_hxHl1dlfzrP48tbD01BXujS §4 · F25"
+      ]
     },
     "proton-supuesto": {
       "title": "El supuesto del protón",
       "kind": "Supuesto de este escenario",
+      "clase": "no-sabemos",
       "claim": "Para desarrollar esta rama más allá del crepúsculo se supone que los protones pueden desintegrarse.",
       "aporta": "El final de la Era Degenerada se dibuja con una vida del protón de unos 10³⁷ años, el supuesto que adoptan Adams y Laughlin.",
       "limites": "10³⁷ años es un supuesto teórico de vida media, no una medición ni caducidad individual. Si el protón es estable, hay que reconsiderar esta rama y sus duraciones. Ilustración 14: un protón tiene tres quarks de valencia; los puntos y los muelles son recursos del esquema.",
@@ -264,7 +267,7 @@
         {
           "n": 61,
           "internal": false,
-          "text": "Adams y Laughlin, «A dying universe» (τ_p ~ 10³⁷ años adoptado como supuesto; calificación 2 del sello S-η: nunca se imprime como medición).",
+          "text": "Adams y Laughlin, «A dying universe» (τ_p ~ 10³⁷ años adoptado como supuesto; supuesto, no medición).",
           "urls": [
             "https://doi.org/10.1103/RevModPhys.69.337"
           ],
@@ -275,9 +278,10 @@
     "proton-cota": {
       "title": "Lo que dicen los experimentos",
       "kind": "Límite experimental por canal",
+      "clase": "sabemos",
       "claim": "Para p → e⁺π⁰, Super-Kamiokande establece τ/B > 2,4 × 10³⁴ años al 90 % de confianza.",
       "aporta": "Es una cota inferior de vida media parcial: no se observó una señal significativa del canal buscado.",
-      "limites": "Cota de vida parcial τ/B por canal y nivel de confianza; no vida total medida ni tiempo mínimo individual de desintegración. No es una vida total medida, una detección ni un tiempo mínimo garantizado para cada protón. No convertirla en cuenta atrás.",
+      "limites": "Cota de vida parcial τ/B por canal y nivel de confianza; no vida total medida ni tiempo mínimo individual de desintegración. No es una vida total medida, una detección ni un tiempo mínimo garantizado para cada protón.",
       "fecha": "Takenaka et al. (Super-Kamiokande), 2020",
       "fig": "proton",
       "sec": "III.7",
@@ -296,9 +300,10 @@
     "era-estelar": {
       "title": "La era de las estrellas",
       "kind": "Modelo",
+      "clase": "inferimos",
       "claim": "La era estelar es la etapa de brillo estelar sostenido que habitamos. Antes y después también existe radiación. Muchos elementos de nuestro cuerpo se formaron en estrellas y sus explosiones.",
       "aporta": "Adams y Laughlin usan para la era estelar el intervalo convencional η ≈ 6…14. Hoy, η₀ ≈ 10,14. El extremo inferior de esa clasificación no fecha una primera estrella observada.",
-      "limites": "Era de brillo estelar sostenido, no único tramo con radiación. Su comienzo convencional no fecha la primera estrella observada. Las posiciones de los hitos del recorrido son posiciones declaradas del artefacto, sin sello propio. El primer encendido no se afirma como observado. El hierro se forma sobre todo en supernovas; la frase resume la nucleosíntesis estelar, no la historia de cada átomo.",
+      "limites": "Era de brillo estelar sostenido, no único tramo con radiación. Su comienzo convencional no fecha la primera estrella observada. El primer encendido no se afirma como observado. El hierro se forma sobre todo en supernovas; la frase resume la nucleosíntesis estelar, no la historia de cada átomo.",
       "fecha": "Adams y Laughlin, 1997 · Planck, 2018 · Burbidge et al., 1957",
       "fig": null,
       "sec": "III.5",

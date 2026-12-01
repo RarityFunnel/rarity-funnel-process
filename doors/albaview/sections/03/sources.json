@@ -5,7 +5,112 @@
     "title_en": "",
     "slug": "hacia-el-principio"
   },
-  "experience_cards": {},
+  "experience_cards": {
+    "bigbang": {
+      "title": "Qué decimos con «Big Bang»",
+      "kind": "Modelo",
+      "clase": "inferimos",
+      "claim": "El Big Bang no fue una explosión dentro del espacio: describe un universo temprano caliente y denso que se expande.",
+      "aporta": "El modelo del universo temprano se contrasta con el fondo cósmico de microondas, las abundancias de núcleos ligeros y la estructura a gran escala.",
+      "limites": "t = 0 es un límite de extrapolación, no un suceso observado. El logaritmo del eje temporal no está definido allí: el vértice agrupa los tiempos fuera de la escala.",
+      "fecha": "Corpus AlbaView · cotejo de nombre: 23-oct-2026",
+      "fig": null,
+      "sec": "III.3",
+      "refs": [
+        {
+          "n": 27,
+          "internal": false,
+          "text": "Fred C. Adams y Gregory Laughlin, «A dying universe», Reviews of Modern Physics 69 (1997): 337–372: eje temporal η = log₁₀(t/1 año).",
+          "urls": [
+            "https://doi.org/10.1103/RevModPhys.69.337"
+          ],
+          "type": "fuente académica o institucional"
+        },
+        {
+          "n": 14,
+          "internal": true,
+          "text": "Documentación del proyecto · Nota científica. Consecuencia matemática de la definición η = log₁₀(t/1 año): el logaritmo no converge en t = 0, de modo que el vértice no tiene coordenada; regla del sello S-2η del proyecto ( , , que cubre el η de la parada 04 y solo ese.",
+          "urls": [],
+          "type": "documentación autoral/editorial"
+        },
+        {
+          "n": 30,
+          "internal": false,
+          "text": "Planck Collaboration (N. Aghanim et al.), «Planck 2018 results. VI. Cosmological parameters», Astronomy & Astrophysics 641 (2020): A6, https://doi.org/10.1051/0004-6361/201833910.",
+          "urls": [
+            "https://doi.org/10.1051/0004-6361/201833910"
+          ],
+          "type": "fuente académica o institucional"
+        },
+        {
+          "n": null,
+          "internal": false,
+          "text": "Fred Hoyle, BBC, 1949: atribución documentada; no afirmar intención de burla.",
+          "urls": [
+            "https://esahubble.org/wordbank/big-bang/"
+          ],
+          "type": "atribución histórica documentada"
+        }
+      ]
+    },
+    "AV-F01": {
+      "title": "Qué explica el Big Bang",
+      "kind": "Ficha de AlbaView",
+      "clase": "inferimos",
+      "claim": "El modelo del Big Bang caliente describe cómo evoluciona un universo que se expande desde una etapa muy caliente y densa. Relaciona tres conjuntos de pruebas: la expansión cósmica, el fondo de microondas y las abundancias de elementos ligeros. Estas observaciones se apoyan entre sí; no son una fotografía del comienzo absoluto.",
+      "aporta": "La expansión no se representa como una bomba que estalla en un punto dentro de un espacio vacío. A gran escala, cambian las distancias entre regiones del propio universo. El modelo no necesita un centro de explosión ni describe un espacio exterior al que saldría la materia. Tampoco demuestra, por sí solo, que el tiempo empezara en un instante singular.\n\nFred Hoyle empleó «Big Bang» en una emisión de la BBC del 28 de marzo de 1949. El archivo de Hoyle permite documentar esa referencia histórica. No se ha localizado una grabación original verificada del programa: el enlace lleva al archivo documental. No atribuimos al término una intención burlona como hecho demostrado.",
+      "limites": "",
+      "fecha": "2020 · 2025",
+      "fig": null,
+      "sec": null,
+      "paras": [
+        "El modelo del Big Bang caliente describe cómo evoluciona un universo que se expande desde una etapa muy caliente y densa. Relaciona tres conjuntos de pruebas: la expansión cósmica, el fondo de microondas y las abundancias de elementos ligeros. Estas observaciones se apoyan entre sí; no son una fotografía del comienzo absoluto.",
+        "La expansión no se representa como una bomba que estalla en un punto dentro de un espacio vacío. A gran escala, cambian las distancias entre regiones del propio universo. El modelo no necesita un centro de explosión ni describe un espacio exterior al que saldría la materia. Tampoco demuestra, por sí solo, que el tiempo empezara en un instante singular.",
+        "Fred Hoyle empleó «Big Bang» en una emisión de la BBC del 28 de marzo de 1949. El archivo de Hoyle permite documentar esa referencia histórica. No se ha localizado una grabación original verificada del programa: el enlace lleva al archivo documental. No atribuimos al término una intención burlona como hecho demostrado."
+      ],
+      "refs": [
+        {
+          "n": null,
+          "internal": false,
+          "text": "Planck Collaboration, Planck 2018 results VI. Cosmological parameters (A&A 641, A6, 2020)",
+          "urls": [
+            "https://doi.org/10.1051/0004-6361/201833910"
+          ],
+          "type": "fuente académica o institucional",
+          "loc": "Resumen; resultados base ΛCDM: H₀=67,4±0,5 km/s/Mpc; Ωm=0,315±0,007; Ωbh²≈0,0224",
+          "lim": "Inferencia dependiente de ΛCDM; no observación directa de la edad ni de la sustancia de la energía oscura.",
+          "key": "Agh18",
+          "year": "2020"
+        },
+        {
+          "n": null,
+          "internal": false,
+          "text": "Fields, Molaro y Sarkar, Big Bang Nucleosynthesis, PDG 2025",
+          "urls": [
+            "https://pdg.lbl.gov/2025/reviews/rpp2025-rev-bbang-nucleosynthesis.pdf"
+          ],
+          "type": "fuente académica o institucional",
+          "loc": "§24.2; §24.3, ec.24.2; §24.4; §24.5; §24.6",
+          "lim": "BBN permite una reconstrucción contrastada alrededor del primer segundo; no demuestra una historia observada hasta Planck.",
+          "key": "PDG25",
+          "year": "2025"
+        },
+        {
+          "n": null,
+          "internal": false,
+          "text": "Archivo de Fred Hoyle, Into the Public Eye",
+          "urls": [
+            "https://hoyle.org.uk/A-Singular-Life/Into-the-Spotlight/"
+          ],
+          "type": "fuente académica o institucional",
+          "loc": "Párrafo emisión28-mar-1949, BBC Third Programme",
+          "lim": "Documenta la emisión; no se ha localizado ni autenticado aquí su grabación original. No atribuir intención burlesca.",
+          "key": "HOYLE",
+          "year": ""
+        }
+      ]
+    }
+  },
   "book_source_apparatus": [],
   "book_rows": [
     "C03.say.hacia-atras-todo",

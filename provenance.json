@@ -34,6 +34,24 @@
       "extraction": "Selected source-check fields in AV-A-001 through AV-A-320; original wording retained",
       "archived_path": "originals/books/2026-11-13/C04_source_apparatus_extract.json",
       "full_original_copied": false
+    },
+    {
+      "id": "EI_DOOR_BUILD_ei-github-sync-02",
+      "version": "r16_v06 + ei-digito-03 + ei-textos-04b + ei-fuentes-01 + ei-textos-05",
+      "modified_time": "2026-12-01T19:15:00Z",
+      "source_packages": {
+        "ei-digito-03": "17cwUHuwGJRSv_qxhRoAXXQY7y4o0sffr",
+        "ei-textos-04b": "1c2711TEP4WLxyfZT5nCgMURMtnjVlg7D",
+        "ei-fuentes-01": "1Cr421ju1VyTTUVFLQgzHYs6tf35Kykh1",
+        "ei-textos-05": "1ewPaBqLtUp_3qlBCm8FaUCDLWiGupH7L",
+        "sync": "1EF-xsl2HZMWF7WbHTo8dEj6mh_XeYnlg"
+      },
+      "source_member": "ALBAVIEW/albaview.html (EI working build)",
+      "member_sha256": "a07d528bb377e9c6aadd4d7b5dbd9f9bea97bef815827370d944d26c1201b7f8",
+      "extraction": "window.__SOURCES, public fields only (title, kind, clase, claim, aporta, limites, fecha, fig, sec, audio_credit, paras, refs); nota_interna, keys starting with _ and private Drive links removed. Labelled public extract, not the full original.",
+      "archived_path": "originals/experience/ei-github-sync-02/albaview-sources.public-extract.json",
+      "full_original_copied": false,
+      "owner": "RF Experiencia Inmersiva Digital (EI)"
     }
   ],
   "coverage": {
@@ -99,8 +117,8 @@
     },
     {
       "path": "catalog/coverage.json",
-      "bytes": 1824,
-      "sha256": "8fe6636f35da3f9244de6ed11ec014a8faedd985a007e38c17f49e372ac0e9dd"
+      "bytes": 2228,
+      "sha256": "67aaa9c4fae4047af537f84d0c1d70a7f59bf0ca7594745f3bc5d3dded5b72d8"
     },
     {
       "path": "catalog/references.json",
@@ -109,8 +127,8 @@
     },
     {
       "path": "catalog/source-cards.json",
-      "bytes": 290379,
-      "sha256": "de0dbaff18c70e9dc987ba6d7269369a52de824824e4e9fab26ae88f85a3b2bf"
+      "bytes": 281260,
+      "sha256": "d12ef3ee285c9e07fee4e7edbb5dc3f0f54c5efd79ff87bf8531c096bb74c53a"
     },
     {
       "path": "doors/albaview/README.md",
@@ -124,8 +142,8 @@
     },
     {
       "path": "doors/albaview/sections/01/sources.json",
-      "bytes": 22228,
-      "sha256": "3733905a9dc13d6f5fcb05773bc9b817be0d9d5d2e69232175dec0555ba9378e"
+      "bytes": 21774,
+      "sha256": "7e4256e65bf0e911ad12a07345cc656a9994b6810700cd121855597f70477b58"
     },
     {
       "path": "doors/albaview/sections/02/README.md",
@@ -134,8 +152,8 @@
     },
     {
       "path": "doors/albaview/sections/02/sources.json",
-      "bytes": 21512,
-      "sha256": "b079777f49c43c2723b676afe08475d4654ab6bdd66861c8eae08cc82d7bd741"
+      "bytes": 21780,
+      "sha256": "829519bb7bdbb0e904265d549726dc9ac703e6170492a60e63f3039d83f1ada9"
     },
     {
       "path": "doors/albaview/sections/03/README.md",
@@ -144,8 +162,8 @@
     },
     {
       "path": "doors/albaview/sections/03/sources.json",
-      "bytes": 288,
-      "sha256": "accf8f292dda676028c7c4797ca068cb1bba51b58506a2e1863f9fbf1ea421fb"
+      "bytes": 6738,
+      "sha256": "911e82b1e2b1a6ef20c10f7269b95aaf66517d59f9841a31083b484f83410bd3"
     },
     {
       "path": "doors/albaview/sections/04/README.md",
@@ -154,8 +172,8 @@
     },
     {
       "path": "doors/albaview/sections/04/sources.json",
-      "bytes": 142302,
-      "sha256": "fde3ebe90856fcbbb0e2eef848dbc612cf575eec1bc06df78657f79ec9618665"
+      "bytes": 137632,
+      "sha256": "10adb2e552b03d49baf6a3b1831ead803632cec36ea184dc4df98795f759f50c"
     },
     {
       "path": "doors/albaview/sections/05/README.md",
@@ -164,8 +182,8 @@
     },
     {
       "path": "doors/albaview/sections/05/sources.json",
-      "bytes": 39547,
-      "sha256": "d79d539b8db3e2c9a553779bce9a18cd0178b5b76ed6a702f78f4f256c937f3c"
+      "bytes": 35932,
+      "sha256": "7eec730236ff2eda93dda77554d62a25b7014bb6c273adcca3104a256acb4a05"
     },
     {
       "path": "doors/albaview/sections/06/README.md",
@@ -174,8 +192,8 @@
     },
     {
       "path": "doors/albaview/sections/06/sources.json",
-      "bytes": 14487,
-      "sha256": "a3552c2a6147d1c913b4f45296a34c8f7c1b52afe871e3f10c1ba5a0f63aab01"
+      "bytes": 14341,
+      "sha256": "2fa191276c565a8c9454ca2146eeb20d1bf81a575545930574cda0c3dea89b02"
     },
     {
       "path": "doors/albaview/sections/07/README.md",
@@ -184,8 +202,8 @@
     },
     {
       "path": "doors/albaview/sections/07/sources.json",
-      "bytes": 26172,
-      "sha256": "150ec7cc6c4b81920fc79ca1859f73306d87535a2297c32b06052ea177a9347b"
+      "bytes": 25317,
+      "sha256": "8c3b31480b329c5fa1b6bb26a42ecdcc9db8f2b7415315f307fd9c0c313fc923"
     },
     {
       "path": "doors/albaview/sections/08/README.md",
@@ -194,8 +212,8 @@
     },
     {
       "path": "doors/albaview/sections/08/sources.json",
-      "bytes": 23814,
-      "sha256": "0f3d748628e8e5a3a6c72047b1dff0c2abde93dbe0ee46133592177ab8ee3967"
+      "bytes": 23668,
+      "sha256": "cf300535a2c65a7b0cf64872a5cd650e5a35ad25f080b1e5413b4134030b2b58"
     },
     {
       "path": "doors/albaview/sections/09/README.md",
@@ -204,8 +222,8 @@
     },
     {
       "path": "doors/albaview/sections/09/sources.json",
-      "bytes": 28416,
-      "sha256": "92e5db6ee856d16b553e3393d1d9ea064b84f8563a4d7c0969d9cbeeefecf2f6"
+      "bytes": 28051,
+      "sha256": "7f37bae6d6a1be74f4f55ce453b2a35346769955c5c6903ab5eebe8300833885"
     },
     {
       "path": "doors/albaview/sections/10/README.md",
@@ -214,8 +232,8 @@
     },
     {
       "path": "doors/albaview/sections/10/sources.json",
-      "bytes": 36779,
-      "sha256": "718a1da72fc5a399a44394a262d2714f98c1cf1dd3f3cd5a34989a50f3b9e923"
+      "bytes": 35287,
+      "sha256": "bef350ebe0ba7457b14ecb1ad9f71b44e1c5328474df6b082b897aa61a3470a4"
     },
     {
       "path": "doors/albaview/sections/11/README.md",
@@ -224,8 +242,8 @@
     },
     {
       "path": "doors/albaview/sections/11/sources.json",
-      "bytes": 65652,
-      "sha256": "903760290f7cf08c5a4b91854ac52a2ef24bc8275b81b36acd3389e41c838600"
+      "bytes": 63756,
+      "sha256": "72d68b775487d1bcc1b8e1a1cd138cb9109555c99c461a000728210dc95f2fce"
     },
     {
       "path": "doors/albaview/sections/12/README.md",
@@ -234,8 +252,8 @@
     },
     {
       "path": "doors/albaview/sections/12/sources.json",
-      "bytes": 7536,
-      "sha256": "00dbbd9afdf0e94dbc1f3dac5a12febd8cfaf0eb00a7fe235c0b22568285a8a4"
+      "bytes": 9674,
+      "sha256": "06cfe4f40ced896d80fb7f745404796482ff1a7d3d0e6403e99568f269b50ac6"
     },
     {
       "path": "doors/lineage-moment/README.md",
@@ -341,6 +359,21 @@
       "path": "tests/validate_archive.py",
       "bytes": 2225,
       "sha256": "aab5ee234ce2d9312450a01350180262c35c0aa453db39d651a0cc98a4210aa1"
+    },
+    {
+      "path": "catalog/glossary.json",
+      "bytes": 18202,
+      "sha256": "6faaf57dc1e0d0242f089051427d6a4d5a7eaa7f7a4795ca586f4ea9bb2ae73d"
+    },
+    {
+      "path": "process/changes/2026-12-01_albaview-sources_ei-github-sync-02.md",
+      "bytes": 3405,
+      "sha256": "51fd03f01d9279cf7e8017d4de575a900b210bc46b2639ea0ff132feca4a6865"
+    },
+    {
+      "path": "originals/experience/ei-github-sync-02/albaview-sources.public-extract.json",
+      "bytes": 258471,
+      "sha256": "cea369922fe8cb2938e11e57fef9d1a704d2f085f28fd41ecf42047e3df11437"
     }
   ],
   "viewer": {
