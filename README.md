@@ -1,3 +1,21 @@
+# RF · Source Explorer
+
+**Viewer refresh candidate · 1 December 2026.** An English reading interface for the existing public Rarity Funnel archive, with dark panels, a distinct icon, searchable source cards, journey-section filters and direct links to external references. This refresh changes presentation; it does not add a new source corpus or certify the archived claims.
+
+**[Open the public source viewer](https://rarityfunnel.github.io/rarity-funnel-process/).** The URL is the existing public entry point. Publication and live verification of this refresh remain pending; the older viewer can remain visible until the new deployment is confirmed.
+
+The published selection contains **87 source cards and 147 reference records**, with twelve AlbaView sections. These are different counting units, not 147 independently reconciled publications. The other three doors do not yet have a source corpus in this archive. Original source wording remains identifiable in its original language; English interface labels are not a claim that every archived source has been translated.
+
+The viewer reads the canonical archived JSON directly. Internal project links are not offered as public source links, and no document permissions are changed. There is no separate manually maintained viewer catalog and no automatic synchronization with source owners.
+
+[Refresh implementation record](process/implementation/2026-12-01_rf-source-explorer.md) · [Validation record and pending checks](process/tests/2026-12-01_rf-source-explorer.md) · [Coverage](catalog/coverage.json).
+
+---
+
+## Earlier archive documentation · preserved
+
+The following documentation records the earlier archive and deployment. Its dated live verification concerns the November release, not the December candidate above.
+
 # Rarity Funnel · Process
 
 An archive of Rarity Funnel’s sources, findings, and development process, organized by door and journey section.

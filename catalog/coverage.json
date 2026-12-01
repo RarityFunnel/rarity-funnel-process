@@ -27,5 +27,21 @@
   ],
   "automatic_sync": "NOT_ACTIVE",
   "consumer_rule_adoption": "NOT_ATTESTED_BY_THIS_PUBLIC_DATASET",
-  "reference_scope_note": "143 original card-reference records and four external editorial-research references; 87 original source cards unchanged."
+  "reference_scope_note": "143 original card-reference records and four external editorial-research references; 87 original source cards unchanged.",
+  "viewer_refresh": {
+    "date": "2026-12-01",
+    "scope": "USER_INTERFACE_ONLY",
+    "status": "READY_FOR_PUBLICATION",
+    "source_dataset_date": "2026-11-14",
+    "source_baseline_commit": "034a33b58e664c6a77ab230f584cbca6bc54bb7f",
+    "canonical_source_data_changed": false,
+    "source_cards": 87,
+    "reference_records": 147,
+    "albaview_sections": 12,
+    "interface_language": "en",
+    "original_source_wording": "preserved in its source language",
+    "entrypoint": "index.html",
+    "public_url": "https://rarityfunnel.github.io/rarity-funnel-process/",
+    "validation_record": "process/tests/2026-12-01_rf-source-explorer.md"
+  }
 }
