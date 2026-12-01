@@ -77,7 +77,17 @@
       "inferimos": 27,
       "no-sabemos": 31
     },
-    "source_cards_without_class": 12
+    "source_cards_without_class": 12,
+    "archived_records": 88,
+    "research_cards": 76,
+    "notes_total": 12,
+    "records_by_type": {
+      "research_card": 76,
+      "author_note": 4,
+      "design_note": 7,
+      "device_note": 1
+    },
+    "public_external_reference_records": 128
   },
   "files": [
     {
@@ -92,8 +102,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5268,
-      "sha256": "d92940a278d45b0db6f13da21614b0ab75e3f017f1e462cf735c088398dfe618"
+      "bytes": 5792,
+      "sha256": "84f39e3d3f9d14553aa145cf90f3ce3c82b9970a05776820fe791cdab1e00046"
     },
     {
       "path": "assets/archive.css",
@@ -104,6 +114,11 @@
       "path": "assets/archive.js",
       "bytes": 20306,
       "sha256": "cc99432733521a0c25c326ed306d45c8064424c28fa39ad2417f6c668533237e"
+    },
+    {
+      "path": "assets/catalog-model.mjs",
+      "bytes": 1199,
+      "sha256": "6ea62b66e0696bfaaaccb019c026f9c303a3a236f7452b1add469d6b443ed3ec"
     },
     {
       "path": "assets/icon/rf-app-icon-dark-180.png",
@@ -142,8 +157,8 @@
     },
     {
       "path": "assets/rf-sources.js",
-      "bytes": 18266,
-      "sha256": "2afeb6655171d5ceea4585f6db8aca89fa8e2908a307b4bd926772d0e5cd5fe2"
+      "bytes": 21999,
+      "sha256": "7a98e375d0e34d4ad98d7b89effaddc35a371aefdee25dcd57a384c08c27b536"
     },
     {
       "path": "catalog/book-experience-crosswalk.json",
@@ -152,8 +167,8 @@
     },
     {
       "path": "catalog/coverage.json",
-      "bytes": 3021,
-      "sha256": "10560379d8d99efbb969f6f3c8a5ce2c74f200ed8a1eed6daf1c8ea64bf9d239"
+      "bytes": 4185,
+      "sha256": "7f08b0bd818bd06b57ffe10b9c3af080024af4c2daf21d9ceed48a1264b58c68"
     },
     {
       "path": "catalog/glossary.json",
@@ -167,8 +182,8 @@
     },
     {
       "path": "catalog/source-cards.json",
-      "bytes": 281260,
-      "sha256": "d12ef3ee285c9e07fee4e7edbb5dc3f0f54c5efd79ff87bf8531c096bb74c53a"
+      "bytes": 284404,
+      "sha256": "594390edd1ffc510f2bcc6598718260333714f914b57a80b4666f8a28eaf1107"
     },
     {
       "path": "doors/albaview/README.md",
@@ -317,8 +332,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 9726,
-      "sha256": "0dbcbde5b6bea598e837b24d1a47d749226a3d9f6ba137c3369e8c53d3f1f25e"
+      "bytes": 11247,
+      "sha256": "87effc4a44f959eba74e4f47d9757a561137a61619d478efd0c7e2180f5ba4a7"
     },
     {
       "path": "originals/books/2026-11-13/C04_Correspondencia_320_v01.json",
@@ -352,8 +367,8 @@
     },
     {
       "path": "process/UPDATE_POLICY.md",
-      "bytes": 2457,
-      "sha256": "b2ac9464083cf01ed0beb594a01d3825f0811df8a46035abb3e28a6513739eba"
+      "bytes": 3455,
+      "sha256": "a56145813b01228859540d028f169ad09735ad31622fd02a9b668bd8a26efc47"
     },
     {
       "path": "process/changes/2026-12-01_albaview-sources_ei-github-sync-02.md",
@@ -364,6 +379,11 @@
       "path": "process/changes/2026-12-01_classes-glossary-privacy.md",
       "bytes": 3697,
       "sha256": "0032a451a3fd72b47202490826728193975cba7fe3d93b873e04c8f80882a9dc"
+    },
+    {
+      "path": "process/changes/2026-12-01_research-notes-separation.md",
+      "bytes": 3279,
+      "sha256": "29aed97001ac36d1001dd5673083e6c90b3d87d279fcf002b94e6fe42658d790"
     },
     {
       "path": "process/decisions/README.md",
@@ -411,6 +431,11 @@
       "sha256": "dc671902cd72a8a1ea8fe869a57df7ede1547c94a07ae4fc75875cf52307d7ca"
     },
     {
+      "path": "process/tests/2026-12-01_research-notes-separation.md",
+      "bytes": 1437,
+      "sha256": "6d31071d775f24996a699cb9e52863ba7197160aee2935a8ee21ea65f3b6192d"
+    },
+    {
       "path": "process/tests/2026-12-01_rf-source-explorer.md",
       "bytes": 4614,
       "sha256": "3ae7be2ef91b42ec6f923402de4a17996df119b13be404ae59c716b56aff50bf"
@@ -426,6 +451,11 @@
       "sha256": "0b2795576a1e9152a033ac325b8b54702733ad74f58ca1f69f933ac2a7e3b659"
     },
     {
+      "path": "tests/catalog-model.test.mjs",
+      "bytes": 2505,
+      "sha256": "4e62a3a4e7eaad7630dd572c43ff95883fcc2c8237d36d44090a03c704c94a05"
+    },
+    {
       "path": "tests/validate_archive.py",
       "bytes": 2225,
       "sha256": "aab5ee234ce2d9312450a01350180262c35c0aa453db39d651a0cc98a4210aa1"
@@ -437,39 +467,25 @@
     }
   ],
   "viewer": {
-    "name": "Rarity Funnel · Sources",
-    "version": "v04",
+    "name": "RF Source Explorer",
+    "version": "v05",
     "updated_on": "2026-12-01",
-    "scope": "USER_INTERFACE_AND_AUTHORIZED_HISTORICAL_EXTRACTION",
+    "scope": "RESEARCH_NOTES_SEPARATION",
     "entrypoint": "index.html",
     "hosting": "GitHub Pages; main; /(root)",
-    "deployment_status": "LIVE_VERIFIED",
-    "source_data": "existing canonical archived JSON; no duplicated catalog",
-    "canonical_source_data_changed": false,
-    "interface_language": "English navigation; author-specified Spanish class labels and glossary",
-    "original_source_wording": "preserved in its source language",
-    "themes": [
-      "dark (default)",
-      "light (paper white)"
-    ],
-    "icon": "app icon v20 «Núcleo» (David, 2026-11-27 10:21; record 1jcdGJ-JsWUVfcTJZw4I1bFn5LoJkPakl): dark/light a sangre, rounded in CSS",
-    "internal_project_documentation_shown": false,
-    "prepared_by": "GitHub Source Guardian",
-    "implementation_record": "process/changes/2026-12-01_classes-glossary-privacy.md",
-    "browser_validation": "process/tests/2026-12-01_classes-glossary-privacy.md",
-    "implementation_paths": [
-      "index.html",
-      "assets/rf-sources.css",
-      "assets/rf-sources.js",
-      "assets/icon/"
-    ],
-    "base_commit": "8b39f051f182e4f66a84a9755630732a86b0d2f7",
-    "browser_validation_status": "DESKTOP_AND_LIVE_390x844_RESPONSIVE_VIEWPORT_PASS_PHYSICAL_PHONE_NOT_TESTED",
-    "tested_commit": "0b6a1347c393f072325eacd44ff7efc0c40c4dc1",
-    "deployment_run_id": 46732315472,
-    "deployment_run_url": "https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/46732315472",
-    "verified_on": "2026-12-01",
-    "public_readback": "Five served files returned HTTP 200 and matched the tested commit; production browser and responsive iframe checked."
+    "deployment_status": "LOCAL_VALIDATION_PASS_PRODUCTION_READBACK_PENDING",
+    "source_data": "existing canonical archived JSON; explicit record_type wrapper metadata; no second catalog",
+    "canonical_source_data_changed": "record_type metadata only",
+    "original_source_wording": "unchanged",
+    "base_commit": "73019a747f2bb45546ae1f42b203ae9b880db4e5",
+    "implementation_record": "process/changes/2026-12-01_research-notes-separation.md",
+    "browser_validation": "process/tests/2026-12-01_research-notes-separation.md",
+    "research_cards": 76,
+    "author_notes": 4,
+    "design_notes": 7,
+    "device_notes": 1,
+    "public_external_reference_records": 128,
+    "prepared_by": "GitHub Source Guardian"
   },
   "public_reference_additions": [
     {
@@ -571,6 +587,41 @@
       "deployment_run_url": "https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/46728862273",
       "public_readback": "not done by the Claude lane: its web reader returned a cached older page",
       "certainty_summary": "added 2026-12-01 14:49 at David's request; computed from card.clase"
+    },
+    {
+      "name": "Rarity Funnel · Sources",
+      "version": "v04",
+      "updated_on": "2026-12-01",
+      "scope": "USER_INTERFACE_AND_AUTHORIZED_HISTORICAL_EXTRACTION",
+      "entrypoint": "index.html",
+      "hosting": "GitHub Pages; main; /(root)",
+      "deployment_status": "LIVE_VERIFIED",
+      "source_data": "existing canonical archived JSON; no duplicated catalog",
+      "canonical_source_data_changed": false,
+      "interface_language": "English navigation; author-specified Spanish class labels and glossary",
+      "original_source_wording": "preserved in its source language",
+      "themes": [
+        "dark (default)",
+        "light (paper white)"
+      ],
+      "icon": "app icon v20 «Núcleo» (David, 2026-11-27 10:21; record 1jcdGJ-JsWUVfcTJZw4I1bFn5LoJkPakl): dark/light a sangre, rounded in CSS",
+      "internal_project_documentation_shown": false,
+      "prepared_by": "GitHub Source Guardian",
+      "implementation_record": "process/changes/2026-12-01_classes-glossary-privacy.md",
+      "browser_validation": "process/tests/2026-12-01_classes-glossary-privacy.md",
+      "implementation_paths": [
+        "index.html",
+        "assets/rf-sources.css",
+        "assets/rf-sources.js",
+        "assets/icon/"
+      ],
+      "base_commit": "8b39f051f182e4f66a84a9755630732a86b0d2f7",
+      "browser_validation_status": "DESKTOP_AND_LIVE_390x844_RESPONSIVE_VIEWPORT_PASS_PHYSICAL_PHONE_NOT_TESTED",
+      "tested_commit": "0b6a1347c393f072325eacd44ff7efc0c40c4dc1",
+      "deployment_run_id": 46732315472,
+      "deployment_run_url": "https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/46732315472",
+      "verified_on": "2026-12-01",
+      "public_readback": "Five served files returned HTTP 200 and matched the tested commit; production browser and responsive iframe checked."
     }
   ],
   "withdrawals": [

@@ -4,11 +4,13 @@ The sources behind [Rarity Funnel](https://rarityfunnel.com), an immersive dimen
 
 **[Open the sources viewer](https://rarityfunnel.github.io/rarity-funnel-process/)** · English interface · dark background with a light option · no sign-in.
 
-Today the archive covers AlbaView, the first door: 88 source cards and their references across twelve journey sections, plus a glossary. LineageMoment, PresentFront and Sanity Portrait are in preparation. Card texts and citations keep their original language (Spanish). Full texts of the cited works are not copied here.
+Today the archive covers AlbaView, the first door: 76 research cards and 128 public external reference records across twelve journey sections, plus a glossary. A separate **Notes** tab holds 4 author notes, 7 design notes and 1 device note. These 12 notes are excluded from research totals and certainty statistics. The legacy archive retains all 88 records. LineageMoment, PresentFront and Sanity Portrait are in preparation. Card texts and citations keep their original language (Spanish). Full texts of the cited works are not copied here.
 
 The viewer reads the archived JSON directly. Internal project documentation is not shown in the viewer.
 
-Viewer change records: [2026-12-01 public cleanup](process/implementation/2026-12-01_viewer-public-cleanup.md) · [2026-12-01 Source Explorer](process/implementation/2026-12-01_rf-source-explorer.md).
+Counts refer to different units: a research card can cite several works and the same work can support multiple cards or notes. The 128 reference records are not a verified count of unique publications.
+
+Viewer change records: [2026-12-01 research/notes separation](process/changes/2026-12-01_research-notes-separation.md) · [2026-12-01 public cleanup](process/implementation/2026-12-01_viewer-public-cleanup.md) · [2026-12-01 Source Explorer](process/implementation/2026-12-01_rf-source-explorer.md).
 
 ---
 

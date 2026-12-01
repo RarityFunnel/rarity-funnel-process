@@ -1,0 +1,16 @@
+# Research / notes boundary validation · v01
+
+Date: 1 December 2026 (Panama). Baseline: `73019a747f2bb45546ae1f42b203ae9b880db4e5`.
+
+## Reproducible checks
+
+- `node --input-type=module --check < assets/rf-sources.js`
+- `node --test tests/catalog-model.test.mjs`: complete reviewed classification; disjoint partitions; certainty independent of type; unknown types excluded from research; no duplicated back-links for shared references; regression cases for twelve known notes.
+- `python tests/validate_archive.py`: all manifest hashes and section/card relationships.
+- `python tests/validate_public_extract.py`: original publication boundary, glossary and classes.
+
+## Browser checks
+
+Local browser PASS: 76 research cards; 12 separate notes, filtered 4 author / 7 design / 1 device; 128 reference records; 45 glossary terms; no note in the scientific certainty filter; legacy links open the correct Notes tab; unpublished doors show no AlbaView notes.
+
+Mobile validation uses a narrow browser viewport, not a physical telephone. Local browser also confirmed zero research results for “Nota de autor”, the expansion-clock card with its class, automatic Notes routing for the old autor-frases deep-link, four author-only results and no horizontal body overflow at 390 × 844 (375 CSS-pixel content width with scrollbar). Unpublished-door notes are empty. Production verification and immutable commit readback are pending this commit.

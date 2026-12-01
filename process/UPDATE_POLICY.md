@@ -14,3 +14,9 @@ Owner mandate: David, 14 November 2026. Scope: the shared archive of Rarity Funn
 10. No empty updates or repeated pending reports. Automatic checking is a separate operational capability and must not be claimed until configured and verified.
 
 This policy is installed in this repository. Adoption by other project workflows requires their actual return; it is not inferred from a copy sent to them. GitHub is a replica and does not replace project preservation governance.
+
+## Record types and counting · 1 December 2026
+
+Every canonical wrapper in `catalog/source-cards.json` carries an explicit `record_type`: `research_card`, `author_note`, `design_note` or `device_note`. Keep this metadata when importing an EI delta. It classifies the record's function; `card.clase` separately describes the epistemic status of a research claim. Missing `clase` does not make a record a note. Missing or unknown `record_type` goes to Needs review and cannot increase the research total. Review new records by their actual content and function.
+
+The viewer derives separate lists from this common JSON; no second catalog is maintained. Section counts follow the selected list. References may be shared between research and notes, but their records are never added to the number of cards or notes. Run `node --test tests/catalog-model.test.mjs` and both Python validators after each import. This schema requirement is installed here; EI workflow adoption requires its own readback.

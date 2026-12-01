@@ -21,7 +21,17 @@
       "inferimos": 27,
       "no-sabemos": 31
     },
-    "source_cards_without_class": 12
+    "source_cards_without_class": 12,
+    "archived_records": 88,
+    "research_cards": 76,
+    "notes_total": 12,
+    "records_by_type": {
+      "research_card": 76,
+      "author_note": 4,
+      "design_note": 7,
+      "device_note": 1
+    },
+    "public_external_reference_records": 128
   },
   "unarchived_scopes": [
     "LineageMoment source corpus",
@@ -37,19 +47,16 @@
   "reference_scope_note": "143 original card-reference records and four external editorial-research references. Since 2026-12-01 the 88 source cards are synced from the AlbaView experience (85 changed, 1 new: uec); see process/changes/2026-12-01_albaview-sources_ei-github-sync-02.md.",
   "viewer_refresh": {
     "date": "2026-12-01",
-    "scope": "VIEWER_CLASSES_GLOSSARY_AND_HISTORICAL_PRIVACY_EXTRACTION",
-    "status": "LIVE_VERIFIED_RESPONSIVE_VIEWPORT_TESTED_PHYSICAL_PHONE_NOT_TESTED",
-    "source_baseline_commit": "8b39f051f182e4f66a84a9755630732a86b0d2f7",
-    "canonical_source_data_changed": false,
-    "source_cards": 88,
+    "scope": "RESEARCH_NOTES_SEPARATION",
+    "status": "LOCAL_VALIDATION_PASS_PRODUCTION_READBACK_PENDING",
+    "source_baseline_commit": "73019a747f2bb45546ae1f42b203ae9b880db4e5",
+    "canonical_source_data_changed": "wrapper record_type metadata only; original card content unchanged",
+    "research_cards": 76,
+    "notes": 12,
     "public_reference_records": 128,
-    "all_reference_records": 147,
     "glossary_terms": 45,
-    "source_cards_without_class": 12,
     "entrypoint": "index.html",
-    "validation_record": "process/tests/2026-12-01_classes-glossary-privacy.md",
-    "tested_commit": "0b6a1347c393f072325eacd44ff7efc0c40c4dc1",
-    "deployment_run_id": 46732315472
+    "validation_record": "process/tests/2026-12-01_research-notes-separation.md"
   },
   "experience_build": "ei-github-sync-02",
   "viewer_refresh_history": [
@@ -70,6 +77,23 @@
       "validation_record": "process/tests/2026-12-01_rf-source-explorer.md",
       "tested_commit": "c435dd7f15d716fc7ed616593f5494460ec097a3",
       "verified_on": "2026-12-01"
+    },
+    {
+      "date": "2026-12-01",
+      "scope": "VIEWER_CLASSES_GLOSSARY_AND_HISTORICAL_PRIVACY_EXTRACTION",
+      "status": "LIVE_VERIFIED_RESPONSIVE_VIEWPORT_TESTED_PHYSICAL_PHONE_NOT_TESTED",
+      "source_baseline_commit": "8b39f051f182e4f66a84a9755630732a86b0d2f7",
+      "canonical_source_data_changed": false,
+      "source_cards": 88,
+      "public_reference_records": 128,
+      "all_reference_records": 147,
+      "glossary_terms": 45,
+      "source_cards_without_class": 12,
+      "entrypoint": "index.html",
+      "validation_record": "process/tests/2026-12-01_classes-glossary-privacy.md",
+      "tested_commit": "0b6a1347c393f072325eacd44ff7efc0c40c4dc1",
+      "deployment_run_id": 46732315472
     }
-  ]
+  ],
+  "counting_rule": "source_cards=88 is the legacy archival record count, not a scientific-source total. Research cards (76), notes (12) and public external reference records (128) are different units and must never be added together. source_cards_without_class=12 describes non-research notes, not pending scientific classification."
 }
