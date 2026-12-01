@@ -75,3 +75,20 @@ Requested by David (verbatim): «el logotipo de Rarity Funnel tiene que ir en el
 - Apple touch icon: oscura a sangre 180 (Drive `1bTwVRssBgeNqCmi-dGF9xGVKLajDtkEZ`).
 - Favicon: 32 and 64 px rounded PNGs scaled from oscura a sangre 512 (Drive `1KZhdmOhZqVjIAdlMHlZ5WAOEsv_Zwzws`).
 - The bare-symbol files from the earlier commit are removed.
+
+## Addendum · RF purples · 1 December 2026, 14:54
+
+Requested by David (verbatim): «recuerda que Rarity Panel es negro. Tiene toquecitos de un morado casi negro y luego tiene los moraditos claros, que no los veo que los aplicaste. Deberías aplicarlos también porque aplicaste el amarillo.»
+
+- **Dark theme**
+  - Background stays black, with a near-black indigo glow at the centre (#0a0914).
+  - Panels and lines use near-black purples.
+  - Selected states use the Violet #423c7a at low opacity.
+- **Light purple accent (#a59de6), always small, never as a field**
+  - labels;
+  - door and section numbers;
+  - the active-tab line;
+  - reference links and counts;
+  - dates in Updates.
+- **Light theme:** the deeper purple #5b4fb3, following the approved rule for accents on paper white.
+- **Unchanged:** yellow stays for certainty only, and highlights stay white.
