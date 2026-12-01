@@ -262,8 +262,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 11208,
-      "sha256": "11d6f13aed97e3ae27b0416b2de49ee6448db077efe7cda1c7181dc15447f0a7"
+      "bytes": 11304,
+      "sha256": "b23a40add26230fc08c18b1665047c3c03eaa692bb3561c992b56736f7bb182d"
     },
     {
       "path": "originals/books/2026-11-13/C04_Correspondencia_320_v01.json",
@@ -362,13 +362,13 @@
     },
     {
       "path": "assets/rf-sources.css",
-      "bytes": 10016,
-      "sha256": "24f2ccac39a31346ce29f890b652f38a73e244b24d2d56a381cbcca39d3e9c37"
+      "bytes": 10780,
+      "sha256": "bc3e14f6f51454ac430887b9540bae71916a141a168301bba2abf70582624a36"
     },
     {
       "path": "assets/rf-sources.js",
-      "bytes": 16578,
-      "sha256": "916a0155c5a3669aa5f970e952bf8e42a41ee90263567b0021ff378128d319fa"
+      "bytes": 17852,
+      "sha256": "4b32341d0badb34c308f0c7aa24df80d10fbb748f3f73c9d237419c60f5e5a26"
     },
     {
       "path": "assets/icon/favicon.svg",
@@ -402,8 +402,8 @@
     },
     {
       "path": "process/implementation/2026-12-01_viewer-public-cleanup.md",
-      "bytes": 3511,
-      "sha256": "edc31bed8385fdea90e2cb7e783a78f6185bc0edcf5b41f6adac798acc74dba9"
+      "bytes": 4447,
+      "sha256": "88490b42926bf7c7177627226f04d4286e79d7495bd3208012427cfcefe997b4"
     },
     {
       "path": "process/tests/2026-12-01_viewer-public-cleanup.md",
@@ -445,7 +445,8 @@
     "approved_by": "David, 2026-12-01 14:39 (Panamá): «si»",
     "deployment_run_id": 46728862273,
     "deployment_run_url": "https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/46728862273",
-    "public_readback": "not done by the Claude lane: its web reader returned a cached older page"
+    "public_readback": "not done by the Claude lane: its web reader returned a cached older page",
+    "certainty_summary": "added 2026-12-01 14:49 at David's request; computed from card.clase"
   },
   "public_reference_additions": [
     {

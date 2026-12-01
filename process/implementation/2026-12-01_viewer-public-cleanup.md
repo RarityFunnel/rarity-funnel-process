@@ -54,3 +54,12 @@ Prepared by the Claude lane «analista, revisión, análisis, fuentes». Propose
 4. Repository rename to `rarity-funnel-sources`: still pending.
 5. The web's «Fuentes y método» says 152 references, while this archive has 147 records, 128 of them public. The counts need to be reconciled.
 6. The English interface labels go to the Dramaturgo, for example «We know / We infer / We don't know» and «How to read».
+
+## Addendum · certainty summary · 1 December 2026, 14:49
+
+Requested by David (verbatim): «Aquí sería interesante poner arriba cuántas sabemos, cuántas inferimos y cuántas no sabemos, porque lo que se puede entender es que sabemos 18, inferimos 27 y no sabemos 31. Es decir que, si se suma lo que inferimos más lo que no sabemos, es mucho más alto que lo que sabemos. Entonces, eso ya es un dato importante para entender.»
+
+- Above the filters, the viewer now shows the number of classified cards in each class, followed by a proportional bar and a one-line reading. For the whole of AlbaView the figures are 18 we know, 27 we infer and 31 we don't know; 58 of the 76 classified cards are inferred or still open, and 12 cards are unclassified.
+- The filter buttons also show their counts.
+- Every figure follows the selected section.
+- Everything is computed from `card.clase` in the archived JSON. Nothing is typed by hand.

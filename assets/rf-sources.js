@@ -54,9 +54,18 @@ function sections(){const box=$('#sections');box.replaceChildren();
  items.forEach(s=>{const b=el('button');b.type='button';b.setAttribute('aria-pressed',String(s.id===state.section));
   const l=el('span');if(/^\d\d$/.test(s.id))l.append(el('b','',s.id));l.append(document.createTextNode(s.t));
   b.append(l,el('span','cnt',s.n));b.addEventListener('click',()=>change({section:s.id,tab:'sources'}));box.append(b);});}
-function classes(){const box=$('#classes');box.replaceChildren();
+function certainty(){const box=$('#certainty');box.replaceChildren();const pool=data.cards.filter(inSection);
+ const n=Object.fromEntries(CLASSES.map(c=>[c[0],pool.filter(x=>x.card.clase===c[0]).length]));const tot=CLASSES.reduce((a,c)=>a+n[c[0]],0);
+ box.hidden=!tot;if(!tot)return;
+ const line=el('p','cert-line');CLASSES.forEach(([id,name],i)=>{if(i)line.append(el('span','sep',' · '));const s=el('span','cert-item');s.append(mark(id),el('b','',n[id]),document.createTextNode(' '+name.toLowerCase()));line.append(s);});
+ box.append(line);
+ const bar=el('div','cert-bar');bar.setAttribute('role','img');bar.setAttribute('aria-label',CLASSES.map(([id,name])=>name+': '+n[id]).join(', ')+' of '+tot+' classified cards');
+ CLASSES.forEach(([id])=>{if(!n[id])return;const seg=el('span','seg-'+id);seg.style.flexGrow=n[id];bar.append(seg);});box.append(bar);
+ const open=n.inferimos+n['no-sabemos'],un=pool.length-tot;
+ box.append(el('p','cert-note',open+' of the '+tot+' classified cards are inferred or still open.'+(un?' '+un+(un===1?' card is':' cards are')+' not classified (device data, author notes, visual devices).':'')));}
+function classes(){const box=$('#classes');box.replaceChildren();const pool=data.cards.filter(inSection);
  [['all','All']].concat(CLASSES.map(c=>[c[0],c[1]])).forEach(([id,label])=>{const b=el('button');b.type='button';b.setAttribute('aria-pressed',String(state.cls===id));
-  if(id!=='all')b.append(mark(id));b.append(document.createTextNode(label));b.disabled=state.cat!=='cards';b.addEventListener('click',()=>change({cls:id}));box.append(b);});
+  if(id!=='all')b.append(mark(id));b.append(document.createTextNode(label));b.append(el('span','cnt',id==='all'?pool.length:pool.filter(x=>x.card.clase===id).length));b.disabled=state.cat!=='cards';b.addEventListener('click',()=>change({cls:id}));box.append(b);});
  box.hidden=state.cat!=='cards';}
 function cardView(c){const b=el('button','card');b.type='button';
  const k=el('div','k');if(c.card.clase){k.append(mark(c.card.clase),el('span','',clsName(c.card.clase)));}else k.append(el('span','',c.card.kind||'Source card'));
@@ -80,7 +89,7 @@ function counts(){const pr=data.refs.length;
  $('#door-count').textContent=data.cards.length;}
 function render(){tabs();if(!data)return;
  $$('[data-door]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.door===state.door)));
- sections();classes();
+ sections();classes();certainty();
  $('#title').textContent=DOORS[state.door];
  $('#lede').textContent=state.door!=='albaview'?'In preparation.':state.section==='all'?'The sources behind the journey: what each one supports, and where its limits are.':state.section==='unassigned'?'Cards that apply to the whole journey rather than one section.':'Section '+state.section+' · '+secTitle(state.section);
  $('#counts').hidden=state.door!=='albaview';
