@@ -64,8 +64,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5841,
-      "sha256": "e6a4e42b4af30fd879c4fef4bc8475cda412259c75429a55ec94fb4e810d6a8e"
+      "bytes": 5810,
+      "sha256": "485363bda7b8d667180968c4cba7cc81d916d430ba6ebfe2b1b3a9f02860cc46"
     },
     {
       "path": "assets/archive.css",
@@ -99,8 +99,8 @@
     },
     {
       "path": "catalog/coverage.json",
-      "bytes": 1734,
-      "sha256": "8eef821d11562b6d4834822388490add3bf15d08960d2df46b9d823b95206ccc"
+      "bytes": 1824,
+      "sha256": "8fe6636f35da3f9244de6ed11ec014a8faedd985a007e38c17f49e372ac0e9dd"
     },
     {
       "path": "catalog/references.json",
@@ -314,8 +314,8 @@
     },
     {
       "path": "process/implementation/2026-12-01_rf-source-explorer.md",
-      "bytes": 2681,
-      "sha256": "e6659ed67eea1767554e9aad87156c73c2f4790508097573be113af75131275a"
+      "bytes": 3225,
+      "sha256": "58367039384a88feeda7f794b7bb50d1d4bd103adc19a46649248087b0baa34c"
     },
     {
       "path": "process/proposals/README.md",
@@ -329,8 +329,8 @@
     },
     {
       "path": "process/tests/2026-12-01_rf-source-explorer.md",
-      "bytes": 3798,
-      "sha256": "fe5316d3576c6a47ba89ed84f695b6c85ba6ae1dff8a0f4efb03a3015e257b5e"
+      "bytes": 4614,
+      "sha256": "3ae7be2ef91b42ec6f923402de4a17996df119b13be404ae59c716b56aff50bf"
     },
     {
       "path": "process/tests/README.md",
@@ -350,7 +350,7 @@
     "scope": "USER_INTERFACE_ONLY",
     "entrypoint": "index.html",
     "hosting": "GitHub Pages; main; /(root)",
-    "deployment_status": "READY_FOR_PUBLICATION",
+    "deployment_status": "LIVE_VERIFIED",
     "source_data": "existing canonical archived JSON; no duplicated catalog",
     "source_baseline_commit": "034a33b58e664c6a77ab230f584cbca6bc54bb7f",
     "source_dataset_date": "2026-11-14",
@@ -368,7 +368,14 @@
       "assets/source-explorer.js",
       "assets/source-explorer-icon.svg"
     ],
-    "ui_validation_date": "2026-12-01"
+    "ui_validation_date": "2026-12-01",
+    "tested_commit": "c435dd7f15d716fc7ed616593f5494460ec097a3",
+    "deployment_run_id": 46724907926,
+    "deployment_run_url": "https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/46724907926",
+    "verified_on": "2026-12-01",
+    "public_http_status": 200,
+    "public_html_sha256": "9e72dad7b6e7c96a56357dcd20aac7d9620d09cf8baa124a17cd270482e06c21",
+    "archive_validator": "PASS_58_FILE_HASHES"
   },
   "public_reference_additions": [
     {

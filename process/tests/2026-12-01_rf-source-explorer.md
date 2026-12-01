@@ -1,6 +1,6 @@
 # RF Source Explorer · validation record
 
-Date: 1 December 2026. Release status: **READY_FOR_PUBLICATION**. Desktop browser validation: **PASS**. Public deployment confirmation: **PENDING**.
+Date: 1 December 2026. Release status: **LIVE_VERIFIED**. Desktop browser validation: **PASS**. Public deployment confirmation: **PASS**.
 
 ## Checked source baseline
 
@@ -38,10 +38,14 @@ Chrome desktop, local preview of the exact public interface and canonical JSON. 
 | JavaScript syntax | PASS:node --check |
 | Runtime errors | No application error observed; browser-extension metadata errors excluded |
 | Narrow/mobile viewport | NOT TESTED in browser; responsive CSS present, no claim of completed device testing |
-| Canonical JSON unchanged and Pages deployment | PENDING_COMMIT_READBACK / PENDING_PUBLIC_DEPLOYMENT |
+| Canonical JSON unchanged and Pages deployment | PASS: nine exact readbacks; canonical blobs unchanged; Pages deployment succeeded |
 
-## Required after-publication evidence
+## After-publication evidence
 
-Record the exact commit and branch head, changed paths, byte/hash comparison, successful Pages workflow result, public page retrieval, browser outcomes and remaining limitations. Keep code publication and verified live availability separate. A failed or pending check must remain visible.
+Release commit: `c435dd7f15d716fc7ed616593f5494460ec097a3`; main advanced from `034a33b58e664c6a77ab230f584cbca6bc54bb7f` using an expected-head check. Exactly nine interface/metadata paths changed; all nine fetched contents matched the prepared files. Complete before/after Git trees show source-card, reference and section JSON blobs unchanged.
+
+The complete release ZIP was downloaded from GitHub and the existing `python tests/validate_archive.py` passed:12 sections,87 cards,147 reference records,320 book rows,99 check notes and58 file hashes verified.
+
+[Pages run46724907926](https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/46724907926) finished with `success` for the release commit. Public HTTP200 HTML matched the14429-byte tested index (SHA256 `9e72dad7b6e7c96a56357dcd20aac7d9620d09cf8baa124a17cd270482e06c21`). The live browser opened the archive without login, loaded87 cards, filtered section04 to30 cards and opened the Planck-time detail. This evidence applies to the UI/source release; this subsequent documentation commit only records the observed outcome.
 
 No claim of complete four-door coverage, current scientific correctness, source-owner workflow adoption or automatic synchronization is made by these tests.

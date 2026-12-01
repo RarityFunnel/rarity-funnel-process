@@ -1,6 +1,6 @@
 # RF Source Explorer · interface refresh
 
-Date: 1 December 2026. Status: **desktop-validated release; publication and live confirmation pending**.
+Date: 1 December 2026. Status: **PUBLIC / LIVE_VERIFIED**.
 
 ## Scope
 
@@ -23,3 +23,7 @@ The release uses material already present in this public archive. It does not im
 The existing GitHub Pages configuration can publish the viewer from `main` and repository root. A commit alone is not evidence that the refreshed page is live. Record the actual commit, successful deployment and retrieved public page after the checks in the validation record pass. Automatic source synchronization remains inactive.
 
 [Validation record](../tests/2026-12-01_rf-source-explorer.md) · [Update policy](../UPDATE_POLICY.md) · [Publication scope](../PUBLICATION_SCOPE.md).
+
+## Verified publication
+
+Release commit `c435dd7f15d716fc7ed616593f5494460ec097a3` changed exactly nine interface/metadata paths. All nine were retrieved and matched byte-for-byte. Source-card, reference and section blobs match the previous public baseline. [GitHub Pages deployment](https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/46724907926) completed successfully. The public HTML returned HTTP200 and matched the tested index exactly; a browser loaded87 cards without sign-in and opened section04 and the Planck-time detail. Mobile browser testing remains pending.

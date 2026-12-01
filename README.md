@@ -1,8 +1,8 @@
 # RF · Source Explorer
 
-**Viewer refresh candidate · 1 December 2026.** An English reading interface for the existing public Rarity Funnel archive, with dark panels, a distinct icon, searchable source cards, journey-section filters and direct links to external references. This refresh changes presentation; it does not add a new source corpus or certify the archived claims.
+**Public viewer refreshed · 1 December 2026.** An English reading interface for the existing public Rarity Funnel archive, with dark panels, a distinct icon, searchable source cards, journey-section filters and direct links to external references. This refresh changes presentation; it does not add a new source corpus or certify the archived claims.
 
-**[Open the public source viewer](https://rarityfunnel.github.io/rarity-funnel-process/).** The URL is the existing public entry point. Publication and live verification of this refresh remain pending; the older viewer can remain visible until the new deployment is confirmed.
+**[Open the public source viewer](https://rarityfunnel.github.io/rarity-funnel-process/).** The URL is the existing public entry point. The refreshed viewer was retrieved publicly and checked in a browser on 1 December 2026. No sign-in is required.
 
 The published selection contains **87 source cards and 147 reference records**, with twelve AlbaView sections. These are different counting units, not 147 independently reconciled publications. The other three doors do not yet have a source corpus in this archive. Original source wording remains identifiable in its original language; English interface labels are not a claim that every archived source has been translated.
 
@@ -14,7 +14,7 @@ The viewer reads the canonical archived JSON directly. Internal project links ar
 
 ## Earlier archive documentation · preserved
 
-The following documentation records the earlier archive and deployment. Its dated live verification concerns the November release, not the December candidate above.
+The following documentation records the earlier archive and deployment. Its dated live verification concerns the November release, not the December release above.
 
 # Rarity Funnel · Process
 

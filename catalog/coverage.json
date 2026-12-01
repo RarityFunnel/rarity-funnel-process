@@ -31,7 +31,7 @@
   "viewer_refresh": {
     "date": "2026-12-01",
     "scope": "USER_INTERFACE_ONLY",
-    "status": "READY_FOR_PUBLICATION",
+    "status": "LIVE_VERIFIED",
     "source_dataset_date": "2026-11-14",
     "source_baseline_commit": "034a33b58e664c6a77ab230f584cbca6bc54bb7f",
     "canonical_source_data_changed": false,
@@ -42,6 +42,8 @@
     "original_source_wording": "preserved in its source language",
     "entrypoint": "index.html",
     "public_url": "https://rarityfunnel.github.io/rarity-funnel-process/",
-    "validation_record": "process/tests/2026-12-01_rf-source-explorer.md"
+    "validation_record": "process/tests/2026-12-01_rf-source-explorer.md",
+    "tested_commit": "c435dd7f15d716fc7ed616593f5494460ec097a3",
+    "verified_on": "2026-12-01"
   }
 }
