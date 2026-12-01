@@ -48,7 +48,7 @@
   "viewer_refresh": {
     "date": "2026-12-01",
     "scope": "RESEARCH_NOTES_SEPARATION",
-    "status": "LOCAL_VALIDATION_PASS_PRODUCTION_READBACK_PENDING",
+    "status": "LIVE_VERIFIED",
     "source_baseline_commit": "73019a747f2bb45546ae1f42b203ae9b880db4e5",
     "canonical_source_data_changed": "wrapper record_type metadata only; original card content unchanged",
     "research_cards": 76,
@@ -56,7 +56,11 @@
     "public_reference_records": 128,
     "glossary_terms": 45,
     "entrypoint": "index.html",
-    "validation_record": "process/tests/2026-12-01_research-notes-separation.md"
+    "validation_record": "process/tests/2026-12-01_research-notes-separation.md",
+    "tested_commit": "6ebe5d3a3e523d47666dd3ed5f7dad7371d7e20f",
+    "deployment_run_id": 46746105603,
+    "verified_on": "2026-12-01",
+    "browser_validation_status": "DESKTOP_AND_LIVE_390x844_RESPONSIVE_VIEWPORT_PASS_PHYSICAL_PHONE_NOT_TESTED"
   },
   "experience_build": "ei-github-sync-02",
   "viewer_refresh_history": [
