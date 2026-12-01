@@ -8,15 +8,18 @@
   "captured_on": "2026-11-14",
   "inputs": [
     {
-      "id": "1hlzOgPY9bQjb9NDrGdxBg81aSQTZ-LlB",
+      "id": "RF_HISTORICAL_EXPERIENCE_r16_v06_e14",
       "version": "r16_v06_e14",
-      "modified_time": "2026-11-12T22:57:17.353Z",
-      "source_zip_sha256": "74c1993010ed4cf33622720b1f57d52a1df31dd1639cd9efa38977c53ecf5f0c",
-      "source_member": "RF_FUENTE_r16_v06_e14/ALBAVIEW/albaview.html",
-      "member_sha256": "94d3dc3ccac061e481d90aa3e03eea128ac1ec8cde447afeb852dd252977cabd",
-      "extraction": "JSON value immediately after window.__SOURCES =; exact UTF-8 payload",
+      "original_capture_date": "2026-11-14",
       "archived_path": "originals/experience/r16-v06-e14/albaview-sources.json",
-      "full_original_copied": false
+      "representation": "PUBLIC_HISTORICAL_LINK_EXTRACT",
+      "extraction": "Historical card identifiers, original titles and external reference URLs only. All free-text citation notes, narrative fields, internal links, internal references and technical metadata are omitted. This is not the complete original or the current catalog.",
+      "full_original_copied": false,
+      "original_bytes": 240506,
+      "original_sha256": "2ab265bd096bf4eade74fb6a777903a63fc5604270c3781cd33edd53696795a2",
+      "withdrawn_on": "2026-12-01",
+      "private_preservation_verified": true,
+      "history_rewritten": false
     },
     {
       "id": "1e2BEF37T5npbFMqvfTZADFavhrD9ahuS",
@@ -55,19 +58,26 @@
     }
   ],
   "coverage": {
-    "source_cards": 87,
+    "source_cards": 88,
     "technical_flags": 4,
     "reference_occurrences": 241,
     "deduplicated_reference_records": 147,
     "book_rows": 320,
     "book_source_apparatus_records": 99,
-    "experience_steps": 306,
+    "experience_steps": 307,
     "exact_embedded_id_matches": 287,
     "final_module_id_references": 17,
     "no_exact_id_match": 16,
     "external_papers_copied": 0,
     "embedded_card_reference_records": 143,
-    "editorial_research_reference_records": 4
+    "editorial_research_reference_records": 4,
+    "glossary_terms": 45,
+    "source_cards_by_class": {
+      "sabemos": 18,
+      "inferimos": 27,
+      "no-sabemos": 31
+    },
+    "source_cards_without_class": 12
   },
   "files": [
     {
@@ -96,14 +106,59 @@
       "sha256": "cc99432733521a0c25c326ed306d45c8064424c28fa39ad2417f6c668533237e"
     },
     {
+      "path": "assets/icon/rf-app-icon-dark-180.png",
+      "bytes": 10428,
+      "sha256": "e1301159c8f67b8d2fdad09da2e2573c3889dfff8b2bf67030bc27f32d4803af"
+    },
+    {
+      "path": "assets/icon/rf-app-icon-dark-192.png",
+      "bytes": 11299,
+      "sha256": "1a8b6596113d84f9ddfe014a1dfbde3ffd91ae4cabad72e119fa61874b0c9431"
+    },
+    {
+      "path": "assets/icon/rf-app-icon-dark-32-rounded.png",
+      "bytes": 1617,
+      "sha256": "f90f10eb971034bb58f1c5b8e772bd5190366049351c0162f6bbda0854ebf235"
+    },
+    {
+      "path": "assets/icon/rf-app-icon-dark-512.png",
+      "bytes": 43426,
+      "sha256": "0c145916905bce357e103843edbea02def372e0358e566b2c8dff14551ea0bd4"
+    },
+    {
+      "path": "assets/icon/rf-app-icon-dark-64-rounded.png",
+      "bytes": 3765,
+      "sha256": "4019b5fbf7703198f6331a3529996f0806fab36e0d1b7ada087907053385894d"
+    },
+    {
+      "path": "assets/icon/rf-app-icon-light-192.png",
+      "bytes": 4417,
+      "sha256": "385b39ec4cb73700e42bc415ebd830f4a83efe133c435398afdea4ca658f23a2"
+    },
+    {
+      "path": "assets/rf-sources.css",
+      "bytes": 11510,
+      "sha256": "815b3c7dd7f7e89811bae3460a0201ea1a0fc8438753648fdf0207cba289144d"
+    },
+    {
+      "path": "assets/rf-sources.js",
+      "bytes": 18266,
+      "sha256": "2afeb6655171d5ceea4585f6db8aca89fa8e2908a307b4bd926772d0e5cd5fe2"
+    },
+    {
       "path": "catalog/book-experience-crosswalk.json",
       "bytes": 239107,
       "sha256": "768ddff37dae5396e0484e4acf16836bf4437df265c03369afb615bea4f47947"
     },
     {
       "path": "catalog/coverage.json",
-      "bytes": 2228,
-      "sha256": "67aaa9c4fae4047af537f84d0c1d70a7f59bf0ca7594745f3bc5d3dded5b72d8"
+      "bytes": 2886,
+      "sha256": "7c3c1c5924030c954a6bbe8bb27a86819ebc603bb671488df02c5edc56ef696d"
+    },
+    {
+      "path": "catalog/glossary.json",
+      "bytes": 18202,
+      "sha256": "6faaf57dc1e0d0242f089051427d6a4d5a7eaa7f7a4795ca586f4ea9bb2ae73d"
     },
     {
       "path": "catalog/references.json",
@@ -262,8 +317,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 9413,
-      "sha256": "5170a94dff79ca5e0702170c4a7be6e6b0f27a68e02a420bf1b0714a07c4fd44"
+      "bytes": 9726,
+      "sha256": "0dbcbde5b6bea598e837b24d1a47d749226a3d9f6ba137c3369e8c53d3f1f25e"
     },
     {
       "path": "originals/books/2026-11-13/C04_Correspondencia_320_v01.json",
@@ -276,9 +331,14 @@
       "sha256": "dbd089c0b1bc791388579a3f45eecfb1c36a16e9f87106b47d4a9d2e653a4a69"
     },
     {
+      "path": "originals/experience/ei-github-sync-02/albaview-sources.public-extract.json",
+      "bytes": 258471,
+      "sha256": "cea369922fe8cb2938e11e57fef9d1a704d2f085f28fd41ecf42047e3df11437"
+    },
+    {
       "path": "originals/experience/r16-v06-e14/albaview-sources.json",
-      "bytes": 240506,
-      "sha256": "2ab265bd096bf4eade74fb6a777903a63fc5604270c3781cd33edd53696795a2"
+      "bytes": 26979,
+      "sha256": "b872dbeeb0a07529f6316af0c924c07fcc82051dfe4ee41125eeebee1a0c80f0"
     },
     {
       "path": "originals/public-references/2026-11-14/explanation-reading-metadata.json",
@@ -294,6 +354,16 @@
       "path": "process/UPDATE_POLICY.md",
       "bytes": 2457,
       "sha256": "b2ac9464083cf01ed0beb594a01d3825f0811df8a46035abb3e28a6513739eba"
+    },
+    {
+      "path": "process/changes/2026-12-01_albaview-sources_ei-github-sync-02.md",
+      "bytes": 3405,
+      "sha256": "51fd03f01d9279cf7e8017d4de575a900b210bc46b2639ea0ff132feca4a6865"
+    },
+    {
+      "path": "process/changes/2026-12-01_classes-glossary-privacy.md",
+      "bytes": 3697,
+      "sha256": "0032a451a3fd72b47202490826728193975cba7fe3d93b873e04c8f80882a9dc"
     },
     {
       "path": "process/decisions/README.md",
@@ -321,6 +391,11 @@
       "sha256": "58367039384a88feeda7f794b7bb50d1d4bd103adc19a46649248087b0baa34c"
     },
     {
+      "path": "process/implementation/2026-12-01_viewer-public-cleanup.md",
+      "bytes": 6164,
+      "sha256": "194ac95465afeb3919d651d368682b0ea3704c071585a91c6f46dac80d440cb7"
+    },
+    {
       "path": "process/proposals/README.md",
       "bytes": 180,
       "sha256": "309baf469f9f061724b1658afce4ebc504e7c86c66c09df258826a5d89d4ebaf"
@@ -331,9 +406,19 @@
       "sha256": "fa6c48ea5dedcd6c0599cd50a1c14a8cfb060fe6b9eb42ff85eeeb054c2d0f24"
     },
     {
+      "path": "process/tests/2026-12-01_classes-glossary-privacy.md",
+      "bytes": 1906,
+      "sha256": "d1b98189c89a7f153e57ba0c34c0b638dc3bc6321565cab2790eae9c27c5860f"
+    },
+    {
       "path": "process/tests/2026-12-01_rf-source-explorer.md",
       "bytes": 4614,
       "sha256": "3ae7be2ef91b42ec6f923402de4a17996df119b13be404ae59c716b56aff50bf"
+    },
+    {
+      "path": "process/tests/2026-12-01_viewer-public-cleanup.md",
+      "bytes": 786,
+      "sha256": "f808b8148682449e1dd651ab4eb266a2416f6469fbd70eb92d096cd648541880"
     },
     {
       "path": "process/tests/README.md",
@@ -346,82 +431,22 @@
       "sha256": "aab5ee234ce2d9312450a01350180262c35c0aa453db39d651a0cc98a4210aa1"
     },
     {
-      "path": "catalog/glossary.json",
-      "bytes": 18202,
-      "sha256": "6faaf57dc1e0d0242f089051427d6a4d5a7eaa7f7a4795ca586f4ea9bb2ae73d"
-    },
-    {
-      "path": "process/changes/2026-12-01_albaview-sources_ei-github-sync-02.md",
-      "bytes": 3405,
-      "sha256": "51fd03f01d9279cf7e8017d4de575a900b210bc46b2639ea0ff132feca4a6865"
-    },
-    {
-      "path": "originals/experience/ei-github-sync-02/albaview-sources.public-extract.json",
-      "bytes": 258471,
-      "sha256": "cea369922fe8cb2938e11e57fef9d1a704d2f085f28fd41ecf42047e3df11437"
-    },
-    {
-      "path": "assets/rf-sources.css",
-      "bytes": 11213,
-      "sha256": "19aa0a6eb9aef23437ce3df518f6c40fa8890e0840319d12595de531d2fd6612"
-    },
-    {
-      "path": "assets/rf-sources.js",
-      "bytes": 17852,
-      "sha256": "4b32341d0badb34c308f0c7aa24df80d10fbb748f3f73c9d237419c60f5e5a26"
-    },
-    {
-      "path": "process/implementation/2026-12-01_viewer-public-cleanup.md",
-      "bytes": 6164,
-      "sha256": "194ac95465afeb3919d651d368682b0ea3704c071585a91c6f46dac80d440cb7"
-    },
-    {
-      "path": "process/tests/2026-12-01_viewer-public-cleanup.md",
-      "bytes": 786,
-      "sha256": "f808b8148682449e1dd651ab4eb266a2416f6469fbd70eb92d096cd648541880"
-    },
-    {
-      "path": "assets/icon/rf-app-icon-dark-180.png",
-      "bytes": 10428,
-      "sha256": "e1301159c8f67b8d2fdad09da2e2573c3889dfff8b2bf67030bc27f32d4803af"
-    },
-    {
-      "path": "assets/icon/rf-app-icon-dark-192.png",
-      "bytes": 11299,
-      "sha256": "1a8b6596113d84f9ddfe014a1dfbde3ffd91ae4cabad72e119fa61874b0c9431"
-    },
-    {
-      "path": "assets/icon/rf-app-icon-dark-32-rounded.png",
-      "bytes": 1617,
-      "sha256": "f90f10eb971034bb58f1c5b8e772bd5190366049351c0162f6bbda0854ebf235"
-    },
-    {
-      "path": "assets/icon/rf-app-icon-dark-512.png",
-      "bytes": 43426,
-      "sha256": "0c145916905bce357e103843edbea02def372e0358e566b2c8dff14551ea0bd4"
-    },
-    {
-      "path": "assets/icon/rf-app-icon-dark-64-rounded.png",
-      "bytes": 3765,
-      "sha256": "4019b5fbf7703198f6331a3529996f0806fab36e0d1b7ada087907053385894d"
-    },
-    {
-      "path": "assets/icon/rf-app-icon-light-192.png",
-      "bytes": 4417,
-      "sha256": "385b39ec4cb73700e42bc415ebd830f4a83efe133c435398afdea4ca658f23a2"
+      "path": "tests/validate_public_extract.py",
+      "bytes": 2449,
+      "sha256": "71545b844b9c3c2e7d8893f4b215515969b78822966484c5b180833ecc8fa685"
     }
   ],
   "viewer": {
     "name": "Rarity Funnel · Sources",
-    "version": "v03",
+    "version": "v04",
     "updated_on": "2026-12-01",
-    "scope": "USER_INTERFACE_ONLY",
+    "scope": "USER_INTERFACE_AND_AUTHORIZED_HISTORICAL_EXTRACTION",
     "entrypoint": "index.html",
     "hosting": "GitHub Pages; main; /(root)",
-    "deployment_status": "DEPLOYED_PAGES_RUN_SUCCESS_PUBLIC_READBACK_PENDING",
+    "deployment_status": "PREPARED_PENDING_DEPLOYMENT_AND_LIVE_READBACK",
     "source_data": "existing canonical archived JSON; no duplicated catalog",
     "canonical_source_data_changed": false,
-    "interface_language": "en",
+    "interface_language": "English navigation; author-specified Spanish class labels and glossary",
     "original_source_wording": "preserved in its source language",
     "themes": [
       "dark (default)",
@@ -429,24 +454,17 @@
     ],
     "icon": "app icon v20 «Núcleo» (David, 2026-11-27 10:21; record 1jcdGJ-JsWUVfcTJZw4I1bFn5LoJkPakl): dark/light a sangre, rounded in CSS",
     "internal_project_documentation_shown": false,
-    "requested_by": "David, 2026-12-01 14:28 (Panamá)",
-    "prepared_by": "Claude lane «analista, revisión, análisis, fuentes»",
-    "implementation_record": "process/implementation/2026-12-01_viewer-public-cleanup.md",
-    "browser_validation": "process/tests/2026-12-01_viewer-public-cleanup.md",
+    "prepared_by": "GitHub Source Guardian",
+    "implementation_record": "process/changes/2026-12-01_classes-glossary-privacy.md",
+    "browser_validation": "process/tests/2026-12-01_classes-glossary-privacy.md",
     "implementation_paths": [
       "index.html",
       "assets/rf-sources.css",
       "assets/rf-sources.js",
       "assets/icon/"
     ],
-    "base_commit": "bd2629e903bfb45bd0eca44a68b2a07b435787d5",
-    "merged_commit": "10063a2376f5cad1691e968d105c0a98530de0aa",
-    "merged_via": "https://github.com/RarityFunnel/rarity-funnel-process/pull/1",
-    "approved_by": "David, 2026-12-01 14:39 (Panamá): «si»",
-    "deployment_run_id": 46728862273,
-    "deployment_run_url": "https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/46728862273",
-    "public_readback": "not done by the Claude lane: its web reader returned a cached older page",
-    "certainty_summary": "added 2026-12-01 14:49 at David's request; computed from card.clase"
+    "base_commit": "8b39f051f182e4f66a84a9755630732a86b0d2f7",
+    "browser_validation_status": "LOCAL_DESKTOP_AND_390x844_RESPONSIVE_VIEWPORT_PASS_PHYSICAL_PHONE_NOT_TESTED"
   },
   "public_reference_additions": [
     {
@@ -511,6 +529,70 @@
       "public_http_status": 200,
       "public_html_sha256": "9e72dad7b6e7c96a56357dcd20aac7d9620d09cf8baa124a17cd270482e06c21",
       "archive_validator": "PASS_58_FILE_HASHES"
+    },
+    {
+      "name": "Rarity Funnel · Sources",
+      "version": "v03",
+      "updated_on": "2026-12-01",
+      "scope": "USER_INTERFACE_ONLY",
+      "entrypoint": "index.html",
+      "hosting": "GitHub Pages; main; /(root)",
+      "deployment_status": "DEPLOYED_PAGES_RUN_SUCCESS_PUBLIC_READBACK_PENDING",
+      "source_data": "existing canonical archived JSON; no duplicated catalog",
+      "canonical_source_data_changed": false,
+      "interface_language": "en",
+      "original_source_wording": "preserved in its source language",
+      "themes": [
+        "dark (default)",
+        "light (paper white)"
+      ],
+      "icon": "app icon v20 «Núcleo» (David, 2026-11-27 10:21; record 1jcdGJ-JsWUVfcTJZw4I1bFn5LoJkPakl): dark/light a sangre, rounded in CSS",
+      "internal_project_documentation_shown": false,
+      "requested_by": "David, 2026-12-01 14:28 (Panamá)",
+      "prepared_by": "Claude lane «analista, revisión, análisis, fuentes»",
+      "implementation_record": "process/implementation/2026-12-01_viewer-public-cleanup.md",
+      "browser_validation": "process/tests/2026-12-01_viewer-public-cleanup.md",
+      "implementation_paths": [
+        "index.html",
+        "assets/rf-sources.css",
+        "assets/rf-sources.js",
+        "assets/icon/"
+      ],
+      "base_commit": "bd2629e903bfb45bd0eca44a68b2a07b435787d5",
+      "merged_commit": "10063a2376f5cad1691e968d105c0a98530de0aa",
+      "merged_via": "https://github.com/RarityFunnel/rarity-funnel-process/pull/1",
+      "approved_by": "David, 2026-12-01 14:39 (Panamá): «si»",
+      "deployment_run_id": 46728862273,
+      "deployment_run_url": "https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/46728862273",
+      "public_readback": "not done by the Claude lane: its web reader returned a cached older page",
+      "certainty_summary": "added 2026-12-01 14:49 at David's request; computed from card.clase"
     }
-  ]
+  ],
+  "withdrawals": [
+    {
+      "path": "originals/experience/r16-v06-e14/albaview-sources.json",
+      "date": "2026-12-01",
+      "scope": "Replace current historical public file with an explicitly labelled extract; private Drive links and internal notes removed.",
+      "original_sha256": "2ab265bd096bf4eade74fb6a777903a63fc5604270c3781cd33edd53696795a2",
+      "private_preservation_commit": "6659f1a84695bf96999a3cc51ea043853e1d1e96",
+      "private_preservation_readback": "Exact content and Git blob matched before public replacement.",
+      "public_history_rewritten": false,
+      "record": "process/changes/2026-12-01_classes-glossary-privacy.md"
+    }
+  ],
+  "coverage_at_initial_capture": {
+    "source_cards": 87,
+    "technical_flags": 4,
+    "reference_occurrences": 241,
+    "deduplicated_reference_records": 147,
+    "book_rows": 320,
+    "book_source_apparatus_records": 99,
+    "experience_steps": 306,
+    "exact_embedded_id_matches": 287,
+    "final_module_id_references": 17,
+    "no_exact_id_match": 16,
+    "external_papers_copied": 0,
+    "embedded_card_reference_records": 143,
+    "editorial_research_reference_records": 4
+  }
 }

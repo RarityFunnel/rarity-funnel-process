@@ -6,7 +6,8 @@ const REPO='https://github.com/RarityFunnel/rarity-funnel-process';
 const DOORS={albaview:'AlbaView','lineage-moment':'LineageMoment','present-front':'PresentFront','sanity-portrait':'Sanity Portrait'};
 const TABS=['sources','glossary','reading','updates'];
 const ALIASES={explore:'sources',findings:'sources',checks:'sources',crosswalk:'sources',verification:'sources',methodology:'reading',history:'updates'};
-const CLASSES=[['sabemos','We know','Several independent observations agree.'],['inferimos','We infer','Deduced from what is observed, through a model.'],['no-sabemos','We don’t know','Open question; there are proposals, not an answer.']];
+const CLASSES=[['sabemos','Sabemos','Está medido.'],['inferimos','Inferimos','Se deduce de un modelo o de un cálculo.'],['no-sabemos','No sabemos','Es una pregunta abierta.']];
+const UNCLASSIFIED=['unclassified','Sin clase','La ficha no tiene una clase registrada.'];
 const state={door:'albaview',section:'all',tab:'sources',cat:'cards',cls:'all',q:'',limit:24,record:''};
 let data=null,lastFocus=null;
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -17,7 +18,9 @@ function publicURL(v){try{const u=new URL(v);if(!['https:','http:'].includes(u.p
 const isPublicRef=r=>!r.internal&&!/^Documentaci[oó]n del proyecto/i.test(r.text||'');
 const doiOf=urls=>arr(urls).map(publicURL).filter(Boolean);
 function mark(cls){const m=el('span','mk '+(cls||'none'));m.setAttribute('aria-hidden','true');return m;}
-const clsName=c=>(CLASSES.find(x=>x[0]===c)||[])[1]||'';
+const clsInfo=c=>CLASSES.find(x=>x[0]===c)||UNCLASSIFIED;
+const clsName=c=>clsInfo(c)[1];
+const clsDescription=c=>clsInfo(c)[2];
 /* theme */
 function setTheme(t,save){document.documentElement.dataset.theme=t;const light=t==='light';$('#theme-label').textContent=light?'Dark':'Light';$('#theme').setAttribute('aria-pressed',String(light));$('#theme').setAttribute('aria-label',light?'Switch to dark background':'Switch to light background');if(save){try{localStorage.setItem('rf-sources-theme',t);}catch{}}}
 $('#theme').addEventListener('click',()=>setTheme(document.documentElement.dataset.theme==='light'?'dark':'light',true));
@@ -28,7 +31,7 @@ function readRoute(){const p=new URLSearchParams(location.hash.slice(1));
  state.section=/^(0[1-9]|1[0-2]|unassigned)$/.test(p.get('section')||'')?p.get('section'):'all';
  const t=ALIASES[p.get('tab')]||p.get('tab');state.tab=TABS.includes(t)?t:'sources';
  state.cat=p.get('catalog')==='references'?'refs':'cards';
- state.cls=CLASSES.some(c=>c[0]===p.get('class'))?p.get('class'):'all';
+ state.cls=[...CLASSES,UNCLASSIFIED].some(c=>c[0]===p.get('class'))?p.get('class'):'all';
  state.q=(p.get('q')||'').slice(0,200);
  let r=p.get('record')||p.get('sid')||'';if(r&&!r.includes(':'))r='source:'+r;state.record=r;}
 function writeRoute(){const p=new URLSearchParams({door:state.door,tab:state.tab});
@@ -42,7 +45,7 @@ const secName=s=>s.title_en||EN_FALLBACK[s.id]||s.title;
 const secTitle=id=>{const s=data?.sections.find(x=>x.section.id==='C'+id);return s?secName(s.section):id;};
 const inSection=c=>state.section==='all'||(state.section==='unassigned'?!c.sections.length:c.sections.includes(state.section));
 function list(){const tokens=norm(state.q).trim().split(/\s+/).filter(Boolean);
- let L;if(state.cat==='cards'){L=data.cards.filter(c=>inSection(c)&&(state.cls==='all'||c.card.clase===state.cls));}
+ let L;if(state.cat==='cards'){L=data.cards.filter(c=>inSection(c)&&(state.cls==='all'||clsInfo(c.card.clase)[0]===state.cls));}
  else{const ids=new Set(data.cards.filter(inSection).map(c=>c.source_card_id));L=data.refs.filter(r=>state.section==='all'||r.cards.some(id=>ids.has(id)));}
  return L.filter(x=>tokens.every(t=>x._s.includes(t)));}
 /* render */
@@ -64,12 +67,13 @@ function certainty(){const box=$('#certainty');box.replaceChildren();const pool=
  const open=n.inferimos+n['no-sabemos'],un=pool.length-tot;
  box.append(el('p','cert-note',open+' of the '+tot+' classified cards are inferred or still open.'+(un?' '+un+(un===1?' card is':' cards are')+' not classified (device data, author notes, visual devices).':'')));}
 function classes(){const box=$('#classes');box.replaceChildren();const pool=data.cards.filter(inSection);
- [['all','All']].concat(CLASSES.map(c=>[c[0],c[1]])).forEach(([id,label])=>{const b=el('button');b.type='button';b.setAttribute('aria-pressed',String(state.cls===id));
-  if(id!=='all')b.append(mark(id));b.append(document.createTextNode(label));b.append(el('span','cnt',id==='all'?pool.length:pool.filter(x=>x.card.clase===id).length));b.disabled=state.cat!=='cards';b.addEventListener('click',()=>change({cls:id}));box.append(b);});
+ [['all','All','All recorded classes']].concat([...CLASSES,UNCLASSIFIED]).forEach(([id,label,description])=>{const b=el('button');b.type='button';b.setAttribute('aria-pressed',String(state.cls===id));b.title=description;if(id!=='all')b.lang='es';
+  if(id!=='all')b.append(mark(id==='unclassified'?'':id));b.append(document.createTextNode(label));b.append(el('span','cnt',id==='all'?pool.length:pool.filter(x=>clsInfo(x.card.clase)[0]===id).length));b.disabled=state.cat!=='cards';b.addEventListener('click',()=>change({cls:id}));box.append(b);});
  box.hidden=state.cat!=='cards';}
 function cardView(c){const b=el('button','card');b.type='button';
- const k=el('div','k');if(c.card.clase){k.append(mark(c.card.clase),el('span','',clsName(c.card.clase)));}else k.append(el('span','',c.card.kind||'Source card'));
- b.append(k,el('h2','',c.card.title||'Source card'),el('p','',c.card.claim||c.card.aporta||''));
+ const k=el('div','k');k.lang='es';k.append(mark(c.card.clase),el('span','',clsName(c.card.clase)));
+ const description=el('p','class-description',clsDescription(c.card.clase));description.lang='es';
+ b.append(k,description,el('h2','',c.card.title||'Source card'),el('p','',c.card.claim||c.card.aporta||''));
  const n=c.card.refs.filter(isPublicRef).length;
  const f=el('div','f');f.append(el('span','',c.sections.length?c.sections.map(s=>s+' · '+secTitle(s)).join(', '):'Across the journey'),el('span','',n?n+(n===1?' reference':' references'):''));b.append(f);
  b.addEventListener('click',()=>openRecord('source:'+c.source_card_id,b));return b;}
@@ -101,7 +105,9 @@ function render(){tabs();if(!data)return;
  if(state.record)detail();else if($('#detail').open)$('#detail').close();}
 /* glossary and reading */
 function glossary(){const box=$('#glossary');box.replaceChildren();const t=norm($('#gq').value).trim();
- data.glossary.filter(g=>!t||norm(g.term+' '+g.definition).includes(t)).forEach(g=>{const d=el('div');d.append(el('dt','',g.term),el('dd','',g.definition));
+ const matches=data.glossary.filter(g=>!t||norm(g.term+' '+g.definition).includes(t));
+ $('#glossary-count').textContent=t?matches.length+' de '+data.glossary.length+' términos':data.glossary.length+' términos';
+ matches.forEach(g=>{const d=el('div');d.append(el('dt','',g.term),el('dd','',g.definition));
   const ids=arr(g.source_card_ids).filter(id=>data.cards.some(c=>c.source_card_id===id));
   if(ids.length){const r=el('dd','refs');ids.forEach(id=>{const c=data.cards.find(x=>x.source_card_id===id);const b=el('button','chip',c.card.title);b.type='button';b.addEventListener('click',()=>{state.tab='sources';openRecord('source:'+id,b);render();});r.append(b);});d.append(r);}
   box.append(d);});
@@ -115,7 +121,7 @@ function detail(){const [type,...rest]=state.record.split(':'),id=rest.join(':')
  $('#d-kicker').textContent='AlbaView';
  if(type==='source'){const c=data.cards.find(x=>x.source_card_id===id);if(c){ok=true;const k=c.card;
   const h=el('h2','',k.title);h.id='d-title';body.append(h);
-  const m=el('div','d-meta');if(k.clase){const s=el('span');s.append(mark(k.clase),document.createTextNode(clsName(k.clase)));m.append(s);}
+  const m=el('div','d-meta');const s=el('span');s.lang='es';s.append(mark(k.clase),document.createTextNode(clsName(k.clase)+' · '+clsDescription(k.clase)));m.append(s);
   if(k.kind)m.append(el('span','',k.kind));m.append(el('span','',c.sections.length?c.sections.map(s=>s+' · '+secTitle(s)).join(', '):'Across the journey'));body.append(m);
   if(k.claim)body.append(sec('What the journey says',k.claim));
   if(k.aporta)body.append(sec('What the sources contribute',k.aporta));
@@ -137,7 +143,7 @@ function closeDetail(){if($('#detail').open)$('#detail').close();state.record=''
 async function get(p){const r=await fetch(p,{cache:'no-cache'});if(!r.ok)throw new Error(p+' '+r.status);return r.json();}
 async function load(){try{
  const paths=['catalog/source-cards.json','catalog/references.json','catalog/glossary.json',...Array.from({length:12},(_,i)=>'doors/albaview/sections/'+String(i+1).padStart(2,'0')+'/sources.json')];
- const [cards,refs,gl,...secs]=await Promise.all(paths.map(p=>get(p).catch(e=>p.includes('glossary')?[]:Promise.reject(e))));
+ const [cards,refs,gl,...secs]=await Promise.all(paths.map(get));
  const cardsOut=cards.map(c=>({...c,card:{...c.card,refs:arr(c.card.refs)},sections:secs.filter(s=>Object.hasOwn(s.experience_cards||{},c.source_card_id)).map(s=>s.section.id.slice(1))}));
  cardsOut.forEach(c=>{const k=c.card;c._s=norm([k.title,k.kind,k.claim,k.aporta,k.limites,k.fecha,...arr(k.paras),...k.refs.filter(isPublicRef).flatMap(r=>[r.text,...doiOf(r.urls)])].join(' '));});
  const refsOut=refs.map(r=>({id:r.reference_id,cards:arr(r.source_card_ids),variants:arr(r.citation_variants).filter(isPublicRef),scope:r.consulted_scope||''})).filter(r=>r.variants.length);

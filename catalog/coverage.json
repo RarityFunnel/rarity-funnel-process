@@ -20,7 +20,8 @@
       "sabemos": 18,
       "inferimos": 27,
       "no-sabemos": 31
-    }
+    },
+    "source_cards_without_class": 12
   },
   "unarchived_scopes": [
     "LineageMoment source corpus",
@@ -36,21 +37,37 @@
   "reference_scope_note": "143 original card-reference records and four external editorial-research references. Since 2026-12-01 the 88 source cards are synced from the AlbaView experience (85 changed, 1 new: uec); see process/changes/2026-12-01_albaview-sources_ei-github-sync-02.md.",
   "viewer_refresh": {
     "date": "2026-12-01",
-    "scope": "USER_INTERFACE_ONLY",
-    "status": "LIVE_VERIFIED",
-    "source_dataset_date": "2026-11-14",
-    "source_baseline_commit": "034a33b58e664c6a77ab230f584cbca6bc54bb7f",
+    "scope": "VIEWER_CLASSES_GLOSSARY_AND_HISTORICAL_PRIVACY_EXTRACTION",
+    "status": "PREPARED_PENDING_LIVE_VERIFICATION",
+    "source_baseline_commit": "8e504923946c6950f35742f65e9a4ad98b3a0154",
     "canonical_source_data_changed": false,
-    "source_cards": 87,
-    "reference_records": 147,
-    "albaview_sections": 12,
-    "interface_language": "en",
-    "original_source_wording": "preserved in its source language",
+    "source_cards": 88,
+    "public_reference_records": 128,
+    "all_reference_records": 147,
+    "glossary_terms": 45,
+    "source_cards_without_class": 12,
     "entrypoint": "index.html",
-    "public_url": "https://rarityfunnel.github.io/rarity-funnel-process/",
-    "validation_record": "process/tests/2026-12-01_rf-source-explorer.md",
-    "tested_commit": "c435dd7f15d716fc7ed616593f5494460ec097a3",
-    "verified_on": "2026-12-01"
+    "validation_record": "process/tests/2026-12-01_classes-glossary-privacy.md"
   },
-  "experience_build": "ei-github-sync-02"
+  "experience_build": "ei-github-sync-02",
+  "viewer_refresh_history": [
+    {
+      "date": "2026-12-01",
+      "scope": "USER_INTERFACE_ONLY",
+      "status": "LIVE_VERIFIED",
+      "source_dataset_date": "2026-11-14",
+      "source_baseline_commit": "034a33b58e664c6a77ab230f584cbca6bc54bb7f",
+      "canonical_source_data_changed": false,
+      "source_cards": 87,
+      "reference_records": 147,
+      "albaview_sections": 12,
+      "interface_language": "en",
+      "original_source_wording": "preserved in its source language",
+      "entrypoint": "index.html",
+      "public_url": "https://rarityfunnel.github.io/rarity-funnel-process/",
+      "validation_record": "process/tests/2026-12-01_rf-source-explorer.md",
+      "tested_commit": "c435dd7f15d716fc7ed616593f5494460ec097a3",
+      "verified_on": "2026-12-01"
+    }
+  ]
 }

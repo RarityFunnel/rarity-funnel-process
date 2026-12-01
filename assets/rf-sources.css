@@ -93,6 +93,7 @@ main{padding:36px 40px 28px;min-width:0}
 .card:hover{border-color:var(--line2);background:var(--surf2)}
 .card .k{display:flex;align-items:center;gap:8px;font-size:.78rem;color:var(--t2)}
 .card .f span:last-child{color:var(--acc)}
+.card p.class-description{display:block;-webkit-line-clamp:unset;font-size:.8rem;line-height:1.4;margin-top:-5px}
 .card h2{font-size:1rem}
 .card p{color:var(--t2);font-size:.88rem;line-height:1.5;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .card .f{margin-top:auto;display:flex;justify-content:space-between;gap:10px;font-size:.78rem;color:var(--t3)}
@@ -150,6 +151,8 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
  .controls{flex-direction:column;align-items:stretch}
  .seg{max-width:100%;overflow-x:auto;scrollbar-width:none}
  .seg button{flex:none}
+ .classes{display:flex;flex-wrap:wrap;border:0;gap:6px;overflow:visible}
+ .classes button,.classes button+button{border:1px solid var(--line2);border-radius:var(--r);min-height:44px}
  .grid{grid-template-columns:minmax(0,1fr)}
  .doors .soon{width:auto;padding-left:0}
  .side{border-right:0;border-bottom:1px solid var(--line);padding:16px}

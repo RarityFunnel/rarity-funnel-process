@@ -27,7 +27,7 @@
 </header>
 <nav class="tabs" role="tablist" aria-label="Views">
   <button id="tab-sources" data-tab="sources" role="tab" type="button" aria-selected="true" aria-controls="panel-sources">Sources</button>
-  <button id="tab-glossary" data-tab="glossary" role="tab" type="button" aria-selected="false" aria-controls="panel-glossary" tabindex="-1">Glossary</button>
+  <button id="tab-glossary" data-tab="glossary" role="tab" type="button" aria-selected="false" aria-controls="panel-glossary" tabindex="-1" lang="es">Glosario</button>
   <button id="tab-reading" data-tab="reading" role="tab" type="button" aria-selected="false" aria-controls="panel-reading" tabindex="-1">How to read</button>
   <button id="tab-updates" data-tab="updates" role="tab" type="button" aria-selected="false" aria-controls="panel-updates" tabindex="-1">Updates</button>
 </nav>
@@ -64,9 +64,10 @@
       <div id="unpublished" hidden></div>
     </section>
     <section id="panel-glossary" role="tabpanel" aria-labelledby="tab-glossary" hidden>
-      <div class="head"><h1>Glossary</h1><p class="lede">Terms used along the journey, with the source cards that support them.</p><p class="note">Definitions are shown in their original language (Spanish).</p></div>
+      <div class="head"><h1 lang="es">Glosario</h1><p class="lede">Terms used along the journey, with the source cards that support them.</p><p class="note">Definitions are shown in their original language (Spanish).</p></div>
       <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></svg><span class="sr">Search the glossary</span><input id="gq" type="search" placeholder="Search a term" autocomplete="off"></label>
-      <dl id="glossary" class="glossary"></dl>
+      <p id="glossary-count" class="result" role="status" aria-live="polite" lang="es"></p>
+      <dl id="glossary" class="glossary" lang="es"></dl>
     </section>
     <section id="panel-reading" role="tabpanel" aria-labelledby="tab-reading" hidden>
       <div class="head"><h1>How to read this archive</h1><p class="lede">Every statement in the journey can be traced to a source card. A card says what the statement claims, what the sources contribute and where their limits are.</p></div>
@@ -76,12 +77,12 @@
         <article><h2>Read the limits</h2><p>Each card records what the sources do not allow us to say. Read the limits before using a card to support a broader claim.</p></article>
         <article><h2>Dates and versions</h2><p>A preprint, a published article and a later correction can differ. Cards keep the date or version that was consulted.</p></article>
       </div>
-      <p class="note">The interface is in English. Card texts and citations are kept in their original language.</p>
+      <p class="note">The interface is in English. Source classes, glossary terms, card texts and citations retain their original wording. Cards without a recorded class are marked «Sin clase»; this is not a fourth certainty category.</p>
     </section>
     <section id="panel-updates" role="tabpanel" aria-labelledby="tab-updates" hidden>
       <div class="head"><h1>Updates</h1><p class="lede">Rarity Funnel is reviewed every year and is open to corrections. Every change is recorded on GitHub.</p></div>
       <ol class="log">
-        <li><time datetime="2026-12-01">1 Dec 2026</time><div><h2>AlbaView sources updated from the experience</h2><p>88 source cards, now with their certainty class. A glossary of 45 terms.</p></div></li>
+        <li><time datetime="2026-12-01">1 Dec 2026</time><div><h2>AlbaView source classes and glossary</h2><p>88 source cards and a glossary of 45 terms. Recorded classes are displayed and filterable; 12 cards without a recorded class are explicitly marked.</p></div></li>
         <li><time datetime="2026-12-01">1 Dec 2026</time><div><h2>New reading interface</h2><p>In English, by door and journey section, with a light and a dark mode.</p></div></li>
         <li><time datetime="2026-11-14">14 Nov 2026</time><div><h2>First AlbaView sources published</h2><p>Source cards and references for the twelve sections of AlbaView.</p></div></li>
       </ol>
