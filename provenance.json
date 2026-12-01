@@ -418,7 +418,7 @@
     "scope": "USER_INTERFACE_ONLY",
     "entrypoint": "index.html",
     "hosting": "GitHub Pages; main; /(root)",
-    "deployment_status": "PROPOSED_IN_PULL_REQUEST_NOT_DEPLOYED",
+    "deployment_status": "DEPLOYED_PAGES_RUN_SUCCESS_PUBLIC_READBACK_PENDING",
     "source_data": "existing canonical archived JSON; no duplicated catalog",
     "canonical_source_data_changed": false,
     "interface_language": "en",
@@ -439,7 +439,13 @@
       "assets/rf-sources.js",
       "assets/icon/"
     ],
-    "base_commit": "bd2629e903bfb45bd0eca44a68b2a07b435787d5"
+    "base_commit": "bd2629e903bfb45bd0eca44a68b2a07b435787d5",
+    "merged_commit": "10063a2376f5cad1691e968d105c0a98530de0aa",
+    "merged_via": "https://github.com/RarityFunnel/rarity-funnel-process/pull/1",
+    "approved_by": "David, 2026-12-01 14:39 (Panamá): «si»",
+    "deployment_run_id": 46728862273,
+    "deployment_run_url": "https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/46728862273",
+    "public_readback": "not done by the Claude lane: its web reader returned a cached older page"
   },
   "public_reference_additions": [
     {
