@@ -167,8 +167,8 @@
     },
     {
       "path": "catalog/coverage.json",
-      "bytes": 4919,
-      "sha256": "b5126c3196d895beb6047980f1278be8a771617bad9852b6981644b831a3e1e5"
+      "bytes": 5131,
+      "sha256": "24f6c5e05dbb7292a0cf03f2b9761c447468806d10ec52ec090500f3a430ea4a"
     },
     {
       "path": "catalog/glossary.json",
@@ -472,8 +472,8 @@
     },
     {
       "path": "process/tests/2026-12-01_viewer-neutral-hierarchy.md",
-      "bytes": 1999,
-      "sha256": "46982eae63e031a0e09a3b254a41162d26621ca177612d11b50fe74f2064e8be"
+      "bytes": 3422,
+      "sha256": "b44d0217cf0e5e37a6d1f7ef018140d5c7b732a00d72ae7ace89baa8122455a9"
     }
   ],
   "viewer": {
@@ -483,7 +483,7 @@
     "scope": "EXISTING_VIEWER_VISUAL_REFINEMENT",
     "entrypoint": "index.html",
     "hosting": "GitHub Pages; main; /(root)",
-    "deployment_status": "LOCAL_VALIDATION_PASS_PRODUCTION_READBACK_PENDING",
+    "deployment_status": "LIVE_VERIFIED",
     "source_data": "existing canonical JSON; no second catalog",
     "canonical_source_data_changed": false,
     "original_source_wording": "unchanged",
@@ -496,7 +496,11 @@
     "device_notes": 1,
     "public_external_reference_records": 128,
     "glossary_terms": 45,
-    "prepared_by": "GitHub Source Guardian"
+    "prepared_by": "GitHub Source Guardian",
+    "tested_commit": "53f6df79d35d24c0b3f191386c3a9f4d615cc87a",
+    "deployment_run_id": 46764609209,
+    "verified_on": "2026-12-01",
+    "browser_validation_status": "DESKTOP_AND_LIVE_390x844_RESPONSIVE_VIEWPORT_PASS_PHYSICAL_PHONE_NOT_TESTED"
   },
   "public_reference_additions": [
     {
