@@ -1,5 +1,5 @@
 'use strict';
-import {RECORD_TYPES, recordType, isResearch, partitionRecords, linkedRecords} from './catalog-model.mjs?v=notes-v05-20261201';
+import {RECORD_TYPES, recordType, isResearch, partitionRecords, linkedRecords} from './catalog-model.mjs?v=ui-v06-20261201';
 /* Rarity Funnel · Sources viewer. Reads the archived JSON directly; no second catalog.
    Internal project documentation (citations marked internal, Drive/Docs links, row IDs, check lists) is never shown. */
 (() => {
@@ -64,12 +64,18 @@ function sections(){const box=$('#sections');box.replaceChildren();
 function certainty(){const box=$('#certainty');box.replaceChildren();const pool=data.research.filter(inSection);
  const n=Object.fromEntries(CLASSES.map(c=>[c[0],pool.filter(x=>x.card.clase===c[0]).length]));const tot=CLASSES.reduce((a,c)=>a+n[c[0]],0);
  box.hidden=!tot;if(!tot)return;
- const line=el('p','cert-line');CLASSES.forEach(([id,name],i)=>{if(i)line.append(el('span','sep',' · '));const s=el('span','cert-item');s.append(mark(id),el('b','',n[id]),document.createTextNode(' '+name.toLowerCase()));line.append(s);});
+ box.append(el('p','label','Research-card distribution'));
+ const line=el('p','cert-line');CLASSES.forEach(([id,name])=>{const s=el('span','cert-item');s.lang='es';s.append(mark(id),el('b','',n[id]),document.createTextNode(' '+name));line.append(s);});
  box.append(line);
- const bar=el('div','cert-bar');bar.setAttribute('role','img');bar.setAttribute('aria-label',CLASSES.map(([id,name])=>name+': '+n[id]).join(', ')+' of '+tot+' classified cards');
- CLASSES.forEach(([id])=>{if(!n[id])return;const seg=el('span','seg-'+id);seg.style.flexGrow=n[id];bar.append(seg);});box.append(bar);
- const open=n.inferimos+n['no-sabemos'],un=pool.length-tot;
- box.append(el('p','cert-note',open+' of the '+tot+' classified research cards are inferred or still open.'+(un?' '+un+' research cards have no recorded class.':'')));}
+ const bar=el('div','cert-bar');bar.setAttribute('role','group');bar.setAttribute('aria-label','Filter research cards by class');
+ CLASSES.forEach(([id,name,description])=>{if(!n[id])return;const segment=el('button','cert-segment');segment.type='button';segment.id='distribution-'+id;segment.lang='es';segment.style.flexGrow=n[id];
+  segment.setAttribute('aria-label',name+': '+n[id]+' / '+tot+' · '+description);segment.setAttribute('aria-pressed',String(state.cat==='cards'&&state.cls===id));segment.setAttribute('aria-controls','grid');segment.title=name+' · '+description;
+  const fill=el('span','seg-'+id);fill.setAttribute('aria-hidden','true');segment.append(fill);
+  segment.addEventListener('click',()=>{const next=state.cat==='cards'&&state.cls===id?'all':id;change({cls:next,cat:'cards'});$('#distribution-'+id)?.focus({preventScroll:true});});bar.append(segment);});box.append(bar);
+ box.append(el('p','cert-action','Select a segment to filter; select it again to show all classes.'));
+ const un=pool.length-tot;
+ box.append(el('p','cert-note','Distribution of '+tot+' classified research cards'+(state.section==='all'?'':' in this section')+'. Notes are excluded.'+(un?' '+un+' research cards have no recorded class.':'')));}
+
 function classes(){const box=$('#classes');box.replaceChildren();const pool=data.research.filter(inSection);
  const choices=[...CLASSES];if(pool.some(c=>!CLASSES.some(k=>k[0]===c.card.clase)))choices.push(UNCLASSIFIED);
  [['all','All','All research cards']].concat(choices).forEach(([id,label,description])=>{const b=el('button');b.type='button';b.setAttribute('aria-pressed',String(state.cls===id));b.title=description;if(id!=='all')b.lang='es';
@@ -83,7 +89,7 @@ function cardView(c){const b=el('button','card');b.type='button';
  const n=c.card.refs.filter(isPublicRef).length;
  const f=el('div','f');f.append(el('span','',c.sections.length?c.sections.map(s=>s+' · '+secTitle(s)).join(', '):'Across the journey'),el('span','',n?n+(n===1?' reference':' references'):''));b.append(f);
  b.addEventListener('click',()=>openRecord('source:'+c.source_card_id,b));return b;}
-function refView(r){const b=el('button','card');b.type='button';const v=r.variants[0]||{};
+function refView(r){const b=el('button','card ref-card');b.type='button';const v=r.variants[0]||{};
  const linked=linkedRecords(r,data.cards);const context=[];if(linked.research.length)context.push(linked.research.length+' research cards');if(linked.notes.length)context.push(linked.notes.length+' notes');
  const k=el('div','k');k.append(el('span','',context.length?'Cited in '+context.join(' · '):'Editorial reading'));
  b.append(k,el('p','',v.text||''));const f=el('div','f');f.append(el('span','',r._doi?'DOI':'Link'),el('span','',''));b.append(f);
@@ -158,7 +164,7 @@ function detail(){const [type,...rest]=state.record.split(':'),id=rest.join(':')
  const d=$('#detail');if(!d.open)d.showModal();d.scrollTop=0;try{$('#d-close').focus({focusVisible:false});}catch{$('#d-close').focus();}}
 function closeDetail(){if($('#detail').open)$('#detail').close();state.record='';writeRoute();if(lastFocus?.isConnected)lastFocus.focus();}
 /* load */
-async function get(p){const r=await fetch(p+'?v=notes-v05-20261201',{cache:'no-cache'});if(!r.ok)throw new Error(p+' '+r.status);return r.json();}
+async function get(p){const r=await fetch(p+'?v=ui-v06-20261201',{cache:'no-cache'});if(!r.ok)throw new Error(p+' '+r.status);return r.json();}
 async function load(){try{
  const paths=['catalog/source-cards.json','catalog/references.json','catalog/glossary.json',...Array.from({length:12},(_,i)=>'doors/albaview/sections/'+String(i+1).padStart(2,'0')+'/sources.json')];
  const [cards,refs,gl,...secs]=await Promise.all(paths.map(get));

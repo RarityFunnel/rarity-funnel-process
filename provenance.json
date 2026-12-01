@@ -102,8 +102,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5792,
-      "sha256": "84f39e3d3f9d14553aa145cf90f3ce3c82b9970a05776820fe791cdab1e00046"
+      "bytes": 5902,
+      "sha256": "6d53fe563feb130ab5ad22e595bd34d05fa69d9a245e2c8a6c0ce24c3907b7d1"
     },
     {
       "path": "assets/archive.css",
@@ -152,13 +152,13 @@
     },
     {
       "path": "assets/rf-sources.css",
-      "bytes": 11531,
-      "sha256": "5549a4253e17d4b45a19363c6877f6d9dc43815e5359ab47e5a2327c0140d27f"
+      "bytes": 12217,
+      "sha256": "bd3f496d77985c362414e9b1462fb830a8cc6c5e469cbf3adc871bdbac12eb4f"
     },
     {
       "path": "assets/rf-sources.js",
-      "bytes": 22044,
-      "sha256": "2243bfd587936fbc9423b3cbaa8c1497dacd6d8cf6d5b1212df7431be1f39c93"
+      "bytes": 22759,
+      "sha256": "3fa7f5bab2c5b983c8de92e2e681268ab1c03950601f9ede81b20f73471adf66"
     },
     {
       "path": "catalog/book-experience-crosswalk.json",
@@ -167,8 +167,8 @@
     },
     {
       "path": "catalog/coverage.json",
-      "bytes": 4397,
-      "sha256": "9794ab6083fd700d798bc27459a69321f996fdae2f82c87a092405cf853fc110"
+      "bytes": 4919,
+      "sha256": "b5126c3196d895beb6047980f1278be8a771617bad9852b6981644b831a3e1e5"
     },
     {
       "path": "catalog/glossary.json",
@@ -332,8 +332,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 11268,
-      "sha256": "acc732dc3f6ab0fff954ca9c386b6615ab632779c05b88a9e97fab41975dd0ed"
+      "bytes": 11542,
+      "sha256": "5c51227cab9023e5ed769b9b993faabe5e37590675cebf91738bcef6a24bb0bd"
     },
     {
       "path": "originals/books/2026-11-13/C04_Correspondencia_320_v01.json",
@@ -464,32 +464,39 @@
       "path": "tests/validate_public_extract.py",
       "bytes": 2449,
       "sha256": "71545b844b9c3c2e7d8893f4b215515969b78822966484c5b180833ecc8fa685"
+    },
+    {
+      "path": "process/changes/2026-12-01_viewer-neutral-hierarchy.md",
+      "bytes": 1694,
+      "sha256": "bad4c87d0f6b29894c53679f3c0b896f0fb50fd08396c367081df349e4f7be2c"
+    },
+    {
+      "path": "process/tests/2026-12-01_viewer-neutral-hierarchy.md",
+      "bytes": 1999,
+      "sha256": "46982eae63e031a0e09a3b254a41162d26621ca177612d11b50fe74f2064e8be"
     }
   ],
   "viewer": {
     "name": "RF Source Explorer",
-    "version": "v05",
+    "version": "v06",
     "updated_on": "2026-12-01",
-    "scope": "RESEARCH_NOTES_SEPARATION",
+    "scope": "EXISTING_VIEWER_VISUAL_REFINEMENT",
     "entrypoint": "index.html",
     "hosting": "GitHub Pages; main; /(root)",
-    "deployment_status": "LIVE_VERIFIED",
-    "source_data": "existing canonical archived JSON; explicit record_type wrapper metadata; no second catalog",
-    "canonical_source_data_changed": "record_type metadata only",
+    "deployment_status": "LOCAL_VALIDATION_PASS_PRODUCTION_READBACK_PENDING",
+    "source_data": "existing canonical JSON; no second catalog",
+    "canonical_source_data_changed": false,
     "original_source_wording": "unchanged",
-    "base_commit": "73019a747f2bb45546ae1f42b203ae9b880db4e5",
-    "implementation_record": "process/changes/2026-12-01_research-notes-separation.md",
-    "browser_validation": "process/tests/2026-12-01_research-notes-separation.md",
+    "base_commit": "bce156ac378446512d09c14ac5e120a910c56986",
+    "implementation_record": "process/changes/2026-12-01_viewer-neutral-hierarchy.md",
+    "browser_validation": "process/tests/2026-12-01_viewer-neutral-hierarchy.md",
     "research_cards": 76,
     "author_notes": 4,
     "design_notes": 7,
     "device_notes": 1,
     "public_external_reference_records": 128,
-    "prepared_by": "GitHub Source Guardian",
-    "tested_commit": "6ebe5d3a3e523d47666dd3ed5f7dad7371d7e20f",
-    "deployment_run_id": 46746105603,
-    "verified_on": "2026-12-01",
-    "browser_validation_status": "DESKTOP_AND_LIVE_390x844_RESPONSIVE_VIEWPORT_PASS_PHYSICAL_PHONE_NOT_TESTED"
+    "glossary_terms": 45,
+    "prepared_by": "GitHub Source Guardian"
   },
   "public_reference_additions": [
     {
@@ -626,6 +633,31 @@
       "deployment_run_url": "https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/46732315472",
       "verified_on": "2026-12-01",
       "public_readback": "Five served files returned HTTP 200 and matched the tested commit; production browser and responsive iframe checked."
+    },
+    {
+      "name": "RF Source Explorer",
+      "version": "v05",
+      "updated_on": "2026-12-01",
+      "scope": "RESEARCH_NOTES_SEPARATION",
+      "entrypoint": "index.html",
+      "hosting": "GitHub Pages; main; /(root)",
+      "deployment_status": "LIVE_VERIFIED",
+      "source_data": "existing canonical archived JSON; explicit record_type wrapper metadata; no second catalog",
+      "canonical_source_data_changed": "record_type metadata only",
+      "original_source_wording": "unchanged",
+      "base_commit": "73019a747f2bb45546ae1f42b203ae9b880db4e5",
+      "implementation_record": "process/changes/2026-12-01_research-notes-separation.md",
+      "browser_validation": "process/tests/2026-12-01_research-notes-separation.md",
+      "research_cards": 76,
+      "author_notes": 4,
+      "design_notes": 7,
+      "device_notes": 1,
+      "public_external_reference_records": 128,
+      "prepared_by": "GitHub Source Guardian",
+      "tested_commit": "6ebe5d3a3e523d47666dd3ed5f7dad7371d7e20f",
+      "deployment_run_id": 46746105603,
+      "verified_on": "2026-12-01",
+      "browser_validation_status": "DESKTOP_AND_LIVE_390x844_RESPONSIVE_VIEWPORT_PASS_PHYSICAL_PHONE_NOT_TESTED"
     }
   ],
   "withdrawals": [
