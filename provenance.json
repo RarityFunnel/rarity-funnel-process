@@ -152,13 +152,13 @@
     },
     {
       "path": "assets/rf-sources.css",
-      "bytes": 12945,
-      "sha256": "e2ccbb48e62df4aab3b81c6fe717f4d8dbf5163474bb5b0f592d4be5204d4f25"
+      "bytes": 17615,
+      "sha256": "0845711f448c166d724a36284c3f62a49a575b0f32ff38f2c89522ebacedc14c"
     },
     {
       "path": "assets/rf-sources.js",
-      "bytes": 22759,
-      "sha256": "a3b2ac5224f7092a1775f7cac8b7e54ab5122e4f22c5c816dc8cdd5fac283a74"
+      "bytes": 26458,
+      "sha256": "c0093eb82b0a5c980b8aaf82d056d5144ea54937a60d92b0dff9fff89b4ae789"
     },
     {
       "path": "catalog/book-experience-crosswalk.json",
@@ -332,8 +332,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 11784,
-      "sha256": "e1582a677f46e59f6bd4101a66f97de527ad94dc0ed8a14106efeac000a74253"
+      "bytes": 12981,
+      "sha256": "2f7ca23b437da43de194b1e4165d1e35f952838292b1f19851a5c16abc4120f9"
     },
     {
       "path": "originals/books/2026-11-13/C04_Correspondencia_320_v01.json",
@@ -484,35 +484,42 @@
       "path": "process/tests/2026-12-01_rf-type-and-palette.md",
       "bytes": 2003,
       "sha256": "e8f5be0bbad13e69e82cb332a052263fd590f23f4d503d37786e3a5755294f5d"
+    },
+    {
+      "path": "process/implementation/2026-12-01_viewer-reading-room.md",
+      "bytes": 1943,
+      "sha256": "19029617cebba181c8183db96ef4f022217f0cbb71edc6e864d70196ff17142e"
+    },
+    {
+      "path": "process/tests/2026-12-01_viewer-reading-room.md",
+      "bytes": 1194,
+      "sha256": "754c6843c9d34d776eaa470039437d335cb1023a51efb5842cb2c01d7d217a30"
     }
   ],
   "viewer": {
     "name": "RF Source Explorer",
-    "version": "v07",
+    "version": "v08",
     "updated_on": "2026-12-01",
-    "scope": "RF_PALETTE_AND_TYPOGRAPHIC_ROLE_CORRECTION",
+    "scope": "READING_ROOM_LAYOUT_CERTAINTY_FIELD_JOURNEY_STATIONS_SIDE_PANEL",
     "entrypoint": "index.html",
     "hosting": "GitHub Pages; main; /(root)",
-    "deployment_status": "LIVE_VERIFIED",
+    "deployment_status": "PUBLISHED_PENDING_PAGES_VERIFICATION",
     "source_data": "existing canonical JSON; no second catalog",
     "canonical_source_data_changed": false,
     "original_source_wording": "unchanged",
-    "base_commit": "0af618149c1725b72f8584cfe529521b8fd3a842",
-    "implementation_record": "process/implementation/2026-12-01_rf-type-and-palette.md",
-    "browser_validation": "process/tests/2026-12-01_rf-type-and-palette.md",
+    "base_commit": "a08ec2608068fd14b5c09a81f7032821997a339f",
+    "implementation_record": "process/implementation/2026-12-01_viewer-reading-room.md",
+    "browser_validation": "process/tests/2026-12-01_viewer-reading-room.md",
     "research_cards": 76,
     "author_notes": 4,
     "design_notes": 7,
     "device_notes": 1,
     "public_external_reference_records": 128,
     "glossary_terms": 45,
-    "prepared_by": "GitHub Source Guardian",
+    "prepared_by": "Claude lane «analista, revisión, análisis, fuentes»",
     "font_deployment_status": "GAP_LICENSED_WOFF2_DELIVERY_ON_AUTHORISED_DOMAIN",
     "font_files_in_public_repository": false,
-    "tested_commit": "d8541ee37c9480de9739ceaa6dd1c10fce6b6274",
-    "deployment_run_id": 46767371857,
-    "verified_on": "2026-12-01",
-    "browser_validation_status": "PASS_WITH_EXPLICIT_FONT_DELIVERY_GAP"
+    "browser_validation_status": "PASS_LOCAL_WITH_FONT_DELIVERY_GAP"
   },
   "public_reference_additions": [
     {
@@ -700,6 +707,34 @@
       "deployment_run_id": 46764609209,
       "verified_on": "2026-12-01",
       "browser_validation_status": "DESKTOP_AND_LIVE_390x844_RESPONSIVE_VIEWPORT_PASS_PHYSICAL_PHONE_NOT_TESTED"
+    },
+    {
+      "name": "RF Source Explorer",
+      "version": "v07",
+      "updated_on": "2026-12-01",
+      "scope": "RF_PALETTE_AND_TYPOGRAPHIC_ROLE_CORRECTION",
+      "entrypoint": "index.html",
+      "hosting": "GitHub Pages; main; /(root)",
+      "deployment_status": "LIVE_VERIFIED",
+      "source_data": "existing canonical JSON; no second catalog",
+      "canonical_source_data_changed": false,
+      "original_source_wording": "unchanged",
+      "base_commit": "0af618149c1725b72f8584cfe529521b8fd3a842",
+      "implementation_record": "process/implementation/2026-12-01_rf-type-and-palette.md",
+      "browser_validation": "process/tests/2026-12-01_rf-type-and-palette.md",
+      "research_cards": 76,
+      "author_notes": 4,
+      "design_notes": 7,
+      "device_notes": 1,
+      "public_external_reference_records": 128,
+      "glossary_terms": 45,
+      "prepared_by": "GitHub Source Guardian",
+      "font_deployment_status": "GAP_LICENSED_WOFF2_DELIVERY_ON_AUTHORISED_DOMAIN",
+      "font_files_in_public_repository": false,
+      "tested_commit": "d8541ee37c9480de9739ceaa6dd1c10fce6b6274",
+      "deployment_run_id": 46767371857,
+      "verified_on": "2026-12-01",
+      "browser_validation_status": "PASS_WITH_EXPLICIT_FONT_DELIVERY_GAP"
     }
   ],
   "withdrawals": [
