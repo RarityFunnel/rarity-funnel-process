@@ -6,12 +6,12 @@ import {RECORD_TYPES, recordType, isResearch, partitionRecords, linkedRecords} f
 const REPO='https://github.com/RarityFunnel/rarity-funnel-process';
 const DOORS={albaview:'AlbaView','lineage-moment':'LineageMoment','present-front':'PresentFront','sanity-portrait':'Sanity Portrait'};
 const DOOR_N={albaview:1,'lineage-moment':2,'present-front':3,'sanity-portrait':4};
-const TABS=['sources','notes','glossary','reading','updates'];
+const TABS=['home','sources','notes','glossary','reading','updates'];
 const ALIASES={explore:'sources',findings:'sources',checks:'sources',crosswalk:'sources',verification:'sources',methodology:'reading',history:'updates'};
 const CLASSES=[['sabemos','Sabemos','Está medido.'],['inferimos','Inferimos','Se deduce de un modelo o de un cálculo.'],['no-sabemos','No sabemos','Es una pregunta abierta.']];
 const UNCLASSIFIED=['unclassified','Sin clase','La ficha no tiene una clase registrada.'];
 const ORDER={sabemos:0,inferimos:1,'no-sabemos':2,unclassified:3};
-const state={door:'albaview',section:'all',tab:'sources',cat:'cards',cls:'all',q:'',nq:'',noteType:'all',limit:30,noteLimit:30,record:''};
+const state={door:'albaview',section:'all',tab:'home',cat:'cards',cls:'all',q:'',nq:'',noteType:'all',limit:30,noteLimit:30,record:''};
 let data=null,lastFocus=null;
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const el=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!==undefined)n.textContent=String(x);return n;};
@@ -39,13 +39,13 @@ setTheme(document.documentElement.dataset.theme==='light'?'light':'dark',false);
 function readRoute(){const p=new URLSearchParams(location.hash.slice(1));
  state.door=Object.hasOwn(DOORS,p.get('door'))?p.get('door'):'albaview';
  state.section=/^(0[1-9]|1[0-2]|unassigned)$/.test(p.get('section')||'')?p.get('section'):'all';
- const t=ALIASES[p.get('tab')]||p.get('tab');state.tab=TABS.includes(t)?t:'sources';
+ const t=ALIASES[p.get('tab')]||p.get('tab');state.tab=TABS.includes(t)?t:(p.has('door')||p.has('record')||p.has('sid')?'sources':'home');
  state.cat=p.get('catalog')==='references'?'refs':'cards';
  state.cls=[...CLASSES,UNCLASSIFIED].some(c=>c[0]===p.get('class'))?p.get('class'):'all';
  state.q=(p.get('q')||'').slice(0,200);state.nq=(p.get('nq')||'').slice(0,200);
  state.noteType=Object.hasOwn(RECORD_TYPES,p.get('note-type'))&&p.get('note-type')!=='research_card'?p.get('note-type'):'all';
  let r=p.get('record')||p.get('sid')||'';if(r&&!r.includes(':'))r='source:'+r;state.record=r;}
-function writeRoute(){const p=new URLSearchParams({door:state.door,tab:state.tab});
+function writeRoute(){if(state.tab==='home'&&!state.record){history.replaceState(null,'',location.pathname+location.search);return;}const p=new URLSearchParams({door:state.door,tab:state.tab});
  if(state.section!=='all')p.set('section',state.section);if(state.cat==='refs')p.set('catalog','references');
  if(state.cls!=='all')p.set('class',state.cls);if(state.q)p.set('q',state.q);if(state.record)p.set('record',state.record);
  if(state.nq)p.set('nq',state.nq);if(state.noteType!=='all')p.set('note-type',state.noteType);
@@ -73,7 +73,9 @@ function tabs(){TABS.forEach(n=>{const on=state.tab===n,b=$('#tab-'+n);b.setAttr
  if(slot&&j.parentNode!==slot)slot.append(j);j.hidden=!slot;}
 
 /* render: doors + journey stations */
-function doors(){$$('[data-door]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.door===state.door)));}
+function doors(){$$('[data-open-door]').forEach(b=>b.addEventListener('click',()=>{change({door:b.dataset.openDoor,section:'all',tab:'sources'});window.scrollTo(0,0);}));
+$$('[data-goto]').forEach(b=>b.addEventListener('click',()=>{change({tab:b.dataset.goto});window.scrollTo(0,0);}));
+$$('[data-door]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.door===state.door)));}
 function journey(){const box=$('#stations'),cur=$('#station-current');box.replaceChildren();cur.replaceChildren();
  const pub=state.door==='albaview';$('#journey-body').hidden=!pub;if(!pub)return;
  const notes=state.tab==='notes',pool=notes?[...data.notes,...data.unassigned]:data.research;
@@ -114,6 +116,12 @@ function certainty(){const box=$('#certainty');box.replaceChildren();
  const sum=el('p','field-sum');sum.append(el('b','',open),document.createTextNode(' of '+tot+' research cards'+(state.section==='all'?'':' in this section')+' are inferred or remain open; '),el('b','',n.sabemos),document.createTextNode(' are measured.'));
  box.append(sum);
  const un=pool.length-tot;if(un)box.append(el('p','note',un+' research cards have no recorded class.'));}
+
+/* render: overview */
+function home(){const all=data.research,box=$('#home-field');box.replaceChildren();
+ CLASSES.forEach(([id])=>all.filter(x=>x.card.clase===id).forEach(()=>box.append(el('i','d '+id))));
+ const c=$('#home-cert');c.replaceChildren();CLASSES.forEach(([id,name])=>{const s=el('span');s.lang='es';s.append(mark(id),el('b','',all.filter(x=>x.card.clase===id).length),document.createTextNode(' '+name));c.append(s);});
+ $('#home-stats').textContent=all.length+' research cards · '+data.refs.length+' reference records · '+data.sections.length+' sections';}
 
 /* render: class + catalog controls */
 function classes(){const box=$('#classes');box.replaceChildren();const pool=data.research.filter(inSection);
@@ -164,7 +172,7 @@ function notes(){const pool=[...data.notes,...data.unassigned].filter(inSection)
 function markOpen(){$$('.row').forEach(r=>r.classList.toggle('is-open',r.dataset.record===state.record));}
 function render(){if(data&&state.record.startsWith('source:')){const c=data.cards.find(x=>x.source_card_id===state.record.slice(7));if(c&&!isResearch(c)&&state.tab!=='notes'){state.tab='notes';writeRoute();}}
  tabs();doors();if(!data)return;
- journey();classes();certainty();notes();
+ journey();classes();certainty();notes();home();
  const pub=state.door==='albaview';
  $('#kicker').textContent='Door '+DOOR_N[state.door]+' of 4';
  $('#title').textContent=DOORS[state.door];
@@ -173,7 +181,7 @@ function render(){if(data&&state.record.startsWith('source:')){const c=data.card
  if(!pub){const e=el('div','empty');e.append(el('h2','',DOORS[state.door]+' is in preparation'),el('p','','Its sources will be published here when the door opens.'));$('#unpublished').replaceChildren(e);}
  else results();
  $('#q').value=state.q;$('#cat-cards').setAttribute('aria-pressed',String(state.cat==='cards'));$('#cat-refs').setAttribute('aria-pressed',String(state.cat==='refs'));
- document.title=(state.tab==='sources'?DOORS[state.door]+' · ':'')+'Sources · Rarity Funnel';
+ document.title=state.tab==='home'?'Rarity Funnel · Sources':(state.tab==='sources'?DOORS[state.door]+' · ':'')+'Sources · Rarity Funnel';
  if(state.record)detail();else if($('#detail').open)$('#detail').close();}
 
 /* glossary and reading */

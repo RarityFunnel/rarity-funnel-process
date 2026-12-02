@@ -152,13 +152,13 @@
     },
     {
       "path": "assets/rf-sources.css",
-      "bytes": 17615,
-      "sha256": "0845711f448c166d724a36284c3f62a49a575b0f32ff38f2c89522ebacedc14c"
+      "bytes": 20965,
+      "sha256": "a330fe79382d272e03bcaa0a7fbdeef71aeff38827d8e6f1785f60f8a4abfde6"
     },
     {
       "path": "assets/rf-sources.js",
-      "bytes": 26458,
-      "sha256": "c0093eb82b0a5c980b8aaf82d056d5144ea54937a60d92b0dff9fff89b4ae789"
+      "bytes": 27524,
+      "sha256": "f38d7c4c38eb368d26c4042ad7a338a0efcf18876ff4e75951e8e4d2cabc69b5"
     },
     {
       "path": "catalog/book-experience-crosswalk.json",
@@ -332,8 +332,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 12981,
-      "sha256": "2f7ca23b437da43de194b1e4165d1e35f952838292b1f19851a5c16abc4120f9"
+      "bytes": 16642,
+      "sha256": "32f243384730eab42b3fd39b64b0bc50222a39400afa427c3b38a54adae267b1"
     },
     {
       "path": "originals/books/2026-11-13/C04_Correspondencia_320_v01.json",
@@ -487,20 +487,20 @@
     },
     {
       "path": "process/implementation/2026-12-01_viewer-reading-room.md",
-      "bytes": 1943,
-      "sha256": "19029617cebba181c8183db96ef4f022217f0cbb71edc6e864d70196ff17142e"
+      "bytes": 3145,
+      "sha256": "80254cc94624f563f13db4a69537bba6d1599024583d9bb19b0af83afa36b554"
     },
     {
       "path": "process/tests/2026-12-01_viewer-reading-room.md",
-      "bytes": 1194,
-      "sha256": "754c6843c9d34d776eaa470039437d335cb1023a51efb5842cb2c01d7d217a30"
+      "bytes": 1530,
+      "sha256": "5eeae7cc625dfc57fe37142b35e02d1d4ec56c590add512cf5ca032fc9b6a987"
     }
   ],
   "viewer": {
     "name": "RF Source Explorer",
     "version": "v08",
     "updated_on": "2026-12-01",
-    "scope": "READING_ROOM_LAYOUT_CERTAINTY_FIELD_JOURNEY_STATIONS_SIDE_PANEL",
+    "scope": "READING_ROOM_LAYOUT_CERTAINTY_FIELD_JOURNEY_STATIONS_SIDE_PANEL_AND_OVERVIEW_ARRIVAL",
     "entrypoint": "index.html",
     "hosting": "GitHub Pages; main; /(root)",
     "deployment_status": "PUBLISHED_PENDING_PAGES_VERIFICATION",

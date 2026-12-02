@@ -16,7 +16,7 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
-  <a class="brand" href="#door=albaview&amp;tab=sources" aria-label="Rarity Funnel sources, home">
+  <a class="brand" href="#tab=home" aria-label="Rarity Funnel sources, overview">
     <img class="appicon on-dark" src="assets/icon/rf-app-icon-dark-192.png" width="36" height="36" alt=""><img class="appicon on-light" src="assets/icon/rf-app-icon-light-192.png" width="36" height="36" alt="">
     <span class="brand-text"><strong>Rarity Funnel</strong><span class="brand-sep" aria-hidden="true">/</span><span>Sources</span></span>
   </a>
@@ -26,7 +26,8 @@
   </div>
 </header>
 <nav class="tabs" role="tablist" aria-label="Views">
-  <button id="tab-sources" data-tab="sources" role="tab" type="button" aria-selected="true" aria-controls="panel-sources">Sources</button>
+  <button id="tab-home" data-tab="home" role="tab" type="button" aria-selected="false" aria-controls="panel-home" tabindex="-1">Overview</button>
+  <button id="tab-sources" data-tab="sources" role="tab" type="button" aria-selected="false" aria-controls="panel-sources" tabindex="-1">Sources</button>
   <button id="tab-notes" data-tab="notes" role="tab" type="button" aria-selected="false" aria-controls="panel-notes" tabindex="-1">Notes</button>
   <button id="tab-glossary" data-tab="glossary" role="tab" type="button" aria-selected="false" aria-controls="panel-glossary" tabindex="-1" lang="es">Glosario</button>
   <button id="tab-reading" data-tab="reading" role="tab" type="button" aria-selected="false" aria-controls="panel-reading" tabindex="-1">How to read</button>
@@ -47,7 +48,26 @@
     </div>
   </div>
   <main id="main" tabindex="-1">
-    <section id="panel-sources" role="tabpanel" aria-labelledby="tab-sources">
+    <section id="panel-home" role="tabpanel" aria-labelledby="tab-home">
+      <div class="intro">
+        <img class="hero-icon on-dark" src="assets/icon/rf-app-icon-dark-192.png" width="72" height="72" alt=""><img class="hero-icon on-light" src="assets/icon/rf-app-icon-light-192.png" width="72" height="72" alt="">
+        <p class="label">Sources and method</p>
+        <h1>Rarity Funnel</h1>
+        <p class="tagline">An immersive dimension of The Invisible Line</p>
+        <p class="about">Rarity Funnel is an immersive digital experience that places a single life within deep time. Four doors open in order, from the vastest scales to one concrete life. This archive holds the sources behind each door: what every card supports, the works it cites, and where its limits are.</p>
+      </div>
+      <div class="band" role="note"><span class="band-marks" aria-hidden="true"><span class="mk sabemos"></span><span class="mk inferimos"></span><span class="mk no-sabemos"></span></span><p><b>Every door separates what we know, what we can infer and what remains open.</b> <span lang="es">Sabemos</span>: it is measured. <span lang="es">Inferimos</span>: it follows from a model or a calculation. <span lang="es">No sabemos</span>: it is an open question.</p></div>
+      <p class="src-line">Reviewed every year and open to corrections · <a class="link" href="https://github.com/RarityFunnel/rarity-funnel-process" target="_blank" rel="noopener noreferrer">Archive and change log on GitHub ↗</a> · <a class="link" href="https://rarityfunnel.com" target="_blank" rel="noopener noreferrer">The experience ↗</a></p>
+      <p class="label doors-label">The four doors</p>
+      <ol class="door-grid">
+        <li class="door open"><button type="button" data-open-door="albaview"><span class="dn">01</span><span class="dt">AlbaView</span><span class="dd">The history of the universe, from the first instant to today.</span><span id="home-field" class="mini" aria-hidden="true"></span><span id="home-cert" class="dc"></span><span id="home-stats" class="ds"></span><span class="go">Open the sources <span aria-hidden="true">→</span></span></button></li>
+        <li class="door"><div><span class="dn">02</span><span class="dt">LineageMoment</span><span class="dd">The continuity of life, and what passes between generations.</span><span class="soon">In preparation</span></div></li>
+        <li class="door"><div><span class="dn">03</span><span class="dt">PresentFront</span><span class="dd">Where we stand in the present, and the futures it opens.</span><span class="soon">In preparation</span></div></li>
+        <li class="door"><div><span class="dn">04</span><span class="dt">SanityPortrait</span><span class="dd">Being someone: consciousness, identity and sanity.</span><span class="soon">In preparation</span></div></li>
+      </ol>
+      <nav class="home-links" aria-label="Also in this archive"><button type="button" data-goto="reading"><span class="label">Method</span>How to read this archive</button><button type="button" data-goto="glossary"><span class="label">Terms</span><span lang="es">Glosario</span></button><button type="button" data-goto="updates"><span class="label">Changes</span>Updates</button></nav>
+    </section>
+    <section id="panel-sources" role="tabpanel" aria-labelledby="tab-sources" hidden>
       <div class="hero">
         <div class="hero-text">
           <p id="kicker" class="label">Door 1 of 4</p>
@@ -99,6 +119,7 @@
     <section id="panel-updates" role="tabpanel" aria-labelledby="tab-updates" hidden>
       <div class="head"><p class="label">Changes</p><h1>Updates</h1><p class="lede">Rarity Funnel is reviewed every year and is open to corrections. Every change is recorded on GitHub.</p></div>
       <ol class="log">
+        <li><time datetime="2026-12-01">1 Dec 2026</time><div><h2>An overview to arrive at</h2><p>The archive now opens on an overview: what Rarity Funnel is, how certainty is marked, and the four doors. Links to cards and sections still open directly.</p></div></li>
         <li><time datetime="2026-12-01">1 Dec 2026</time><div><h2>A reading room for the sources</h2><p>Certainty is shown as a field of points, one per research card. The twelve sections become stations along the journey, cards read as an index, and each card opens in a side panel with previous and next.</p></div></li>
         <li><time datetime="2026-12-01">1 Dec 2026</time><div><h2>RF colour accents and lighter typography</h2><p>The pale yellow and lilac accents are consistent in light and dark modes. Titles and labels use lighter weights.</p></div></li>
         <li><time datetime="2026-12-01">1 Dec 2026</time><div><h2>Clearer reading and class filters</h2><p>Neutral backgrounds, larger card text and a selectable class-distribution bar. The source catalog and separate Notes view are unchanged.</p></div></li>

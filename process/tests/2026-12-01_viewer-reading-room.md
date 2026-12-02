@@ -11,3 +11,9 @@ Date: 1 December 2026 (Panama). Local Chromium (Playwright, google-chrome) again
 - Desktop 1440 × 900 dark and light; 390 × 844 at 2× with scroll width 390 (no horizontal overflow). Responsive check, not a physical phone or Safari test.
 - Fallback fonts only; licensed RF fonts not loaded (gap unchanged).
 - `tests/validate_archive.py`, `tests/validate_public_extract.py` and the catalog-model tests pass.
+
+## Addendum · overview screen
+
+- Root URL opens Overview; «Open the sources» opens AlbaView with 76 research cards; the brand returns to Overview.
+- Legacy link `#door=albaview&section=04` opens Sources directly (29 research cards · First Matter).
+- 1440 × 900 dark and light; 390 × 844 at 2×, scroll width 390. No page errors.
