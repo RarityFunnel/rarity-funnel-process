@@ -7,9 +7,12 @@ David wanted the archive at a short `.github.io` address (1 Dec 2026, 19:43). Gi
 
 Consequence recorded: the repository is not named «sources» (David's wish of 30 Nov 2026 remains open; it would need a second repository).
 
-## Changes
-- Repository `RarityFunnel/rarity-funnel-process` (id 1457863516) renamed to `RarityFunnel/rarityfunnel.github.io`. GitHub forwards the old repository URLs.
+## Status · 2 Dec 2026
+PREPARED, RENAME PENDING. The rename request from this session was refused by the GitHub connection («Repository settings writes are not permitted through this proxy», HTTP 403). The rename must be done by David in GitHub: Settings → General → Repository name → `rarityfunnel.github.io`. Live links were returned to the current name; GitHub forwards the old repository URLs after a rename, so they keep working either way.
+
+## Changes prepared (take effect when the repository is renamed)
+- Repository `RarityFunnel/rarity-funnel-process` (id 1457863516) to be renamed `RarityFunnel/rarityfunnel.github.io` (pending, David).
 - GitHub Pages: same source (`main`, root); the archive is served at `https://rarityfunnel.github.io/`.
 - `rarity-funnel-process/index.html`: forwarding page so `https://rarityfunnel.github.io/rarity-funnel-process/` (and its `#…` links) opens the archive at the new address.
-- Live links updated in `index.html`, `assets/rf-sources.js` and `README.md`. Historical process records keep the old address as written at the time.
+- Live links: unchanged for now (GitHub forwards repository URLs after a rename). README address to be updated after the rename is confirmed. Historical process records keep the old address as written at the time.
 - Not changed here: the link in the immersive website footer (separate repository, lane «RF Navegación y Home»), which should point to `https://rarityfunnel.github.io/`.
