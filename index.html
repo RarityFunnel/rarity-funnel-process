@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark light">
-<meta name="description" content="The sources behind Rarity Funnel, an immersive dimension of The Invisible Line. Source cards, references and limits, by door and journey section.">
-<title>Sources · Rarity Funnel</title>
+<meta name="description" content="Source archive of Rarity Funnel, an immersive dimension of The Invisible Line. Research cards, cited works and their limits, by door and section.">
+<title>Source archive · Rarity Funnel</title>
 <link rel="icon" type="image/png" sizes="64x64" href="assets/icon/rf-app-icon-dark-64-rounded.png">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/icon/rf-app-icon-dark-32-rounded.png">
 <link rel="apple-touch-icon" href="assets/icon/rf-app-icon-dark-180.png">
 <script>try{var t=localStorage.getItem('rf-sources-theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
-<link rel="stylesheet" href="assets/rf-sources.css?v=ui-v08-20261201">
-<script type="module" src="assets/rf-sources.js?v=ui-v08-20261201"></script>
+<link rel="stylesheet" href="assets/rf-sources.css?v=ui-v10-20261201">
+<script type="module" src="assets/rf-sources.js?v=ui-v10-20261201"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
-  <a class="brand" href="#tab=home" aria-label="Rarity Funnel sources, overview">
-    <img class="appicon on-dark" src="assets/icon/rf-app-icon-dark-192.png" width="36" height="36" alt=""><img class="appicon on-light" src="assets/icon/rf-app-icon-light-192.png" width="36" height="36" alt="">
-    <span class="brand-text"><strong>Rarity Funnel</strong><span class="brand-sep" aria-hidden="true">/</span><span>Sources</span></span>
+  <a class="brand" href="#tab=home" aria-label="Rarity Funnel source archive, overview">
+    <img class="appicon on-dark" src="assets/icon/rf-app-icon-dark-192.png" width="28" height="28" alt=""><img class="appicon on-light" src="assets/icon/rf-app-icon-light-192.png" width="28" height="28" alt="">
+    <span class="brand-text"><strong>Rarity Funnel</strong><span class="brand-sep" aria-hidden="true">·</span><span>Source archive</span></span>
   </a>
   <div class="top-actions">
     <button id="theme" class="btn ghost" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 4.5a7.5 7.5 0 0 1 0 15z" fill="currentColor"/></svg><span id="theme-label">Light</span></button>
@@ -26,113 +26,115 @@
   </div>
 </header>
 <nav class="tabs" role="tablist" aria-label="Views">
-  <button id="tab-home" data-tab="home" role="tab" type="button" aria-selected="false" aria-controls="panel-home" tabindex="-1">Overview</button>
+  <button id="tab-home" data-tab="home" role="tab" type="button" aria-selected="true" aria-controls="panel-home">Overview</button>
   <button id="tab-sources" data-tab="sources" role="tab" type="button" aria-selected="false" aria-controls="panel-sources" tabindex="-1">Sources</button>
   <button id="tab-notes" data-tab="notes" role="tab" type="button" aria-selected="false" aria-controls="panel-notes" tabindex="-1">Notes</button>
-  <button id="tab-glossary" data-tab="glossary" role="tab" type="button" aria-selected="false" aria-controls="panel-glossary" tabindex="-1" lang="es">Glosario</button>
+  <button id="tab-glossary" data-tab="glossary" role="tab" type="button" aria-selected="false" aria-controls="panel-glossary" tabindex="-1">Glossary</button>
   <button id="tab-reading" data-tab="reading" role="tab" type="button" aria-selected="false" aria-controls="panel-reading" tabindex="-1">How to read</button>
   <button id="tab-updates" data-tab="updates" role="tab" type="button" aria-selected="false" aria-controls="panel-updates" tabindex="-1">Updates</button>
 </nav>
-<div class="wrap">
-  <div id="journey" class="journey" aria-label="Doors and journey sections">
-    <div class="doors" role="group" aria-label="Doors">
-      <button type="button" data-door="albaview" aria-pressed="true"><b>1</b>AlbaView<span id="door-count" class="num"></span></button>
-      <button type="button" data-door="lineage-moment" aria-pressed="false"><b>2</b>LineageMoment<span class="soon">soon</span></button>
-      <button type="button" data-door="present-front" aria-pressed="false"><b>3</b>PresentFront<span class="soon">soon</span></button>
-      <button type="button" data-door="sanity-portrait" aria-pressed="false"><b>4</b>Sanity Portrait<span class="soon">soon</span></button>
+<main id="main" class="wrap" tabindex="-1">
+
+  <section id="panel-home" role="tabpanel" aria-labelledby="tab-home">
+    <div class="head">
+      <h1>Source archive</h1>
+      <p class="lede">Rarity Funnel is an immersive dimension of The Invisible Line, in four doors. This archive lists the sources behind each door: every research card, the works it cites, and its limits.</p>
     </div>
-    <div id="journey-body">
-      <p class="label">The journey · twelve sections</p>
-      <nav id="stations" class="stations" aria-label="Journey sections"><p class="muted">Loading…</p></nav>
-      <p id="station-current" class="station-current" aria-live="polite"></p>
+    <h2 class="h">Doors</h2>
+    <div class="table-wrap">
+      <table class="doors-table">
+        <thead><tr><th scope="col">Door</th><th scope="col">Status</th><th scope="col" class="n">Research cards</th><th scope="col" class="n"><span class="mk sabemos" aria-hidden="true"></span>We know</th><th scope="col" class="n"><span class="mk inferimos" aria-hidden="true"></span>We infer</th><th scope="col" class="n"><span class="mk no-sabemos" aria-hidden="true"></span>We don't know</th><th scope="col" class="n">Cited works</th></tr></thead>
+        <tbody>
+          <tr class="live" data-open-door="albaview" tabindex="0"><th scope="row"><span class="num">1</span> AlbaView</th><td>Published</td><td class="n" id="hd-cards">—</td><td class="n" id="hd-k">—</td><td class="n" id="hd-i">—</td><td class="n" id="hd-u">—</td><td class="n" id="hd-refs">—</td></tr>
+          <tr><th scope="row"><span class="num">2</span> LineageMoment</th><td class="dim">In preparation</td><td class="n dim">—</td><td class="n dim">—</td><td class="n dim">—</td><td class="n dim">—</td><td class="n dim">—</td></tr>
+          <tr><th scope="row"><span class="num">3</span> PresentFront</th><td class="dim">In preparation</td><td class="n dim">—</td><td class="n dim">—</td><td class="n dim">—</td><td class="n dim">—</td><td class="n dim">—</td></tr>
+          <tr><th scope="row"><span class="num">4</span> SanityPortrait</th><td class="dim">In preparation</td><td class="n dim">—</td><td class="n dim">—</td><td class="n dim">—</td><td class="n dim">—</td><td class="n dim">—</td></tr>
+        </tbody>
+      </table>
     </div>
-  </div>
-  <main id="main" tabindex="-1">
-    <section id="panel-home" role="tabpanel" aria-labelledby="tab-home">
-      <div class="intro">
-        <img class="hero-icon on-dark" src="assets/icon/rf-app-icon-dark-192.png" width="72" height="72" alt=""><img class="hero-icon on-light" src="assets/icon/rf-app-icon-light-192.png" width="72" height="72" alt="">
-        <p class="label">Sources and method</p>
-        <h1>Rarity Funnel</h1>
-        <p class="tagline">An immersive dimension of The Invisible Line</p>
-        <p class="about">Rarity Funnel is an immersive digital experience that places a single life within deep time. Four doors open in order, from the vastest scales to one concrete life. This archive holds the sources behind each door: what every card supports, the works it cites, and where its limits are.</p>
+    <p class="actions"><button class="btn primary" type="button" data-open-door="albaview">Browse AlbaView sources <span aria-hidden="true">→</span></button></p>
+    <h2 class="h">How certainty is recorded</h2>
+    <dl class="defs" id="class-defs"></dl>
+    <p class="note">Each research card has one class. Author, design and device notes are kept apart and have no class. A card can cite several works, and a work can be cited by several cards, so the counts are never added together.</p>
+    <p class="note">Reviewed every year and open to corrections. Every change is recorded on <a class="link" href="https://github.com/RarityFunnel/rarity-funnel-process/commits/main/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>.</p>
+  </section>
+
+  <section id="panel-sources" role="tabpanel" aria-labelledby="tab-sources" hidden>
+    <div class="head">
+      <div class="doorbar" role="group" aria-label="Door">
+        <button type="button" data-door="albaview" aria-pressed="true">1 AlbaView</button>
+        <button type="button" data-door="lineage-moment" aria-pressed="false">2 LineageMoment</button>
+        <button type="button" data-door="present-front" aria-pressed="false">3 PresentFront</button>
+        <button type="button" data-door="sanity-portrait" aria-pressed="false">4 SanityPortrait</button>
       </div>
-      <div class="band" role="note"><span class="band-marks" aria-hidden="true"><span class="mk sabemos"></span><span class="mk inferimos"></span><span class="mk no-sabemos"></span></span><p><b>Every door separates what we know, what we can infer and what remains open.</b> <span lang="es">Sabemos</span>: it is measured. <span lang="es">Inferimos</span>: it follows from a model or a calculation. <span lang="es">No sabemos</span>: it is an open question.</p></div>
-      <p class="src-line">Reviewed every year and open to corrections · <a class="link" href="https://github.com/RarityFunnel/rarity-funnel-process" target="_blank" rel="noopener noreferrer">Archive and change log on GitHub ↗</a> · <a class="link" href="https://rarityfunnel.com" target="_blank" rel="noopener noreferrer">The experience ↗</a></p>
-      <p class="label doors-label">The four doors</p>
-      <ol class="door-grid">
-        <li class="door open"><button type="button" data-open-door="albaview"><span class="dn">01</span><span class="dt">AlbaView</span><span class="dd">The history of the universe, from the first instant to today.</span><span id="home-field" class="mini" aria-hidden="true"></span><span id="home-cert" class="dc"></span><span id="home-stats" class="ds"></span><span class="go">Open the sources <span aria-hidden="true">→</span></span></button></li>
-        <li class="door"><div><span class="dn">02</span><span class="dt">LineageMoment</span><span class="dd">The continuity of life, and what passes between generations.</span><span class="soon">In preparation</span></div></li>
-        <li class="door"><div><span class="dn">03</span><span class="dt">PresentFront</span><span class="dd">Where we stand in the present, and the futures it opens.</span><span class="soon">In preparation</span></div></li>
-        <li class="door"><div><span class="dn">04</span><span class="dt">SanityPortrait</span><span class="dd">Being someone: consciousness, identity and sanity.</span><span class="soon">In preparation</span></div></li>
-      </ol>
-      <nav class="home-links" aria-label="Also in this archive"><button type="button" data-goto="reading"><span class="label">Method</span>How to read this archive</button><button type="button" data-goto="glossary"><span class="label">Terms</span><span lang="es">Glosario</span></button><button type="button" data-goto="updates"><span class="label">Changes</span>Updates</button></nav>
-    </section>
-    <section id="panel-sources" role="tabpanel" aria-labelledby="tab-sources" hidden>
-      <div class="hero">
-        <div class="hero-text">
-          <p id="kicker" class="label">Door 1 of 4</p>
-          <h1 id="title">AlbaView</h1>
-          <p id="lede" class="lede">The sources behind the journey: what each one supports, and where its limits are.</p>
-          <p id="counts" class="counts"></p>
+      <h1 id="title">AlbaView</h1>
+      <p id="summary" class="summary" aria-live="polite"></p>
+      <div id="bar" class="bar" aria-hidden="true"></div>
+    </div>
+    <div id="published" class="layout">
+      <aside class="toc" aria-label="Sections">
+        <p class="label">Sections</p>
+        <label class="sr" for="section-select">Section</label>
+        <select id="section-select" class="section-select"></select>
+        <nav id="sections"></nav>
+      </aside>
+      <div class="results">
+        <div class="filters">
+          <div class="seg" role="group" aria-label="Show"><button id="cat-cards" type="button" aria-pressed="true">Research cards</button><button id="cat-refs" type="button" aria-pressed="false">Cited works</button></div>
+          <div id="classes" class="seg" role="group" aria-label="Class"></div>
+          <label class="search"><span class="sr">Search</span><input id="q" type="search" placeholder="Search title, author, idea or DOI" autocomplete="off"></label>
         </div>
-        <div id="certainty" class="certainty" aria-label="Certainty of the research cards"></div>
-      </div>
-      <div class="journey-slot"></div>
-      <div id="published">
-        <div class="controls">
-          <div class="seg" role="group" aria-label="Catalog"><button id="cat-cards" type="button" aria-pressed="true">Research cards</button><button id="cat-refs" type="button" aria-pressed="false">References</button></div>
-          <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></svg><span class="sr">Search</span><input id="q" type="search" placeholder="Search a title, author, idea or DOI" autocomplete="off"></label>
-        </div>
-        <div id="classes" class="chips" role="group" aria-label="Certainty"></div>
         <p id="result" class="result" role="status" aria-live="polite"></p>
-        <div id="grid" class="index" aria-busy="true"></div>
+        <div class="table-wrap"><table class="list" id="list"><thead id="list-head"></thead><tbody id="grid" aria-busy="true"></tbody></table></div>
         <div class="more"><button id="more" class="btn" type="button" hidden>Show more</button></div>
-        <p class="note">Research cards describe claims; reference records identify cited works. The two are counted separately. Author, design and device notes are kept in Notes.</p>
+        <p class="note">Card texts and citations are shown in their original language (Spanish). English versions are in preparation.</p>
       </div>
-      <div id="unpublished" hidden></div>
-    </section>
-<section id="panel-notes" role="tabpanel" aria-labelledby="tab-notes" hidden>
-      <div class="head"><p class="label">Door 1 · AlbaView</p><h1 id="notes-title">Author &amp; design notes</h1><p class="lede">The author's voice, visual choices and device explanations, kept apart from research evidence.</p><p id="notes-counts" class="counts"></p></div>
-      <div class="journey-slot"></div>
-      <div id="notes-controls" class="controls"><div id="note-types" class="chips" role="group" aria-label="Note type"></div><label id="notes-search" class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></svg><span class="sr">Search notes</span><input id="nq" type="search" placeholder="Search notes" autocomplete="off"></label></div>
-      <p id="notes-result" class="result" role="status" aria-live="polite"></p>
-      <div id="notes-grid" class="index"></div>
-      <div class="more"><button id="notes-more" class="btn" type="button" hidden>Show more notes</button></div>
-      <p class="note">These notes are excluded from research-card totals and certainty statistics. Any external works they cite remain identifiable as references.</p>
-    </section>
-    <section id="panel-glossary" role="tabpanel" aria-labelledby="tab-glossary" hidden>
-      <div class="head"><p class="label">Terms</p><h1 lang="es">Glosario</h1><p class="lede">Terms used along the journey, linked to related research cards or clearly labelled notes.</p><p class="note">Definitions are shown in their original language (Spanish).</p></div>
-      <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></svg><span class="sr">Search the glossary</span><input id="gq" type="search" placeholder="Search a term" autocomplete="off"></label>
-      <p id="glossary-count" class="result" role="status" aria-live="polite" lang="es"></p>
-      <dl id="glossary" class="glossary" lang="es"></dl>
-    </section>
-    <section id="panel-reading" role="tabpanel" aria-labelledby="tab-reading" hidden>
-      <div class="head"><p class="label">Method</p><h1>How to read this archive</h1><p class="lede">Research cards describe claims, the supporting references and their limits. Authorial wording, visual choices and device explanations have a separate home in Notes.</p></div>
-      <div class="cols">
-        <article><h2>Certainty</h2><ul class="cls-list" id="class-help"></ul></article>
-        <article><h2>Cards and references</h2><p>A research card can cite several works, and a work can appear in several cards or notes. Counts are kept separate; they are never added into a single source total. Links lead to the original publications; their full texts are not copied here.</p></article>
-        <article><h2>Read the limits</h2><p>Each card records what the sources do not allow us to say. Read the limits before using a card to support a broader claim.</p></article>
-        <article><h2>Dates and versions</h2><p>A preprint, a published article and a later correction can differ. Cards keep the date or version that was consulted.</p></article>
-      </div>
-      <p class="note">The interface is in English. Source classes, glossary terms, card texts and citations retain their original wording. Only research cards use certainty classes. Author, design and device notes are not classified as scientific evidence.</p>
-    </section>
-    <section id="panel-updates" role="tabpanel" aria-labelledby="tab-updates" hidden>
-      <div class="head"><p class="label">Changes</p><h1>Updates</h1><p class="lede">Rarity Funnel is reviewed every year and is open to corrections. Every change is recorded on GitHub.</p></div>
-      <ol class="log">
-        <li><time datetime="2026-12-01">1 Dec 2026</time><div><h2>An overview to arrive at</h2><p>The archive now opens on an overview: what Rarity Funnel is, how certainty is marked, and the four doors. Links to cards and sections still open directly.</p></div></li>
-        <li><time datetime="2026-12-01">1 Dec 2026</time><div><h2>A reading room for the sources</h2><p>Certainty is shown as a field of points, one per research card. The twelve sections become stations along the journey, cards read as an index, and each card opens in a side panel with previous and next.</p></div></li>
-        <li><time datetime="2026-12-01">1 Dec 2026</time><div><h2>RF colour accents and lighter typography</h2><p>The pale yellow and lilac accents are consistent in light and dark modes. Titles and labels use lighter weights.</p></div></li>
-        <li><time datetime="2026-12-01">1 Dec 2026</time><div><h2>Clearer reading and class filters</h2><p>Neutral backgrounds, larger card text and a selectable class-distribution bar. The source catalog and separate Notes view are unchanged.</p></div></li>
-        <li><time datetime="2026-12-01">1 Dec 2026</time><div><h2>AlbaView source classes and glossary</h2><p>Research evidence and notes are now counted separately: 76 research cards, 4 author notes, 7 design notes and 1 device note. The glossary retains 45 terms.</p></div></li>
-        <li><time datetime="2026-12-01">1 Dec 2026</time><div><h2>New reading interface</h2><p>In English, by door and journey section, with a light and a dark mode.</p></div></li>
-        <li><time datetime="2026-11-14">14 Nov 2026</time><div><h2>First AlbaView sources published</h2><p>Source cards and references for the twelve sections of AlbaView.</p></div></li>
-      </ol>
-      <p><a class="link" href="https://github.com/RarityFunnel/rarity-funnel-process/commits/main/" target="_blank" rel="noopener noreferrer">See every change on GitHub ↗</a></p>
-    </section>
-    <footer class="foot"><span>Rarity Funnel · An immersive dimension of The Invisible Line</span><span id="updated">Updated 1 Dec 2026</span></footer>
-  </main>
-</div>
-<dialog id="detail" class="drawer" aria-labelledby="d-title"><div class="d-top"><span class="label">AlbaView · Sources</span><span id="d-pos" class="num"></span><button id="d-close" class="btn ghost" type="button">Close <span aria-hidden="true">×</span></button></div><div id="d-scroll" class="d-scroll"><div id="d-body"></div></div><div class="d-foot"><button id="d-prev" class="btn" type="button"><span aria-hidden="true">←</span> Previous</button><button id="d-next" class="btn" type="button">Next <span aria-hidden="true">→</span></button><button id="d-copy" class="btn ghost" type="button">Copy link</button><span id="d-status" role="status"></span></div></dialog>
+    </div>
+    <div id="unpublished" hidden></div>
+  </section>
+
+  <section id="panel-notes" role="tabpanel" aria-labelledby="tab-notes" hidden>
+    <div class="head"><h1>Notes</h1><p class="lede">Author, design and device notes for AlbaView. They explain wording and representation choices. They are not research evidence and are not counted in the certainty totals.</p><p id="notes-counts" class="summary"></p></div>
+    <div id="notes-controls" class="filters"><div id="note-types" class="seg" role="group" aria-label="Note type"></div><label id="notes-search" class="search"><span class="sr">Search notes</span><input id="nq" type="search" placeholder="Search notes" autocomplete="off"></label></div>
+    <p id="notes-result" class="result" role="status" aria-live="polite"></p>
+    <div class="table-wrap"><table class="list"><thead><tr><th scope="col">Note</th><th scope="col">Type</th><th scope="col">Section</th><th scope="col" class="n">Cited works</th></tr></thead><tbody id="notes-grid"></tbody></table></div>
+    <div class="more"><button id="notes-more" class="btn" type="button" hidden>Show more notes</button></div>
+  </section>
+
+  <section id="panel-glossary" role="tabpanel" aria-labelledby="tab-glossary" hidden>
+    <div class="head"><h1>Glossary</h1><p class="lede">Terms used along the journey, with links to the research cards and notes that use them.</p></div>
+    <div class="filters"><label class="search"><span class="sr">Search the glossary</span><input id="gq" type="search" placeholder="Search a term" autocomplete="off"></label></div>
+    <p id="glossary-count" class="result" role="status" aria-live="polite"></p>
+    <dl id="glossary" class="glossary" lang="es"></dl>
+    <p class="note">Terms and definitions are shown in their original language (Spanish). English versions are in preparation.</p>
+  </section>
+
+  <section id="panel-reading" role="tabpanel" aria-labelledby="tab-reading" hidden>
+    <div class="head"><h1>How to read this archive</h1></div>
+    <div class="doc">
+      <h2>Research cards</h2><p>A research card states one claim made in the experience, what the cited works contribute, and the limits of that support. Each card has one certainty class.</p>
+      <h2>Certainty classes</h2><dl class="defs" id="class-help"></dl>
+      <h2>Cited works</h2><p>A card can cite several works, and a work can be cited by several cards or notes. The two counts are kept separate and never added. Links lead to the original publications; their full texts are not copied here.</p>
+      <h2>Limits</h2><p>Each card records what its sources do not allow us to say. Read the limits before using a card to support a broader claim.</p>
+      <h2>Dates and versions</h2><p>A preprint, a published article and a later correction can differ. Cards keep the date or version that was consulted.</p>
+      <h2>Notes</h2><p>Author, design and device notes explain wording and representation choices. They are not classified as evidence.</p>
+    </div>
+  </section>
+
+  <section id="panel-updates" role="tabpanel" aria-labelledby="tab-updates" hidden>
+    <div class="head"><h1>Updates</h1><p class="lede">Rarity Funnel is reviewed every year and is open to corrections. Every change is recorded on GitHub.</p></div>
+    <ol class="log">
+      <li><time datetime="2026-12-01">1 Dec 2026</time><div><h2>A plainer archive</h2><p>Overview table of the four doors, a section index, results as a table, English interface labels and certainty classes named in English.</p></div></li>
+      <li><time datetime="2026-12-01">1 Dec 2026</time><div><h2>Research cards and notes counted separately</h2><p>76 research cards, 4 author notes, 7 design notes and 1 device note. The glossary has 45 terms.</p></div></li>
+      <li><time datetime="2026-12-01">1 Dec 2026</time><div><h2>New reading interface</h2><p>In English, by door and section, with a light and a dark mode.</p></div></li>
+      <li><time datetime="2026-11-14">14 Nov 2026</time><div><h2>First AlbaView sources published</h2><p>Research cards and cited works for the twelve sections of AlbaView.</p></div></li>
+    </ol>
+    <p><a class="link" href="https://github.com/RarityFunnel/rarity-funnel-process/commits/main/" target="_blank" rel="noopener noreferrer">See every change on GitHub ↗</a></p>
+  </section>
+
+  <footer class="foot"><span>Rarity Funnel · An immersive dimension of The Invisible Line</span><span>Updated 1 Dec 2026</span></footer>
+</main>
+<dialog id="detail" class="drawer" aria-labelledby="d-title"><div class="d-top"><span id="d-crumb" class="d-crumb"></span><span id="d-pos" class="num"></span><button id="d-close" class="btn ghost" type="button">Close <span aria-hidden="true">×</span></button></div><div id="d-scroll" class="d-scroll"><div id="d-body"></div></div><div class="d-foot"><button id="d-prev" class="btn" type="button"><span aria-hidden="true">←</span> Previous</button><button id="d-next" class="btn" type="button">Next <span aria-hidden="true">→</span></button><button id="d-copy" class="btn ghost" type="button">Copy link</button><span id="d-status" role="status"></span></div></dialog>
 <noscript><p class="noscript">This page needs JavaScript. You can <a href="https://github.com/RarityFunnel/rarity-funnel-process/tree/main/doors/albaview">browse the AlbaView files on GitHub</a>.</p></noscript>
 </body>
 </html>

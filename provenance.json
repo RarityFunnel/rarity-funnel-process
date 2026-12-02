@@ -152,13 +152,13 @@
     },
     {
       "path": "assets/rf-sources.css",
-      "bytes": 20965,
-      "sha256": "a330fe79382d272e03bcaa0a7fbdeef71aeff38827d8e6f1785f60f8a4abfde6"
+      "bytes": 14574,
+      "sha256": "6c99a58297c965fa1a27596b9fc913c3314b07387d4334ec4439e8fafbf4b9d9"
     },
     {
       "path": "assets/rf-sources.js",
-      "bytes": 27524,
-      "sha256": "f38d7c4c38eb368d26c4042ad7a338a0efcf18876ff4e75951e8e4d2cabc69b5"
+      "bytes": 23913,
+      "sha256": "f8bc6e99301c07e7988662218bd27eab5a08355a7682143a339a56742a55968c"
     },
     {
       "path": "catalog/book-experience-crosswalk.json",
@@ -332,8 +332,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 16642,
-      "sha256": "32f243384730eab42b3fd39b64b0bc50222a39400afa427c3b38a54adae267b1"
+      "bytes": 13794,
+      "sha256": "5ec829a9558997f9ff4d8f453d5d5097fed065e737bc5c0e837592d69f4cdbb0"
     },
     {
       "path": "originals/books/2026-11-13/C04_Correspondencia_320_v01.json",
@@ -494,22 +494,32 @@
       "path": "process/tests/2026-12-01_viewer-reading-room.md",
       "bytes": 1530,
       "sha256": "5eeae7cc625dfc57fe37142b35e02d1d4ec56c590add512cf5ca032fc9b6a987"
+    },
+    {
+      "path": "process/implementation/2026-12-01_viewer-plain-archive.md",
+      "bytes": 1873,
+      "sha256": "ef9b28448bdd759b08a2985819b39c0798995c954178fc65e843859aeefef596"
+    },
+    {
+      "path": "process/tests/2026-12-01_viewer-plain-archive.md",
+      "bytes": 853,
+      "sha256": "5cd5f3818c6621f7379e23eb819b0b2302e5aa42a3ed3007ed92278c9cb45a68"
     }
   ],
   "viewer": {
     "name": "RF Source Explorer",
-    "version": "v08",
+    "version": "v10",
     "updated_on": "2026-12-01",
-    "scope": "READING_ROOM_LAYOUT_CERTAINTY_FIELD_JOURNEY_STATIONS_SIDE_PANEL_AND_OVERVIEW_ARRIVAL",
+    "scope": "PLAIN_ARCHIVE_TABLES_ENGLISH_INTERFACE",
     "entrypoint": "index.html",
     "hosting": "GitHub Pages; main; /(root)",
     "deployment_status": "PUBLISHED_PENDING_PAGES_VERIFICATION",
     "source_data": "existing canonical JSON; no second catalog",
     "canonical_source_data_changed": false,
     "original_source_wording": "unchanged",
-    "base_commit": "a08ec2608068fd14b5c09a81f7032821997a339f",
-    "implementation_record": "process/implementation/2026-12-01_viewer-reading-room.md",
-    "browser_validation": "process/tests/2026-12-01_viewer-reading-room.md",
+    "base_commit": "2ce1c74",
+    "implementation_record": "process/implementation/2026-12-01_viewer-plain-archive.md",
+    "browser_validation": "process/tests/2026-12-01_viewer-plain-archive.md",
     "research_cards": 76,
     "author_notes": 4,
     "design_notes": 7,
@@ -735,6 +745,31 @@
       "deployment_run_id": 46767371857,
       "verified_on": "2026-12-01",
       "browser_validation_status": "PASS_WITH_EXPLICIT_FONT_DELIVERY_GAP"
+    },
+    {
+      "name": "RF Source Explorer",
+      "version": "v08",
+      "updated_on": "2026-12-01",
+      "scope": "READING_ROOM_LAYOUT_CERTAINTY_FIELD_JOURNEY_STATIONS_SIDE_PANEL_AND_OVERVIEW_ARRIVAL",
+      "entrypoint": "index.html",
+      "hosting": "GitHub Pages; main; /(root)",
+      "deployment_status": "PUBLISHED_PENDING_PAGES_VERIFICATION",
+      "source_data": "existing canonical JSON; no second catalog",
+      "canonical_source_data_changed": false,
+      "original_source_wording": "unchanged",
+      "base_commit": "a08ec2608068fd14b5c09a81f7032821997a339f",
+      "implementation_record": "process/implementation/2026-12-01_viewer-reading-room.md",
+      "browser_validation": "process/tests/2026-12-01_viewer-reading-room.md",
+      "research_cards": 76,
+      "author_notes": 4,
+      "design_notes": 7,
+      "device_notes": 1,
+      "public_external_reference_records": 128,
+      "glossary_terms": 45,
+      "prepared_by": "Claude lane «analista, revisión, análisis, fuentes»",
+      "font_deployment_status": "GAP_LICENSED_WOFF2_DELIVERY_ON_AUTHORISED_DOMAIN",
+      "font_files_in_public_repository": false,
+      "browser_validation_status": "PASS_LOCAL_WITH_FONT_DELIVERY_GAP"
     }
   ],
   "withdrawals": [
