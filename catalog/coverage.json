@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "status": "ALBAVIEW_SOURCE_ARCHIVE_SYNCED_FROM_EXPERIENCE",
   "counts": {
     "source_cards": 88,
     "technical_flags": 4,
-    "reference_occurrences": 241,
-    "deduplicated_reference_records": 147,
+    "reference_occurrences": 243,
+    "deduplicated_reference_records": 149,
     "book_rows": 320,
     "book_source_apparatus_records": 99,
     "experience_steps": 307,
@@ -13,7 +13,7 @@
     "final_module_id_references": 17,
     "no_exact_id_match": 16,
     "external_papers_copied": 0,
-    "embedded_card_reference_records": 143,
+    "embedded_card_reference_records": 145,
     "editorial_research_reference_records": 4,
     "glossary_terms": 45,
     "source_cards_by_class": {
@@ -44,7 +44,7 @@
   ],
   "automatic_sync": "EXPERIENCE_TO_ARCHIVE_SCRIPT (ei_github_sync.py), run with every EI package that touches sources",
   "consumer_rule_adoption": "NOT_ATTESTED_BY_THIS_PUBLIC_DATASET",
-  "reference_scope_note": "143 original card-reference records and four external editorial-research references. Since 2026-12-01 the 88 source cards are synced from the AlbaView experience (85 changed, 1 new: uec); see process/changes/2026-12-01_albaview-sources_ei-github-sync-02.md.",
+  "reference_scope_note": "145 card-reference records (143 original + 2 added on 2026-12-02 to h0-tension: Freedman et al. 2025, Riess et al. 2024) and four external editorial-research references. Since 2026-12-01 the 88 source cards are synced from the AlbaView experience (85 changed, 1 new: uec); see process/changes/2026-12-01_albaview-sources_ei-github-sync-02.md.",
   "viewer_refresh": {
     "date": "2026-12-01",
     "scope": "RF_PALETTE_AND_TYPOGRAPHIC_ROLE_CORRECTION",
@@ -61,7 +61,7 @@
     "tested_commit": "d8541ee37c9480de9739ceaa6dd1c10fce6b6274",
     "deployment_run_id": 46767371857
   },
-  "experience_build": "ei-github-sync-02",
+  "experience_build": "ei-h0-02",
   "viewer_refresh_history": [
     {
       "date": "2026-12-01",

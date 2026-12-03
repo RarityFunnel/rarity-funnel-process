@@ -253,7 +253,7 @@
       "claim": "Las dos medidas del ritmo de expansión no coinciden, y AlbaView no las promedia.",
       "aporta": "La diferencia entre Planck y SH0ES es del orden de 5σ. Mostrarlas separadas, con su método y su margen, deja ver la pregunta.",
       "limites": "La separación no identifica por sí sola su causa: puede venir de los métodos o de física nueva. Promediarlas fingiría un acuerdo que no existe. Ilustración 12: esquema de la incertidumbre · no muestra mediciones en directo. Comparación esquemática; los valores y sus incertidumbres están en esta ficha.",
-      "fecha": "Planck, 2018 · Riess et al., 2022 · Wong et al., 2020",
+      "fecha": "Planck, 2018 · Riess et al., 2022 · Wong et al., 2020 · Riess et al., 2024 · Freedman et al., 2025",
       "fig": "h0",
       "sec": "III.6",
       "refs": [
@@ -282,6 +282,26 @@
           "urls": [
             "https://doi.org/10.1093/MNRAS/STZ3094",
             "https://doi.org/10.3847/2041-8213/ab75f0"
+          ],
+          "type": "fuente académica o institucional"
+        },
+        {
+          "n": 170,
+          "internal": false,
+          "text": "Wendy L. Freedman, Barry F. Madore, Taylor J. Hoyt, In Sung Jang, Abigail J. Lee y Kayla A. Owens, «Status Report on the Chicago-Carnegie Hubble Program (CCHP): Measurement of the Hubble Constant Using the Hubble and James Webb Space Telescopes», The Astrophysical Journal 985 (2025): 203, https://doi.org/10.3847/1538-4357/adce78 (H₀ = 70,39 ± 1,22 estadístico ± 1,33 sistemático ± 0,70 supernovas; preprint arXiv:2408.06153). Postura: cuestiona. Con el telescopio James Webb y la punta de la rama de las gigantes rojas, obtiene un valor más bajo que el de SH0ES y más cercano al de Planck.",
+          "urls": [
+            "https://doi.org/10.3847/1538-4357/adce78",
+            "https://arxiv.org/abs/2408.06153"
+          ],
+          "type": "fuente académica o institucional"
+        },
+        {
+          "n": 171,
+          "internal": false,
+          "text": "Adam G. Riess, Dan Scolnic, Gagandeep S. Anand, Louise Breuval, Stefano Casertano, Lucas M. Macri et al., «JWST Validates HST Distance Measurements: Selection of Supernova Subsample Explains Differences in JWST Estimates of Local H₀», The Astrophysical Journal 977 (2024): 120, publicado el 9 de diciembre de 2024, https://doi.org/10.3847/1538-4357/ad8c21 (preprint arXiv:2408.11770). Postura: responde. Las distancias medidas con el James Webb confirman las del Hubble; la diferencia con el valor del CCHP se explica por la selección de supernovas. Con la muestra completa del Hubble, 73,2 ± 0,9.",
+          "urls": [
+            "https://doi.org/10.3847/1538-4357/ad8c21",
+            "https://arxiv.org/abs/2408.11770"
           ],
           "type": "fuente académica o institucional"
         }

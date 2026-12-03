@@ -63,8 +63,8 @@
   "coverage": {
     "source_cards": 88,
     "technical_flags": 4,
-    "reference_occurrences": 241,
-    "deduplicated_reference_records": 147,
+    "reference_occurrences": 243,
+    "deduplicated_reference_records": 149,
     "book_rows": 320,
     "book_source_apparatus_records": 99,
     "experience_steps": 307,
@@ -72,7 +72,7 @@
     "final_module_id_references": 17,
     "no_exact_id_match": 16,
     "external_papers_copied": 0,
-    "embedded_card_reference_records": 143,
+    "embedded_card_reference_records": 145,
     "editorial_research_reference_records": 4,
     "glossary_terms": 45,
     "source_cards_by_class": {
@@ -170,8 +170,8 @@
     },
     {
       "path": "catalog/coverage.json",
-      "bytes": 5806,
-      "sha256": "7ed5cbaa7bf0a44b101d5290a962f1a4f979b58f13679ea4e98168e94fb22f44"
+      "bytes": 5882,
+      "sha256": "918b02c0f770c1815aadf4b028160ca5d9ca74ec06217465c86e5270ebe71fad"
     },
     {
       "path": "catalog/glossary.json",
@@ -180,13 +180,13 @@
     },
     {
       "path": "catalog/references.json",
-      "bytes": 141583,
-      "sha256": "72e1c3cd9b879cb1ddf6aa9ad64697ccf1ad878f8ac3030d353992f5cbc6f559"
+      "bytes": 143778,
+      "sha256": "d6a358c5089a547387f98ca3af1baef7525248b2a10a7d47813d863a5d721c71"
     },
     {
       "path": "catalog/source-cards.json",
-      "bytes": 284404,
-      "sha256": "594390edd1ffc510f2bcc6598718260333714f914b57a80b4666f8a28eaf1107"
+      "bytes": 286220,
+      "sha256": "737f2d92d7a212b6f3ca02422402ae14d69304d687fa9ad9cbe2686fe1c5bbe7"
     },
     {
       "path": "doors/albaview/README.md",
@@ -270,8 +270,8 @@
     },
     {
       "path": "doors/albaview/sections/08/sources.json",
-      "bytes": 23668,
-      "sha256": "cf300535a2c65a7b0cf64872a5cd650e5a35ad25f080b1e5413b4134030b2b58"
+      "bytes": 25484,
+      "sha256": "66ea29782a6a138fbe4421af4631690c29e06b273fbed4ec5332f84662e70660"
     },
     {
       "path": "doors/albaview/sections/09/README.md",
@@ -522,6 +522,11 @@
       "path": "process/tests/2026-12-02_repository-rename-short-address.md",
       "bytes": 772,
       "sha256": "cd9971079e94277da0cddab31af2895383fff25db2d811ec1074d4ae2251b477"
+    },
+    {
+      "path": "process/changes/2026-12-03_albaview-sources_ei-h0-02.md",
+      "bytes": 434,
+      "sha256": "3c4ed4f915952419fd62a86a3f96d41987da2c9cb235f7bb13a30a391e86c527"
     }
   ],
   "viewer": {
