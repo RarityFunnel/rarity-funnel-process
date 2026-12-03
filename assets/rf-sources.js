@@ -3,7 +3,7 @@ import {RECORD_TYPES, recordType, isResearch, partitionRecords, linkedRecords} f
 /* Rarity Funnel · Source archive viewer (v10, plain archive). Reads the archived JSON directly; no second catalog.
    Internal project documentation (citations marked internal, Drive/Docs links, row IDs, check lists) is never shown. */
 (() => {
-const REPO='https://github.com/RarityFunnel/rarity-funnel-process';
+const REPO='https://github.com/RarityFunnel/rarityfunnel.github.io';
 const DOORS={albaview:'AlbaView','lineage-moment':'LineageMoment','present-front':'PresentFront','sanity-portrait':'SanityPortrait'};
 const TABS=['home','sources','notes','glossary','reading','updates'];
 const ALIASES={explore:'sources',findings:'sources',checks:'sources',crosswalk:'sources',verification:'sources',methodology:'reading',history:'updates',overview:'home'};

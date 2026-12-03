@@ -1,11 +1,12 @@
 {
   "repository": {
     "id": "1457863516",
-    "full_name": "RarityFunnel/rarity-funnel-process",
+    "full_name": "RarityFunnel/rarityfunnel.github.io",
     "branch": "main",
     "visibility": "public",
     "rename_record": "process/implementation/2026-12-02_repository-rename-short-address.md",
-    "rename_status": "PENDING_DAVID · target RarityFunnel/rarityfunnel.github.io"
+    "previous_full_name": "RarityFunnel/rarity-funnel-process",
+    "renamed_on": "2026-12-02"
   },
   "captured_on": "2026-11-14",
   "inputs": [
@@ -104,8 +105,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6013,
-      "sha256": "43bab4e41a3cbabe8359d78e03ea9cf418a55f9a088b2248e4462209168cd009"
+      "bytes": 6311,
+      "sha256": "8effb99f86453486c7aafab0d76a7cd3414f439261890576c8bfb8ac434e7179"
     },
     {
       "path": "assets/archive.css",
@@ -159,8 +160,8 @@
     },
     {
       "path": "assets/rf-sources.js",
-      "bytes": 23913,
-      "sha256": "f8bc6e99301c07e7988662218bd27eab5a08355a7682143a339a56742a55968c"
+      "bytes": 23914,
+      "sha256": "31b11ecaf8ec11bc1738d64a59783c536a40dd0b9e5cfc379dce559d6a553bce"
     },
     {
       "path": "catalog/book-experience-crosswalk.json",
@@ -334,8 +335,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 13794,
-      "sha256": "5ec829a9558997f9ff4d8f453d5d5097fed065e737bc5c0e837592d69f4cdbb0"
+      "bytes": 13798,
+      "sha256": "f7ee6c8fadf489f3a8c60939f4a25ecd57b47a0515a05e4747c17a7a6c1b6f25"
     },
     {
       "path": "originals/books/2026-11-13/C04_Correspondencia_320_v01.json",
@@ -514,8 +515,13 @@
     },
     {
       "path": "process/implementation/2026-12-02_repository-rename-short-address.md",
-      "bytes": 2104,
-      "sha256": "6e6702569de1bb17910eede8e78f449efb4914bf8892899418711e5f300ae715"
+      "bytes": 2188,
+      "sha256": "47c1fd69a34c860d46c5f71c8ab9e86bb10f9ad800760f9205e2a94e6c7ee6dd"
+    },
+    {
+      "path": "process/tests/2026-12-02_repository-rename-short-address.md",
+      "bytes": 772,
+      "sha256": "cd9971079e94277da0cddab31af2895383fff25db2d811ec1074d4ae2251b477"
     }
   ],
   "viewer": {
@@ -542,7 +548,8 @@
     "font_deployment_status": "GAP_LICENSED_WOFF2_DELIVERY_ON_AUTHORISED_DOMAIN",
     "font_files_in_public_repository": false,
     "browser_validation_status": "PASS_LOCAL_WITH_FONT_DELIVERY_GAP",
-    "public_url": "https://rarityfunnel.github.io/rarity-funnel-process/"
+    "public_url": "https://rarityfunnel.github.io/",
+    "previous_public_url": "https://rarityfunnel.github.io/rarity-funnel-process/ (forwards)"
   },
   "public_reference_additions": [
     {

@@ -2,7 +2,7 @@
 
 The sources behind [Rarity Funnel](https://rarityfunnel.com), an immersive dimension of The Invisible Line: source cards, references and their limits, by door and journey section.
 
-**[Open the sources viewer](https://rarityfunnel.github.io/rarity-funnel-process/)** · English interface · dark background with a light option · no sign-in.
+**[Open the sources viewer](https://rarityfunnel.github.io/)** · English interface · dark background with a light option · no sign-in.
 
 Today the archive covers AlbaView, the first door: 76 research cards and 128 public external reference records across twelve journey sections, plus a glossary. A separate **Notes** tab holds 4 author notes, 7 design notes and 1 device note. These 12 notes are excluded from research totals and certainty statistics. The legacy archive retains all 88 records. LineageMoment, PresentFront and Sanity Portrait are in preparation. Card texts and citations keep their original language (Spanish). Full texts of the cited works are not copied here.
 
@@ -26,7 +26,7 @@ An archive of Rarity Funnel’s sources, findings, and development process, orga
 
 The repository now includes a read-only archive viewer (`index.html`) with a dark documentation interface, search, door/section navigation and tabs for sources, findings, checks, book–experience correspondences and provenance. The viewer reads the existing JSON files directly. Source wording is preserved in Spanish.
 
-**[Open the public archive](https://rarityfunnel.github.io/rarity-funnel-process/).** GitHub Pages was activated from `main` / `/(root)` and verified live on 14 November 2026. [The initial deployment succeeded](https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/43622679561) for viewer commit `26d5d87db78f1efc8c298b8d5f66564f07bc8983`. No custom domain or extra data service is required. Source-data updates committed to this branch are included in subsequent Pages deployments. This does not synchronize Drive with GitHub.
+**[Open the public archive](https://rarityfunnel.github.io/).** On 2 December 2026 David renamed this repository from `rarity-funnel-process` to `rarityfunnel.github.io`, so the archive is served at the short address; `https://rarityfunnel.github.io/rarity-funnel-process/` forwards to it and keeps any link fragment ([rename record](process/implementation/2026-12-02_repository-rename-short-address.md)). GitHub Pages was activated from `main` / `/(root)` and verified live on 14 November 2026. [The initial deployment succeeded](https://github.com/RarityFunnel/rarity-funnel-process/actions/runs/43622679561) for viewer commit `26d5d87db78f1efc8c298b8d5f66564f07bc8983`. No custom domain or extra data service is required. Source-data updates committed to this branch are included in subsequent Pages deployments. This does not synchronize Drive with GitHub.
 
 Viewer links use URL fragments, for example `#door=albaview&section=04&tab=sources`; individual source cards can also be linked. The immersive website can use the public archive URL for its source access. Adding that link to the immersive website is a separate task and has not been performed by this repository update. [Browser validation record](process/tests/2026-11-14_archive-viewer.md).
 
